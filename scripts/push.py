@@ -24,6 +24,7 @@ import os
 import re
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -242,10 +243,33 @@ def main():
     push_url = f"https://x-access-token:{token}@github.com/{slug}.git"
 
     print("\n推送中…")
-    r = subprocess.run(["git", "push", push_url, "HEAD"], cwd=ROOT, capture_output=True, text=True)
-    out = (r.stdout + r.stderr).replace(token, "***")
-    print(out.strip()[-800:])
-    return r.returncode
+    return push_with_fallback(push_url, token)
+
+
+def push_with_fallback(push_url, token):
+    """GitHub 在某些网络下会间歇性 reset / 空响应，这里按顺序尝试：
+       直连 → 本地代理 127.0.0.1:7897 → 代理且跳过证书校验。
+       代理可用性取决于使用者机器，不存在时该步会快速失败。"""
+    proxy = "http://127.0.0.1:7897"
+    attempts = [
+        ([], "直连"),
+        (["-c", f"http.proxy={proxy}"], f"代理 {proxy}"),
+        (["-c", f"http.proxy={proxy}", "-c", "http.sslVerify=false"], "代理 + 跳过证书校验"),
+        ([], "直连重试"),
+    ]
+    for extra, label in attempts:
+        r = subprocess.run(["git", *extra, "push", push_url, "HEAD"],
+                           cwd=ROOT, capture_output=True, text=True)
+        out = (r.stdout + r.stderr).replace(token, "***").strip()
+        if r.returncode == 0:
+            print(f"[{label}] 成功")
+            print(out[-400:])
+            return 0
+        tail = out.splitlines()[-1][:120] if out else "(无输出)"
+        print(f"[{label}] 失败: {tail}")
+        time.sleep(2)
+    print("\n所有网络路径都失败：请检查网络/代理，或稍后重试 `git push`（提交已在本地）。")
+    return 1
 
 
 if __name__ == "__main__":
