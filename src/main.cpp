@@ -76,7 +76,7 @@ namespace
 
 // SKSE 需要插件声明版本信息，否则拒绝加载（日志里表现为 handle 0）
 SKSEPluginInfo(
-	.Version = { 1, 0, 0, 0 },
+	.Version = { 0, 1, 0, 0 },
 	.Name = "LLMTranslator",
 	.Author = "chen-zi-qi123",
 	.RuntimeCompatibility = SKSE::VersionIndependence::AddressLibrary);
