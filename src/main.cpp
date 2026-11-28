@@ -3,6 +3,7 @@
 #include "Cache.h"
 #include "Client.h"
 #include "Guard.h"
+#include "FormNames.h"
 #include "Hook.h"
 #include "Settings.h"
 
@@ -53,6 +54,22 @@ SKSEPluginLoad(const SKSE::LoadInterface* a_intfc)
 	}
 
 	llmt::Hook::Install(store, client, guard);
+
+	// 物品名不挂钩子：在数据就绪 / 读档 / 新游戏后直接改写表单名称
+	if (auto* messaging = SKSE::GetMessagingInterface()) {
+		messaging->RegisterListener([](SKSE::MessagingInterface::Message* a_msg) {
+			switch (a_msg->type) {
+			case SKSE::MessagingInterface::kDataLoaded:
+			case SKSE::MessagingInterface::kPostLoadGame:
+			case SKSE::MessagingInterface::kNewGame:
+				llmt::FormNames::TranslateAll(store, guard);
+				break;
+			default:
+				break;
+			}
+		});
+	}
+
 	SKSE::log::info("LLMTranslator ready (target language: {})", cfg.client.targetLang);
 	return true;
 }

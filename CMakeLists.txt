@@ -30,6 +30,7 @@ find_package(fmt CONFIG REQUIRED)
 add_library(LLMTranslator SHARED
     src/main.cpp
     src/Hook.cpp
+    src/FormNames.cpp
     src/Cache.cpp
     src/Client.cpp
     src/Guard.cpp

@@ -180,20 +180,26 @@ MaxInflight = 8
 - [x] `Client`：WinHTTP 异步请求 + 去重 + 退避重试
 - [x] `Settings`：ini 解析（目标语言、端点、并发、超时）
 - [x] **Hook：`BSScaleformTranslator::Translate`**（MCM / 菜单 / UI 文本）
+- [x] **物品名：表单改名，不用钩子**（`TESFullName::SetFullName` 直接改写内存）
 - [x] GitHub Actions 自动构建
-- [ ] Hook：`TESFullName::GetFullName`（物品名）
-- [ ] Hook：`TESDescription::GetDescription`（书籍 / 说明）
+- [ ] 书籍 / 说明：`TESDescription::GetDescription`
+- [ ] 诊断命令：导出未命中的字符串
 - [ ] 运行时学习写回磁盘（`PersistLearned`）
 - [ ] 热重载（监听 `.sktr` mtime）
 - [ ] 社区库同步（可选，opt-in）
 
-### 钩子当前的覆盖范围
+### 当前的覆盖范围与手段
 
-```
-✔ SkyUI / MCM / 菜单 / 提示文字   ← 已实现（BSScaleformTranslator::Translate）
-✘ 背包里的物品名                   ← 待做（TESFullName）
-✘ 书籍正文                         ← 待做（TESDescription）
-```
+| 文本 | 手段 | 状态 |
+|---|---|---|
+| SkyUI / MCM / 菜单 / 提示 | 钩 `BSScaleformTranslator::Translate` | ✅ |
+| 背包 / 世界的物品名 | **不钩**：加载后遍历表单，`TESFullName::SetFullName` 直接改名 | ✅ |
+| 书籍正文 / 物品说明 | `TESDescription::GetDescription` | ⬜ |
+
+**为什么物品名不用钩子**：`TESForm` 的各个子类都继承 `TESFullName`，
+只要在 `kDataLoaded` / `kPostLoadGame` / `kNewGame` 时遍历 `TESDataHandler` 的表单数组，
+把命中缓存的名称写回即可。少一个钩子 = 少一分和别的 mod 冲突的可能，
+也不需要处理"名字每帧被重新读取"的问题。
 
 实现细节：**先调用原版 `Translate`**，让 `$KEY` 翻译文件照常生效；只有当原版**没有**翻译
 （`kTranslated` 标志未置位）时，才拿 key 去查我们的库——所以不会和任何现有翻译冲突。
@@ -214,7 +220,7 @@ MaxInflight = 8
 **这意味着什么：**
 
 - 机器译文会出现误译、漏译、术语前后不一致。**发现错误请直接提 Issue 或 PR**，这是本项目把翻译数据与代码分离的原因之一。
-- 翻译数据采用 **CC-BY-SA 4.0**，任何人都可以修订并回馈上游；代码采用 **MIT**，两者互不绑定。
+- 本项目不含翻译数据；使用者自行生成的内容归其自己所有，不受本项目许可证约束。
 - 若你所在的组织不允许引入 AI 生成内容，可以**只用代码、自备翻译库**：库文件是外置的，插件在没有库时自动退化为"运行时学习"模式。
 - AI 生成的代码不构成任何安全或性能保证，关键路径由维护者复核。
 
@@ -254,9 +260,8 @@ python scripts/push.py --dry-run
 ## 许可证
 
 - **代码**：**MIT**（见 [LICENSE](LICENSE)）
-- **翻译数据**（`.sktr` / `.jsonl`）：CC-BY-SA 4.0 —— 允许二次分发，但需署名并以相同方式共享
 
 ---
 
 ## 免责
-本项目仅处理界面文本的机器翻译，不包含任何游戏资源。使用者需自行持有正版游戏与相关 mod 授权。
+本项目仅提供界面文本的翻译框架与工具，不包含任何游戏资源，也不分发翻译数据。使用者需自行持有正版游戏与相关 mod 授权。
