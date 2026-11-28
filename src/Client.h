@@ -20,6 +20,7 @@ struct ClientConfig {
     int         workers   = 2;
     int         maxInflight = 8;
     int         maxRetries = 2;
+    float       temperature = 0.1f;
     std::string systemPrompt;             // 为空则用内置模板
 };
 

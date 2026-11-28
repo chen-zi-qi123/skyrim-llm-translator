@@ -42,6 +42,11 @@ public:
 
     size_t Size() const noexcept { return count_; }
 
+    Cache() = default;
+    ~Cache();
+    Cache(const Cache&) = delete;
+    Cache& operator=(const Cache&) = delete;
+
 private:
     static uint64_t Hash(std::string_view s) noexcept;   // xxHash64
 

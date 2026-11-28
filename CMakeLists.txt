@@ -38,6 +38,9 @@ add_library(LLMTranslator SHARED
 
 target_include_directories(LLMTranslator PRIVATE src)
 
+# Windows.h 的 min/max 宏会撞 CLSSE 的 std::min/max
+target_compile_definitions(LLMTranslator PRIVATE NOMINMAX WIN32_LEAN_AND_MEAN UNICODE _UNICODE)
+
 target_link_libraries(LLMTranslator PRIVATE
     CommonLibSSE::CommonLibSSE
     spdlog::spdlog

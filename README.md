@@ -153,12 +153,27 @@ MaxInflight = 8
 
 - [x] 数据格式设计（`.sktr`）
 - [x] 离线预翻译管线（Python，导出种子库）
-- [ ] Hook 层：`BSTranslator` / `TESFullName` / `TESDescription`
-- [ ] mmap 缓存 + 原子快照
-- [ ] 异步客户端 + 退避重试
-- [ ] 热重载
-- [ ] GitHub Actions 自动构建
+- [x] `Cache`：mmap 映射 + 开放寻址查表 + 原子快照
+- [x] `Client`：WinHTTP 异步请求 + 去重 + 退避重试
+- [x] `Settings`：ini 解析（目标语言、端点、并发、超时）
+- [x] **Hook：`BSScaleformTranslator::Translate`**（MCM / 菜单 / UI 文本）
+- [x] GitHub Actions 自动构建
+- [ ] Hook：`TESFullName::GetFullName`（物品名）
+- [ ] Hook：`TESDescription::GetDescription`（书籍 / 说明）
+- [ ] 运行时学习写回磁盘（`PersistLearned`）
+- [ ] 热重载（监听 `.sktr` mtime）
 - [ ] 社区库同步（可选，opt-in）
+
+### 钩子当前的覆盖范围
+
+```
+✔ SkyUI / MCM / 菜单 / 提示文字   ← 已实现（BSScaleformTranslator::Translate）
+✘ 背包里的物品名                   ← 待做（TESFullName）
+✘ 书籍正文                         ← 待做（TESDescription）
+```
+
+实现细节：**先调用原版 `Translate`**，让 `$KEY` 翻译文件照常生效；只有当原版**没有**翻译
+（`kTranslated` 标志未置位）时，才拿 key 去查我们的库——所以不会和任何现有翻译冲突。
 
 ---
 
@@ -181,6 +196,25 @@ MaxInflight = 8
 - AI 生成的代码不构成任何安全或性能保证，关键路径由维护者复核。
 
 我们不做"AI 生成了就完事"的事：这个项目的价值恰恰在于**让机器产出可以被人类审查、修订、合并**。
+
+## 开发
+
+### 安全推送
+
+改完代码后**不要**直接 `git push`，用带预检的脚本：
+
+```powershell
+$env:GITHUB_TOKEN = "github_pat_xxx"    # 只放在环境变量里，不要写进任何文件
+python scripts/push.py --build           # 预检 + 本地编译 + 确认后推送
+python scripts/push.py --dry-run         # 只跑预检，不提交不推送
+```
+
+预检会拦下：
+
+- 泄露的 token / 私钥 / AWS key / `password=` 赋值（输出自动打码）
+- 超过 5 MB 的文件（`data/` 下的翻译库豁免）
+- `.gitignore` 遗漏产物目录（`build/` `vcpkg_installed/` `extern/CommonLibSSE-NG/`）
+- 误把上述目录加入版本控制
 
 ## 许可证
 

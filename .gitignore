@@ -8,3 +8,4 @@ extern/CommonLibSSE-NG/
 **/vcpkg_installed/
 __pycache__/
 *.pyc
+*.log

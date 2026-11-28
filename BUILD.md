@@ -163,3 +163,29 @@ vcpkg     2026-10-29
 CLSSE-NG  3.7.0
 → CommonLibSSE.lib 编译成功，TestPlugin.dll 330,752 字节
 ```
+
+### ⑥ `REX::W32::MAX_PATH` / `MEM_RELEASE` 报"非法标记"
+
+**现象**：编译到 CLSSE 头文件时报 `C2589: "常数": "::" 右边的非法标记`。
+
+**原因**：`<Windows.h>` 定义了同名宏（`MAX_PATH` = 260、`MEM_RELEASE` = 0x8000），
+把 `REX::W32::MAX_PATH` 展开成 `REX::W32::260`。
+
+**解决**：**CLSSE 头必须写在 `<Windows.h>` 之前**，并全局定义 `NOMINMAX`：
+
+```cmake
+target_compile_definitions(target PRIVATE NOMINMAX WIN32_LEAN_AND_MEAN)
+```
+
+```cpp
+#include "SKSE/Impl/PCH.h"
+#include <RE/B/BSxxx.h>      // ← CLSSE 先
+#include <SKSE/SKSE.h>
+#include "Util.h"            // ← 内含 <Windows.h>，放后面
+```
+
+### ⑦ 链接成功但 DLL 没更新
+
+**原因**：只跑 `cmake --build` 而 `CMakeLists.txt` 改过，工程文件没重新生成。
+
+**解决**：先 `cmake -B build -S .`（重新 configure），再 build。
