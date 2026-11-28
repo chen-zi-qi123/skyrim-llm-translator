@@ -1,8 +1,12 @@
 # -*- coding: utf-8 -*-
 """安全推送脚本：预检 → 确认 → 推送。
 
+token 来源（按优先级，都不会被提交）:
+    1) 环境变量 GITHUB_TOKEN
+    2) 仓库根目录 .env 中的一行 GITHUB_TOKEN=...（.env 已在 .gitignore）
+    两者都没有时只提交到本地，不推送。
+
 用法:
-    set GITHUB_TOKEN=github_pat_xxx        # 只从环境变量读，绝不写进仓库
     python scripts/push.py                 # 交互确认
     python scripts/push.py --yes           # 跳过确认
     python scripts/push.py --build         # 推送前先本地编译一次
@@ -39,6 +43,23 @@ MAX_SIZE = 5 * 1024 * 1024
 SIZE_EXEMPT = ("data/",)          # 翻译库允许较大
 MUST_IGNORE = ("build/", "vcpkg_installed/", "extern/CommonLibSSE-NG/", "__pycache__/")
 FORBIDDEN_TRACKED = ("build/", "vcpkg_installed/", "extern/CommonLibSSE-NG/")
+
+
+def load_token():
+    """环境变量优先，其次仓库根目录 .env。两者都不落进版本控制。"""
+    tok = os.environ.get("GITHUB_TOKEN", "").strip()
+    if tok:
+        return tok
+    env_file = ROOT / ".env"
+    if env_file.is_file():
+        for line in env_file.read_text(encoding="utf-8", errors="ignore").splitlines():
+            line = line.strip()
+            if not line or line.startswith("#") or "=" not in line:
+                continue
+            k, v = line.split("=", 1)
+            if k.strip() in ("GITHUB_TOKEN", "GH_TOKEN"):
+                return v.strip().strip('"').strip("'")
+    return ""
 
 
 def git(*args, check=False):
@@ -206,9 +227,9 @@ def main():
     r = git("commit", "-m", msg)
     print(r.stdout.strip() or r.stderr.strip())
 
-    token = os.environ.get("GITHUB_TOKEN", "").strip()
+    token = load_token()
     if not token:
-        print("\n未设置 GITHUB_TOKEN 环境变量，跳过推送（可手动 git push）。")
+        print("\n未找到 token（环境变量 GITHUB_TOKEN 或根目录 .env），跳过推送。")
         return 0
 
     remote = git("remote", "get-url", "origin").stdout.strip()

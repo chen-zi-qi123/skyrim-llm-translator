@@ -19,6 +19,15 @@ GitHub 的 `windows-latest` 自带 MSVC 2022 + Windows SDK，**本地零配置**
 
 ## 二、本地构建（完整步骤）
 
+### 0. 取得源码
+
+```powershell
+git clone https://github.com/chen-zi-qi123/skyrim-llm-translator
+cd skyrim-llm-translator
+```
+
+不需要 `--recursive`：CommonLibSSE-NG 没做成 submodule，第 4 步用 zip 方式获取更稳。
+
 ### 1. Visual Studio 2022 生成工具
 
 ```powershell
@@ -30,7 +39,7 @@ winget install --id Microsoft.VisualStudio.2022.BuildTools `
 > 需管理员权限（UAC）。安装约 3~5 GB。
 > 装完应存在：
 > `C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.4x.x`
-> 以及 `C:\Program Files (x86)\Windows Kits\10\Include\10.0.xxxxx.0`
+> 以及 `C:\Program Files (x86)\Windows Kits\10\Include\<SDK 版本，如 10.0.26100.0>`
 
 ### 2. CMake + Ninja（用户级，无需管理员）
 
@@ -58,7 +67,7 @@ git submodule update --init --recursive
 若子模块拉取失败（公司/校园网），可手动下载：
 
 ```powershell
-# 直连 codeload 通常比 git clone 稳
+# 放在仓库根目录执行；直连 codeload 通常比 git clone 稳
 curl.exe -L -o clsse.zip https://codeload.github.com/CharmedBaryon/CommonLibSSE-NG/zip/refs/heads/main
 # 解压后放到 extern/CommonLibSSE-NG
 ```
@@ -179,7 +188,7 @@ target_compile_definitions(target PRIVATE NOMINMAX WIN32_LEAN_AND_MEAN)
 
 ```cpp
 #include "SKSE/Impl/PCH.h"
-#include <RE/B/BSxxx.h>      // ← CLSSE 先
+#include <RE/B/BSScaleformTranslator.h>   // ← CLSSE 先
 #include <SKSE/SKSE.h>
 #include "Util.h"            // ← 内含 <Windows.h>，放后面
 ```

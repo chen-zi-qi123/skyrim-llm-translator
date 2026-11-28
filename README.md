@@ -114,7 +114,7 @@ Language = zh-CN          ; 也可以是 en, ja, ru, ko ...
 ### 本地构建
 
 ```powershell
-git clone --recursive https://github.com/<you>/skyrim-llm-translator
+git clone --recursive https://github.com/chen-zi-qi123/skyrim-llm-translator
 cd skyrim-llm-translator
 cmake --preset release
 cmake --build build/release --config Release
@@ -136,6 +136,9 @@ cmake --build build/release --config Release
 | SKSE64 2.2.6+ | AE 1.6.1170 |
 | Address Library | 必须 |
 | LLM 服务 | 任意 OpenAI 兼容接口（llama.cpp / Ollama / vLLM / 云端） |
+
+> 下面 ini 里的 `ApiKey = 00000000` 是 **llama.cpp 用 `--api-key 00000000` 启动时的默认值**，
+> 不是任何真实凭据。用云端服务时改成你自己的 key，并且**不要提交 `.env` 或改过的 ini**。
 
 ```ini
 [LLM]
@@ -204,10 +207,22 @@ MaxInflight = 8
 改完代码后**不要**直接 `git push`，用带预检的脚本：
 
 ```powershell
-$env:GITHUB_TOKEN = "github_pat_xxx"    # 只放在环境变量里，不要写进任何文件
-python scripts/push.py --build           # 预检 + 本地编译 + 确认后推送
-python scripts/push.py --dry-run         # 只跑预检，不提交不推送
+# 1) 复制模板并填写 token（.env 已被 .gitignore 排除，不会提交，也不会留在命令历史里）
+Copy-Item .env.example .env
+notepad .env            # 填 GITHUB_TOKEN=<你的 token>
+
+# 2) 预检 + 本地编译 + 确认后推送
+python scripts/push.py --build
+
+# 3) 只想看预检结果，不提交不推送
+python scripts/push.py --dry-run
 ```
+
+`push.py` 读取 token 的顺序：环境变量 `GITHUB_TOKEN` → 根目录 `.env`。
+两者都没有时**不会推送**，只提交到本地。token 只在 push 时拼进一次性 URL，不写入 `.git/config`。
+
+`push.py` 读取 token 的顺序：环境变量 `GITHUB_TOKEN` → 仓库根目录 `.env` 中的 `GITHUB_TOKEN=...`。
+两者都没有时**不会推送**，只提交到本地。token 只在 push 时拼进一次性 URL，不写入 `.git/config`。
 
 预检会拦下：
 
