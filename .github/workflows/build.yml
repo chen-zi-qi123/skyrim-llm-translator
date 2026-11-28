@@ -28,6 +28,15 @@ jobs:
           key: vcpkg-${{ runner.os }}-${{ hashFiles('vcpkg.json') }}
           restore-keys: vcpkg-${{ runner.os }}-
 
+      - name: Fetch CommonLibSSE-NG
+        shell: pwsh
+        run: |
+          # 仓库里不包含这个子模块（.gitignore 排除），CI 里现拉
+          if (!(Test-Path extern/CommonLibSSE-NG/CMakeLists.txt)) {
+            New-Item -ItemType Directory -Force -Path extern | Out-Null
+            git clone --depth 1 https://github.com/CharmedBaryon/CommonLibSSE-NG extern/CommonLibSSE-NG
+          }
+
       - name: Bootstrap vcpkg
         shell: pwsh
         run: |
