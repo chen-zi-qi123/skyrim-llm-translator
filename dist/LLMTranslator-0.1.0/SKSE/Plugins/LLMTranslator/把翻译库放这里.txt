@@ -1,7 +1,0 @@
-把翻译库放在这个目录：
-
-    translations.sktr    界面文本库（tools/make_db.py 生成）
-    learned.tsv          运行时学到的条目（插件自动写）
-    untranslated.tsv     未命中清单（插件自动写，用于补齐）
-
-本项目不提供翻译数据。

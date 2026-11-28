@@ -17,3 +17,6 @@ data/
 build-static/
 build-test/
 b*.log
+
+# 发布产物（由 CI 或 scripts/package 生成，不进仓库）
+dist/
