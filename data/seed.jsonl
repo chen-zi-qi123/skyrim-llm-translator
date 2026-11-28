@@ -1,0 +1,2558 @@
+{"src": "Item reference reserved for scripts interaction. This should not appear in your inventory.", "dst": "项目引用保留用于脚本交互。这不应该出现在你的物品栏中。"}
+{"src": "[DD] Aradia Snake Rogue Glove", "dst": "[DD] 阿拉迪亚蛇盗手套"}
+{"src": "Aradia Snake Rogue Glove", "dst": "阿拉迪亚蛇盗手套"}
+{"src": "[DD] Aradia Snake Rogue Boots", "dst": "[DD] 阿拉迪亚蛇盗靴子"}
+{"src": "Aradia Snake Rogue Boots", "dst": "阿拉迪亚蛇盗靴子"}
+{"src": "[DD] Aradia Snake Rogue Belt", "dst": "[DD] 阿拉迪亚蛇盗贞操带"}
+{"src": "Aradia Snake Rogue Belt", "dst": "阿拉迪亚蛇盗贞操带"}
+{"src": "[DD] Aradia Snake Rogue thigh", "dst": "[DD] 阿拉迪亚蛇盗大腿束缚"}
+{"src": "Aradia Snake Rogue thigh", "dst": "阿拉迪亚蛇盗大腿束缚"}
+{"src": "[DD] Aradia Snake Rogue shoulder", "dst": "[DD] 阿拉迪亚蛇盗肩部束缚"}
+{"src": "Aradia Snake Rogue shoulder", "dst": "阿拉迪亚蛇盗肩部束缚"}
+{"src": "[DD] Aradia Snake Rogue Armor Black", "dst": "[DD] 阿拉迪亚蛇盗黑装甲"}
+{"src": "Aradia Snake Rogue Armor Black", "dst": "阿拉迪亚蛇盗黑装甲"}
+{"src": "[DD] Aradia Snake Rogue Belt Black", "dst": "[DD] 阿拉迪亚蛇盗黑贞操带"}
+{"src": "Aradia Snake Rogue Belt Black", "dst": "阿拉迪亚蛇盗黑贞操带"}
+{"src": "[DD] Aradia Snake Rogue Boots Black", "dst": "[DD] 阿拉迪亚蛇盗黑靴子"}
+{"src": "Aradia Snake Rogue Boots Black", "dst": "阿拉迪亚蛇盗黑靴子"}
+{"src": "[DD] Aradia Snake Rogue Glove Black", "dst": "[DD] 阿拉迪亚蛇盗黑手套"}
+{"src": "Aradia Snake Rogue Glove Black", "dst": "阿拉迪亚蛇盗黑手套"}
+{"src": "[DD] Aradia Snake Rogue shoulder Black", "dst": "[DD] 阿拉迪亚蛇盗黑肩部束缚"}
+{"src": "Aradia Snake Rogue shoulder Black", "dst": "阿拉迪亚蛇盗黑肩部束缚"}
+{"src": "[DD] Aradia Snake Rogue thigh Black", "dst": "[DD] 阿拉迪亚蛇盗黑大腿束缚"}
+{"src": "Aradia Snake Rogue thigh Black", "dst": "阿拉迪亚蛇盗黑大腿束缚"}
+{"src": "[DD] Aradia Snake Rogue Armor", "dst": "[DD] 阿拉迪亚蛇盗装甲"}
+{"src": "Aradia Snake Rogue Armor", "dst": "阿拉迪亚蛇盗装甲"}
+{"src": "Chastity Belt (Padded)", "dst": "贞操带（加垫）"}
+{"src": "Chastity Belt (Iron)", "dst": "贞操带（铁制）"}
+{"src": "A lockable chastity belt for females made out of sturdy iron.", "dst": "一款可上锁的女性贞操带，由坚固的铁制成。"}
+{"src": "Collar (Steel)", "dst": "项圈（钢制）"}
+{"src": "Cuffs (Padded) (Arms)", "dst": "镣铐（加垫）（手臂）"}
+{"src": "A set of metal arm and wrist cuffs with soft leather padding.", "dst": "一套带有柔软皮革垫的金属手臂和手腕镣铐。"}
+{"src": "Chastity Bra (Padded)", "dst": "贞操内衣（加垫）"}
+{"src": "A lockable chastity bra made out of metal with a soft inner padding.", "dst": "一款可上锁的女性贞操内衣，由金属制成，内层有柔软的垫子。"}
+{"src": "Cuffs (Padded) (Legs)", "dst": "镣铐（加垫）（腿部）"}
+{"src": "A set of metal leg and ankle cuffs with soft leather padding.", "dst": "一套带有柔软皮革垫的金属腿部和脚踝镣铐。"}
+{"src": "Cuffs (Padded) (Collar)", "dst": "镣铐（加垫）（项圈）"}
+{"src": "A metal collar with soft leather padding.", "dst": "一个带有柔软皮革垫的金属项圈。"}
+{"src": "Cuffs (Padded) (Set)", "dst": "镣铐（加垫）（套装）"}
+{"src": "[DEPRECATED]", "dst": "[已弃用]"}
+{"src": "Plug (Pair) (Primitive)", "dst": "肛塞（成对）（原始）"}
+{"src": "Plug (Pair) (Iron)", "dst": "肛塞（成对）（铁制）"}
+{"src": "Plug (Pair) (Soulgem)", "dst": "肛塞（成对）（灵魂宝石）"}
+{"src": "Plug (Pair) (Inflatable)", "dst": "肛塞（成对）（可充气）"}
+{"src": "Armbinder", "dst": "臂缚"}
+{"src": "Gag (Harness) (Ball)", "dst": "口塞（束缚具）（球形）"}
+{"src": "A lockable head harness that forces a wooden ball between the wearer's lips and makes speaking impossible.", "dst": "一种可锁的头部束缚具，迫使一个木球卡在佩戴者的嘴唇之间，使其无法说话。"}
+{"src": "Gag (Harness) (Ring)", "dst": "口塞（束缚具）（环形）"}
+{"src": "A lockable head harness that forces a metal ring between the wearer's teeth and makes speaking impossible.", "dst": "一种可锁的头部束缚具，迫使一个金属环卡在佩戴者的牙齿之间，使其无法说话。"}
+{"src": "Gag (Harness) (Panel+)", "dst": "口塞（束缚具）（面板+）"}
+{"src": "A lockable head harness that covers the wearer's lips with a leather panel and makes speaking impossible.", "dst": "一种可锁的头部束缚具，用皮革面板覆盖佩戴者的嘴唇，使其无法说话。"}
+{"src": "Blindfold", "dst": "眼罩"}
+{"src": "Gag (Harness) (Panel)", "dst": "口塞（束缚具）（面板）"}
+{"src": "A lockable head harness that forces a metal tube between the wearer's lips and makes speaking impossible", "dst": "一种可锁的头部束缚具，迫使一个金属管卡在佩戴者的嘴唇之间，使其无法说话。"}
+{"src": "Chastity Belt (Padded) (Open)", "dst": "贞操带（加垫）（开放）"}
+{"src": "A lockable chastity belt for females made out of metal with a soft inner padding. A hole at the rear makes long term wear possible.", "dst": "一款专为女性设计的可锁金属贞操带，内层配有柔软填充物。后部的孔洞使长时间佩戴成为可能。"}
+{"src": "Gag (Simple) (Ball)", "dst": "口塞（简易）（球形）"}
+{"src": "A lockable gag that forces a wooden red ball between the wearer's lips and makes speaking impossible.", "dst": "一种可锁的口塞，迫使一个红色木球卡在佩戴者的嘴唇之间，使其无法说话。"}
+{"src": "Gag (Simple) (Ring)", "dst": "口塞（简易）（环形）"}
+{"src": "A lockable gag that forces a metal ring between the wearer's teeth and makes speaking impossible.", "dst": "一种可锁的口塞，迫使一个金属环卡在佩戴者的牙齿之间，使其无法说话。"}
+{"src": "Gag (Simple) (Panel)", "dst": "口塞（简易）（面板）"}
+{"src": "A lockable gag that forces a metal tube between the wearer's lips and makes speaking impossible.", "dst": "一种可锁的口塞，迫使一个金属管卡在佩戴者的嘴唇之间，使其无法说话。"}
+{"src": "Gag (Simple) (Panel+)", "dst": "口塞（简易）（面板+）"}
+{"src": "A lockable gag that covers the wearer's lips with a leather panel and makes speaking impossible.", "dst": "一种可锁的口塞，用皮革面板覆盖佩戴者的嘴唇，使其无法说话。"}
+{"src": "Collar (Leather)", "dst": "项圈（皮革）"}
+{"src": "Harness", "dst": "装置"}
+{"src": "Plug (Anal) (Iron)", "dst": "肛塞（铁制）"}
+{"src": "Plug (Vaginal) (Soulgem)", "dst": "肛塞（灵魂宝石）"}
+{"src": "Plug (Anal) (Soulgem)", "dst": "肛塞（灵魂宝石）"}
+{"src": "Cuffs (Leather) (Legs)", "dst": "镣铐（皮革）（腿部）"}
+{"src": "A set of leather leg cuffs.", "dst": "一副皮革腿部镣铐。"}
+{"src": "Cuffs (Leather) (Arms)", "dst": "镣铐（皮革）（手臂）"}
+{"src": "A set of leather arm cuffs.", "dst": "一副皮革手臂镣铐。"}
+{"src": "Cuffs (Leather) (Collar)", "dst": "镣铐（皮革）（项圈）"}
+{"src": "A leather collar with metal studs and rings.", "dst": "一个带有金属铆钉和环的皮革项圈。"}
+{"src": "Nipple Piercings (Soulgem)", "dst": "乳头穿刺（灵魂宝石）"}
+{"src": "Vaginal Piercing (Soulgem)", "dst": "阴道穿刺 (灵魂宝石)"}
+{"src": "A delicate soul gem piercing intended to decorate a woman's most intimate area.", "dst": "一对精致的灵魂宝石穿刺，用于装饰女性最私密的区域。"}
+{"src": "Posture Collar (Leather)", "dst": "姿势项圈 (皮革)"}
+{"src": "Yoke (Iron)", "dst": "束架 (铁)"}
+{"src": "Restrictive Gloves", "dst": "限制性手套"}
+{"src": "Restrictive Collar", "dst": "限制性项圈"}
+{"src": "Restrictive Chastity Corset (Open)", "dst": "限制性贞操束腰 (开放)"}
+{"src": "Restrictive Corset", "dst": "限制性束腰"}
+{"src": "The Art of Deviance", "dst": "偏离艺术"}
+{"src": "Devious Container", "dst": "邪恶容器"}
+{"src": "Panel Gag Plug", "dst": "面板口塞肛塞"}
+{"src": "精灵耳饰收纳包", "dst": "精灵耳饰收纳包\\n"}
+{"src": "Torture Pole", "dst": "虐待杆"}
+{"src": "X-Cross", "dst": "X型十字架"}
+{"src": "Pole", "dst": "杆"}
+{"src": "Cross", "dst": "十字架"}
+{"src": "Strappado Pole", "dst": "悬吊杆"}
+{"src": "Wooden Horse Pole", "dst": "木马杆"}
+{"src": "Wooden Horse", "dst": "木马"}
+{"src": "Bondage Chair", "dst": "束缚椅"}
+{"src": "Pillory", "dst": "铁架"}
+{"src": "Bondage Pole", "dst": "束缚杆"}
+{"src": "Restraint Post", "dst": "束缚柱"}
+{"src": "Wall Shackles", "dst": "墙镣铐"}
+{"src": "You shouldn't see this. If you do, look away!", "dst": "你不应该看到这个。如果你看到了，请移开视线！"}
+{"src": "Iron Prisoner Chains", "dst": "铁制囚犯镣铐"}
+{"src": "A complete set of irons all connected via a chain.", "dst": "一套完整的镣铐，通过链条连接。"}
+{"src": "Wooden Horse Kit", "dst": "木马套装"}
+{"src": "X-Cross Kit", "dst": "X型十字架套装"}
+{"src": "Cross Kit", "dst": "十字架套装"}
+{"src": "Bondage Chair Kit", "dst": "束缚椅套装"}
+{"src": "Bondage Post Kit", "dst": "束缚柱套装"}
+{"src": "Gallows Pole (Overhead) Kit", "dst": "悬吊架（头顶）套装"}
+{"src": "Gallows Pole (Strappado) Kit", "dst": "悬吊架（悬吊）套装"}
+{"src": "Gallows Pole (Hogtie) Kit", "dst": "悬吊架（倒挂）套装"}
+{"src": "Gallows Pole (Upside Down) Kit", "dst": "悬吊架（捆绑）套装"}
+{"src": "Pillory Kit", "dst": "被审问架套件"}
+{"src": "Restraint Post Kit", "dst": "束缚柱套件"}
+{"src": "Wall Shackles Kit", "dst": "墙镣套件"}
+{"src": "Torture Pole (Variant 1) Kit", "dst": "惩罚柱（变体1）套件"}
+{"src": "Torture Pole (Variant 2) Kit", "dst": "惩罚柱（变体2）套件"}
+{"src": "Torture Pole (Variant 3) Kit", "dst": "惩罚柱（变体3）套件"}
+{"src": "Torture Pole (Variant 4) Kit", "dst": "惩罚柱（变体4）套件"}
+{"src": "Unlock with key", "dst": "用钥匙解锁"}
+{"src": "Try to escape", "dst": "尝试逃脱"}
+{"src": "Examine device", "dst": "检查装置"}
+{"src": "Carry on", "dst": "继续"}
+{"src": "Lock yourself in", "dst": "锁住自己"}
+{"src": "Bondage Play", "dst": "束缚游戏"}
+{"src": "Engage the locks", "dst": "启动锁具"}
+{"src": "Self Bondage Game", "dst": "自缚游戏"}
+{"src": "It's not proper bondage when the locks are not fully engaged and the subject isn't fully stuck in it! You eagerly click the locks shut, satisfied that the device won't come open unless with the proper key.", "dst": "如果锁具没有完全闭合，被束缚者没有完全被固定，这就不算得上正确的束缚！你迫不及待地按下锁具，满意地认为除非使用正确的钥匙，装置不会打开。"}
+{"src": "Ok...", "dst": "好的..."}
+{"src": "You do not have the proper key to unlock this device.", "dst": "你没有正确的钥匙来解锁这个装置。"}
+{"src": "No Key", "dst": "无钥匙"}
+{"src": "Ok", "dst": "好的"}
+{"src": "Not Enough Keys", "dst": "钥匙不足"}
+{"src": "Escape Attempt", "dst": "逃脱尝试"}
+{"src": "Struggle", "dst": "抗争"}
+{"src": "Pick Lock", "dst": "开锁"}
+{"src": "Break Device", "dst": "摧毁装置"}
+{"src": "Nothing", "dst": "没有事"}
+{"src": "Struggle!", "dst": "抗争！"}
+{"src": "See what happens!", "dst": "看看会发生什么！"}
+{"src": "Success! Your struggles have loosed the device enough to allow slipping out of it!", "dst": "成功！你的抗争已经松开了装置，使你可以从中溜出来！"}
+{"src": "Success!", "dst": "成功！"}
+{"src": "Failure", "dst": "失败"}
+{"src": "You try to break open the device....", "dst": "你试图摧毁装置...."}
+{"src": "Break!", "dst": "摧毁！"}
+{"src": "You carefully probe the locks with your pick and try to operate the levers inside...", "dst": "你小心地用开锁工具探测锁，并尝试操作内部的杠杆..."}
+{"src": "Lockpick!", "dst": "开锁工具！"}
+{"src": "Help escape", "dst": "帮助逃脱"}
+{"src": "Help to Struggle", "dst": "帮助挣扎"}
+{"src": "1 Hour", "dst": "1 小时"}
+{"src": "2 Hours", "dst": "2 小时"}
+{"src": "5 Hours", "dst": "5 小时"}
+{"src": "12 Hours", "dst": "12 小时"}
+{"src": "24 Hours", "dst": "24 小时"}
+{"src": "Cancel", "dst": "取消"}
+{"src": "Lock in device", "dst": "锁入装置"}
+{"src": "Set release timer", "dst": "设置释放计时器"}
+{"src": "You wonder if locking yourself into the device is a very smart idea. If you want to experience being locked up, but not get stuck for long, you can set the device to release you after a while. Do you want to", "dst": "你怀疑把自己锁进装置是不是一个很聪明的主意。如果你想体验被锁起来，但不想被困太久，你可以设置装置在一段时间后释放你。你想怎么做？"}
+{"src": "Pick up device", "dst": "捡起装置"}
+{"src": "[DD] Latex Corset Maid - Sleeve Frills", "dst": "[DD] 拉丁材质束腰女仆 - 袖口褶边"}
+{"src": "Latex frills that cling around the wrists like a maid's cuffs. They look like mere decoration, yet they won't tear, and they tighten with every tug.", "dst": "拉丁材质褶边环绕手腕，如同女仆的镣铐。它们看起来只是装饰，却不会撕裂，并且每次拉扯都会收紧。"}
+{"src": "[DD] Latex Corset Maid - Thigh Band", "dst": "[DD] 拉丁材质束腰女仆 - 大腿带"}
+{"src": "A frilled latex band that hugs the thigh. It looks like mere decoration, yet it won't tear, and it tightens with every tug.", "dst": "一条褶边拉丁材质带环绕大腿。它看起来只是装饰，却不会撕裂，并且每次拉扯都会收紧。"}
+{"src": "Latex Corset Maid - Headband", "dst": "拉丁材质束腰女仆 - 头带"}
+{"src": "[DD] Latex Corset Maid - Corset", "dst": "[DD] 拉丁材质束腰女仆 - 束腰"}
+{"src": "A latex corset that cinches the wearer's waist.", "dst": "一件拉丁材质束腰，收紧佩戴者的腰部。"}
+{"src": "[DD] Latex Corset Maid - Bodysuit (Normal, Opaque)", "dst": "[DD] 拉丁材质束腰女仆 - 身体套 (普通, 不透明)"}
+{"src": "A catsuit that shows off the wearer's figure.", "dst": "一件展示佩戴者身材的猫女服。"}
+{"src": "[DD] Latex Corset Maid - Bodysuit (High-leg, Opaque)", "dst": "[DD] 拉丁材质束腰女仆 - 身体套 (高腿, 不透明)"}
+{"src": "[DD] Latex Corset Maid - Bodysuit (High-leg, Semi-transparent)", "dst": "[DD] 拉丁材质束腰女仆 - 身体套 (高腿, 半透明)"}
+{"src": "[DD] Latex Corset Maid - Bodysuit (High-leg, Transparent)", "dst": "[DD] 拉丁材质束腰女仆 - 身体套 (高腿, 透明)"}
+{"src": "[DD] Latex Corset Maid - Bodysuit (Normal, Semi-transparent)", "dst": "[DD] 拉丁材质束腰女仆 - 身体套 (普通, 半透明)"}
+{"src": "[DD] Latex Corset Maid - Bodysuit (Normal, Transparent)", "dst": "[DD] 拉丁材质束腰女仆 - 身体套 (普通, 透明)"}
+{"src": "Devious Curses", "dst": "阴险诅咒"}
+{"src": "Healslut", "dst": "治愈妓女"}
+{"src": "Good Little Slut", "dst": "安分妓女"}
+{"src": "Nocturnal Piercing", "dst": "夜行者穿刺"}
+{"src": "Piercings that grant you invisibility, as long as you are not aroused!", "dst": "一种束缚具，只要你不性奋，它就会让你隐形!"}
+{"src": "Summoner Collar", "dst": "召唤者项圈"}
+{"src": "A collar that will try to make you have sex with summons!", "dst": "一个会试图让你与召唤物发生关系的项圈!"}
+{"src": "Living Latex", "dst": "活体乳胶"}
+{"src": "This skintight catsuit is made of latex that will try to spread to cover your body!", "dst": "这件贴身猫女服由乳胶制成，会试图蔓延覆盖你的身体!"}
+{"src": "Dwarven Cuirass", "dst": "矮人胸甲"}
+{"src": "This dwarven automaton is using you to gain parts!", "dst": "这个矮人自动傀儡正在利用你获取零件!"}
+{"src": "A plug designed to drive you into madness!", "dst": "一个设计用来让你陷入疯狂的肛塞!"}
+{"src": "A set of nipple piercings summoned from Sheogorath's plug!", "dst": "一组从赛博格肛塞召唤而来的乳头穿刺!"}
+{"src": "Lucky Piercings", "dst": "幸运穿刺"}
+{"src": "Tattoo Removal Charm", "dst": "消除纹身符咒"}
+{"src": "Volatile Gem", "dst": "易爆宝石"}
+{"src": "Warding Charm", "dst": "防护符咒"}
+{"src": "Frigid Wash", "dst": "冰冷清洗"}
+{"src": "A steel collar that encompasses the whole neck to ensure proper posture.", "dst": "一个覆盖整个颈部的钢制项圈，以确保正确的姿势。"}
+{"src": "A sturdy leather collar with a metal ring attached at the front.", "dst": "一款坚固的皮革项圈，前部附带一个金属环。"}
+{"src": "Plug (Vaginal) (Iron)", "dst": "肛塞（铁制）\\n"}
+{"src": "An iron anal plug that fills the wearer with a profound sense of fullness.", "dst": "一款铁制肛塞，能让佩戴者感受到深刻的充实感。\\n"}
+{"src": "Plug (Vaginal) (Primitive)", "dst": "肛塞（原始）\\n"}
+{"src": "Plug (Anal) (Primitive)", "dst": "肛塞（原始）\\n"}
+{"src": "A primitive anal plug that fills the wearer with a profound sense of fullness.", "dst": "一款原始肛塞，能让佩戴者感受到深刻的充实感。\\n"}
+{"src": "A soul gem anal plug that fills the wearer with a profound sense of fullness.", "dst": "一款灵魂宝石肛塞，能让佩戴者感受到深刻的充实感。\\n"}
+{"src": "Plug (Vaginal) (Inflatable)", "dst": "肛塞（可充气）\\n"}
+{"src": "Plug (Anal) (Inflatable)", "dst": "肛塞（可充气）\\n"}
+{"src": "An inflatable anal plug that fills the wearer with a profound sense of fullness.", "dst": "一款可充气肛塞，能让佩戴者感受到深刻的充实感。\\n"}
+{"src": "Punishment Pillory Kit", "dst": "惩罚被审问架套装\\n"}
+{"src": "Black Leather Straitjacket Dress, Elegant", "dst": "黑色皮革束缚连衣裙，优雅款"}
+{"src": "Red Leather Straitjacket Dress, Elegant", "dst": "红色皮革束缚连衣裙，优雅款"}
+{"src": "White Leather Straitjacket Dress, Elegant", "dst": "白色皮革束缚连衣裙，优雅款"}
+{"src": "Black Leather Straitjacket Dress, Elegant (Open)", "dst": "黑色皮革束缚连衣裙，优雅款（开放）"}
+{"src": "Red Leather Straitjacket Dress, Elegant (Open)", "dst": "红色皮革束缚连衣裙，优雅款（开放）"}
+{"src": "White Leather Straitjacket Dress, Elegant (Open)", "dst": "白色皮革束缚连衣裙，优雅款（开放）"}
+{"src": "Black Leather Straitjacket Dress (Open)", "dst": "黑色皮革束缚连衣裙（开放）"}
+{"src": "This straitjacket dress completely immobilizes a subject's arms and also restricts her to very small steps only.", "dst": "这款束缚连衣裙完全限制了受缚者的手臂活动，同时限制她只能迈出非常小的步子。"}
+{"src": "Black Leather Straitjacket Dress (Cleavage)", "dst": "黑色皮革束缚连衣裙（露胸款）"}
+{"src": "Red Leather Straitjacket Dress (Cleavage)", "dst": "红色皮革束缚上衣连衣裙（露胸）\\n1. 红色皮革束缚上衣连衣裙（开放）\\n2. 白色皮革束缚上衣连衣裙（露胸）\\n3. 白色皮革束缚上衣连衣裙（开放）\\n4. 白色皮革头罩\\n5. 一个带有可锁项圈的皮革头罩，没有正确钥匙无法移除。\\n6. 红色皮革口塞\\n7. 一个可锁头罩，向所有人显示佩戴者嘴巴被强制保持张开，无法说话。\\n8. 红色黑曜石贞操束腰，无项圈\\n9. 由多个金属环和皮革带组成的复杂束腰，经过黑曜石溶液转化。此变体还锁住受控者阴道在紧贴的皮革盾牌下。\\n10. 红色光泽贞操带（加垫）（开放）\\n11. 由金属制成的可锁贞操带，内层有柔软垫层。后部的孔洞使长期佩戴成为可能。\\n12. 白色光泽贞操带（加垫）（开放）\\n13. 红色黑曜石头罩\\n14. 一个带有可锁项圈的黑曜石头罩，没有正确钥匙无法移除。\\n15. 白色黑曜石头罩\\n16. 红色黑曜石面具（开放眼睛）\\n17. 一个带有可锁项圈的黑曜石面具，没有正确钥匙无法移除。\\n18. 红色光泽贞操内衣（加垫）\\n19. 由金属制成的可锁贞操内衣，内层有柔软垫层。\\n20. 白色光泽贞操内衣（加垫）\\n21. 透明猫女服\\n22. 这款贴身猫女服会让人无法想象佩戴者的身形。\\n23. 白色黑曜石面具（开放眼睛）\\n24. 红色黑曜石面具（开放）"}
+{"src": "Red Ebonite Mask (Open Face)", "dst": "红色乌木面具（开放式）"}
+{"src": "Red Lustrous Collar (Padded) (Posture)", "dst": "红色光泽项圈（加垫）（姿势）"}
+{"src": "A steel collar meant to ensure proper posture by covering the whole neck.", "dst": "一个金属项圈，通过覆盖整个脖子来确保正确姿势。"}
+{"src": "White Lustrous Collar (Padded) (Posture)", "dst": "白色光泽项圈（加垫）（姿势）"}
+{"src": "Black Lustrous Collar (Padded)", "dst": "黑色光泽项圈（加垫）"}
+{"src": "Red Lustrous Collar (Padded)", "dst": "红色光泽项圈（加垫）"}
+{"src": "White Lustrous Collar (Padded)", "dst": "白色光泽项圈（加垫）"}
+{"src": "Black Lustrous Cuffs (Padded) (Legs)", "dst": "黑色光泽镣铐（加垫）（腿部）"}
+{"src": "Red Lustrous Cuffs (Padded) (Legs)", "dst": "红色光泽镣铐（加垫）（腿部）"}
+{"src": "White Lustrous Cuffs (Padded) (Legs)", "dst": "白色光泽镣铐（加垫）（腿部）"}
+{"src": "Black Lustrous Cuffs (Padded) (Arms)", "dst": "黑色光泽镣铐（加垫）（手臂）"}
+{"src": "Red Lustrous Cuffs (Padded) (Arms)", "dst": "红色光泽镣铐（加垫）（手臂）"}
+{"src": "White Lustrous Cuffs (Padded) (Arms)", "dst": "白色光泽镣铐（加垫）（手臂）"}
+{"src": "Red Ebonite Gag (Large Ball) (Simple)", "dst": "红色乌木口塞（大球）（简单）"}
+{"src": "Red Ebonite Gag (Large Ball) (Harness)", "dst": "红色乌木口塞（大球）（束具）"}
+{"src": "Black Leather Gag (Large Ball) (Harness)", "dst": "黑色皮革口塞（大球）（束具）"}
+{"src": "Black Leather Gag (Large Ball) (Simple)", "dst": "黑色皮革口塞（大球）（简单）"}
+{"src": "Black Leather Chastity Harness, No Collar", "dst": "黑色皮革贞操束腰，无项圈\\n"}
+{"src": "Black Leather Restrictive Chastity Corset", "dst": "黑色皮革限制性贞操束腰\\n"}
+{"src": "Black Leather Restrictive Chastity Corset, Open", "dst": "黑色皮革限制性贞操束腰，开放\\n"}
+{"src": "Black Leather Chastity Harness", "dst": "黑色皮革贞操束腰\\n"}
+{"src": "Red Leather Restrictive Chastity Corset", "dst": "红色皮革限制性贞操束腰\\n"}
+{"src": "Red Leather Restrictive Chastity Corset, Open", "dst": "红色皮革限制性贞操束腰，开放\\n"}
+{"src": "White Leather Restrictive Chastity Corset, Open", "dst": "白色皮革限制性贞操束腰，开放\\n"}
+{"src": "Red Ebonite Straitjacket, Catsuit", "dst": "红色乌木束缚手套, 猫装"}
+{"src": "Red Ebonite Straitjacket, Catsuit (Open)", "dst": "红色乌木束缚手套, 猫装 (开放)"}
+{"src": "Red Ebonite Straitjacket, Catsuit (Topless)", "dst": "红色乌木束缚手套, 猫装 (无上装)"}
+{"src": "White Ebonite Straitjacket, Catsuit", "dst": "白色乌木束缚手套, 猫装"}
+{"src": "White Ebonite Straitjacket, Catsuit (Open)", "dst": "白色乌木束缚手套, 猫装 (开放)"}
+{"src": "White Ebonite Straitjacket, Catsuit (Topless)", "dst": "白色乌木束缚手套, 猫装 (无上装)"}
+{"src": "Red Ebonite Boxbinder", "dst": "红色乌木臂缚装置"}
+{"src": "This boxbinder immobilizes a subject's arms on her back. At least in a halfway comfortable position...", "dst": "这个臂缚装置将被束缚者的双臂固定在背后。至少在半舒适的姿势中..."}
+{"src": "White Ebonite Boxbinder", "dst": "白色乌木臂缚装置"}
+{"src": "Wooden Yoke", "dst": "木制枷锁"}
+{"src": "Black Leather Blindfold (Unlocked)", "dst": "黑色皮革眼罩 (未锁定)"}
+{"src": "Black Leather Slave Harness (Unlocked)", "dst": "黑色皮革奴隶束腰 (未锁定)"}
+{"src": "Iron Ring Slave Boots (Unlocked)", "dst": "铁环奴隶靴 (未锁定)"}
+{"src": "Black Ebonite Collar (Harness)", "dst": "黑色乌木项圈 (束腰)"}
+{"src": "Red Leather Straitjacket Dress (Open)", "dst": "红色皮革束缚上衣连衣裙（开放式）\\n"}
+{"src": "White Leather Straitjacket Dress (Cleavage)", "dst": "白色皮革束缚上衣连衣裙（露胸）\\n"}
+{"src": "White Leather Straitjacket Dress (Open)", "dst": "白色皮革束缚上衣连衣裙（开放式）\\n"}
+{"src": "White Leather Hood", "dst": "白色皮革头罩\\n"}
+{"src": "A leather hood with a lockable collar that cannot be removed without the proper key.", "dst": "一个带有可锁项圈的皮革头罩，没有正确钥匙无法移除。\\n"}
+{"src": "Red Ebonite Chastity Harness, No Collar", "dst": "红色黑曜石贞操束腰，无项圈\\n"}
+{"src": "Red Lustrous Chastity Belt (Padded) (Open)", "dst": "红色光泽贞操束腰（加垫）（开放式）\\n"}
+{"src": "White Lustrous Chastity Belt (Padded) (Open)", "dst": "白色光泽贞操束腰（加垫）（开放式）\\n"}
+{"src": "Red Ebonite Hood", "dst": "红色黑曜石头罩\\n"}
+{"src": "An Ebonite hood with a lockable collar that cannot be removed without the proper key.", "dst": "一个带有可锁项圈的黑曜石头罩，没有正确钥匙无法移除。\\n"}
+{"src": "White Ebonite Hood", "dst": "白色黑曜石头罩\\n"}
+{"src": "Red Ebonite Mask (Open Eyes)", "dst": "红色黑曜石面具（开放式眼睛）\\n"}
+{"src": "An Ebonite mask with a lockable collar that cannot be removed without the proper key.", "dst": "一个带有可锁项圈的黑曜石面具，没有正确钥匙无法移除。\\n"}
+{"src": "Red Lustrous Chastity Bra (Padded)", "dst": "红色光泽贞操内衣（加垫）\\n"}
+{"src": "White Lustrous Chastity Bra (Padded)", "dst": "白色光泽贞操内衣（加垫）\\n"}
+{"src": "Transparent Catsuit", "dst": "透明猫女服\\n"}
+{"src": "White Ebonite Mask (Open Eyes)", "dst": "白色黑曜石面具（开放式眼睛）\\n"}
+{"src": "Red Ebonite Mask (Open)", "dst": "红色黑曜石面具（开放式）\\n"}
+{"src": "Red Leather Gag (Large Ball) (Simple)", "dst": "红色皮革口塞（大球型）（简单型）\\n"}
+{"src": "White Ebonite Gag (Large Ball) (Harness)", "dst": "白色象牙口塞（大球）（束具）"}
+{"src": "White Ebonite Gag (Large Ball) (Simple)", "dst": "白色象牙口塞（大球）（简单）"}
+{"src": "White Leather Gag (Large Ball) (Harness)", "dst": "白色皮革口塞（大球）（束具）"}
+{"src": "White Leather Gag (Large Ball) (Simple)", "dst": "白色皮革口塞（大球）（简单）"}
+{"src": "Black Rope Collar", "dst": "黑色绳索项圈"}
+{"src": "A collar made of rope.", "dst": "由绳索制成的项圈。"}
+{"src": "Red Rope Collar", "dst": "红色绳索项圈"}
+{"src": "White Rope Collar", "dst": "白色绳索项圈"}
+{"src": "Black Rope Ball Gag", "dst": "黑色绳索球口塞"}
+{"src": "A gag that forces a rope ball between the wearer's lips and makes speaking impossible.", "dst": "一种迫使绳索球卡在佩戴者嘴唇之间并使其无法说话的口塞。"}
+{"src": "Red Rope Ball Gag", "dst": "红色绳索球口塞"}
+{"src": "White Rope Ball Gag", "dst": "白色绳索球口塞"}
+{"src": "Black Rope Bit Gag", "dst": "黑色绳索衔铁口塞"}
+{"src": "A gag that forces a rope bit between the wearer's lips and makes speaking impossible.", "dst": "一种迫使绳索衔铁卡在佩戴者嘴唇之间并使其无法说话的口塞。"}
+{"src": "Red Rope Bit Gag", "dst": "红色绳索衔铁口塞"}
+{"src": "Black Leather Straitjacket Dress, Elegant (Topless)", "dst": "黑色皮革束缚连衣裙，优雅（无胸）"}
+{"src": "Red Leather Straitjacket Dress, Elegant (Topless)", "dst": "红色皮革束缚连衣裙，优雅（无胸）"}
+{"src": "White Leather Straitjacket Dress, Elegant (Topless)", "dst": "白色皮革束缚连衣裙，优雅（无胸）"}
+{"src": "Black Ebonite Straitjacket Dress, Elegant (Topless)", "dst": "黑色象牙束缚连衣裙，优雅（无胸）"}
+{"src": "Red Ebonite Straitjacket Dress, Elegant (Topless)", "dst": "红色象牙束缚连衣裙，优雅（无胸）"}
+{"src": "White Ebonite Straitjacket Dress, Elegant (Topless)", "dst": "白色象牙束缚连衣裙，优雅（无胸）"}
+{"src": "Red Leather Slave Harness, No Collar", "dst": "红色皮革奴隶束具，无项圈"}
+{"src": "Black Leather Slave Harness, No Collar", "dst": "黑色皮革奴隶束具，无项圈"}
+{"src": "A lockable armbinder for females made out of Ebonite, with sturdy reinforcing straps.", "dst": "可锁项圈束缚手套（女性）由乌木制成，配有坚固的加固带。"}
+{"src": "Black Ebonite Collar", "dst": "黑色乌木项圈"}
+{"src": "Black Ebonite Cuffs (Arms)", "dst": "黑色乌木束缚手套（手臂）"}
+{"src": "A set of Ebonite arm cuffs.", "dst": "一套乌木手臂束缚手套"}
+{"src": "Black Ebonite Cuffs (Legs)", "dst": "黑色乌木束缚手套（腿部）"}
+{"src": "A set of Ebonite leg cuffs.", "dst": "一套乌木腿部束缚手套"}
+{"src": "Black Ebonite Gag (Ball) (Harness)", "dst": "黑色乌木口塞（球形）（束具）"}
+{"src": "Black Ebonite Gag (Ring) (Harness)", "dst": "黑色乌木口塞（环形）（束具）"}
+{"src": "Black Ebonite Gag (Panel) (Harness)", "dst": "黑色乌木口塞（面板）（束具）"}
+{"src": "Black Ebonite Gag (Ball) (Simple)", "dst": "黑色乌木口塞（球形）（简易）"}
+{"src": "Black Ebonite Gag (Ring) (Simple)", "dst": "黑色乌木口塞（环形）（简易）"}
+{"src": "Black Ebonite Collar (Posture)", "dst": "黑色乌木项圈（姿势）"}
+{"src": "White Leather Collar (Harness)", "dst": "白色皮革项圈（束具）"}
+{"src": "White Ebonite Collar (Harness)", "dst": "白色乌木项圈（束缚带）"}
+{"src": "White Leather Collar", "dst": "白色皮革项圈"}
+{"src": "White Ebonite Collar", "dst": "白色乌木项圈"}
+{"src": "White Leather Cuffs (Arms)", "dst": "白色皮革镣铐（手臂）"}
+{"src": "White Ebonite Cuffs (Arms)", "dst": "白色乌木镣铐（手臂）"}
+{"src": "White Leather Cuffs (Legs)", "dst": "白色皮革镣铐（腿部）"}
+{"src": "White Ebonite Cuffs (Legs)", "dst": "白色乌木镣铐（腿部）"}
+{"src": "White Leather Gag (Ball) (Harness)", "dst": "白色皮革口塞（球形）（束缚带）"}
+{"src": "White Ebonite Gag (Ball) (Harness)", "dst": "白色乌木口塞（球形）（束缚带）"}
+{"src": "White Leather Gag (Ring) (Harness)", "dst": "白色皮革口塞（环形）（束缚带）"}
+{"src": "White Ebonite Gag (Ring) (Harness)", "dst": "白色乌木口塞（环形）（束缚带）"}
+{"src": "White Leather Gag (Panel) (Harness)", "dst": "白色皮革口塞（面板）（束缚带）"}
+{"src": "White Ebonite Gag (Panel) (Harness)", "dst": "白色乌木口塞（面板）（束缚带）"}
+{"src": "White Leather Gag (Ball) (Simple)", "dst": "白色皮革口塞（球形）（简单）"}
+{"src": "A lockable gag that forces a wooden ball between the wearer's lips and makes speaking impossible.", "dst": "一个可上锁的口塞，迫使佩戴者将木球卡在嘴唇之间并使说话变得不可能。\\n1. 白色象牙口塞（球形）（简易）\\n2. 白色皮革口塞（环形）（简易）\\n3. 白色象牙口塞（环形）（简易）\\n4. 白色皮革项圈（姿势）\\n5. 一个包裹整个颈部的皮革项圈，确保正确姿势。\\n6. 白色象牙项圈（姿势）\\n7. 红色皮革贞操束腰\\n8. 红色象牙贞操束腰\\n9. 红色皮革项圈（束腰）\\n10. 红色象牙项圈（束腰）\\n11. 红色皮革臂缚\\n12. 红色象牙臂缚\\n13. 红色皮革项圈\\n14. 红色象牙项圈\\n15. 红色皮革镣铐（手臂）\\n16. 红色象牙镣铐（手臂）\\n17. 红色皮革镣铐（腿部）\\n18. 红色象牙镣铐（腿部）\\n19. 红色皮革眼罩\\n20. 红色象牙眼罩\\n21. 红色皮革口塞（球形）（束腰）\\n22. 红色象牙口塞（球形）（束腰）\\n23. 红色皮革口塞（环形）（束腰）\\n24. 红色象牙口塞（环形）（束腰）"}
+{"src": "Red Leather Gag (Panel) (Harness)", "dst": "红色皮革口塞（面板）（束腰）"}
+{"src": "Red Ebonite Gag (Panel) (Harness)", "dst": "红色乌木口塞（面板）（束具）"}
+{"src": "Red Leather Gag (Ball) (Simple)", "dst": "红色皮革口塞（球形）（简易）"}
+{"src": "Red Ebonite Gag (Ball) (Simple)", "dst": "红色乌木口塞（球形）（简易）"}
+{"src": "Red Leather Gag (Ring) (Simple)", "dst": "红色皮革口塞（环形）（简易）"}
+{"src": "Red Ebonite Gag (Ring) (Simple)", "dst": "红色乌木口塞（环形）（简易）"}
+{"src": "Red Leather Collar (Posture)", "dst": "红色皮革项圈（姿势）"}
+{"src": "Red Ebonite Collar (Posture)", "dst": "红色乌木项圈（姿势）"}
+{"src": "Red Leather Pony Boots", "dst": "红色皮革小马靴"}
+{"src": "Red Ebonite Pony Boots", "dst": "红色乌木小马靴"}
+{"src": "Black Ebonite Harness (Unlocked)", "dst": "黑色乌木束具（未上锁）"}
+{"src": "This tight harness offers the slave the slimmest of coverage, and mostly serves to accent her other 'assets'.", "dst": "这款紧身束具为奴隶提供最贴身的覆盖，主要作用是突出她的其他“资产”。"}
+{"src": "White Slave Harness (Unlocked)", "dst": "白色奴隶束具（未上锁）"}
+{"src": "White Ebonite Slave Harness (Unlocked)", "dst": "白色乌木奴隶束具（未上锁）"}
+{"src": "Red Leather Slave Harness (Unlocked)", "dst": "红色皮革奴隶束具（未上锁）"}
+{"src": "Red Ebonite Slave Harness (Unlocked)", "dst": "红色乌木奴隶束具（未上锁）"}
+{"src": "Black Ebonite Blindfold (Custom)", "dst": "黑色乌木眼罩（定制）"}
+{"src": "White Leather Blindfold (Custom)", "dst": "白色皮革眼罩（定制）"}
+{"src": "White Ebonite Blindfold (Custom)", "dst": "白色乌木眼罩（定制）"}
+{"src": "Red Leather Blindfold (Custom)", "dst": "红色皮革眼罩（定制）"}
+{"src": "Red Ebonite Blindfold (Custom)", "dst": "红色乌木眼罩（自定义）"}
+{"src": "Red Leather Blindfold (Unlocked)", "dst": "红色皮革眼罩（解锁）"}
+{"src": "Red Ebonite Blindfold (Unlocked)", "dst": "红色乌木眼罩（解锁）"}
+{"src": "Plug (Greater Soulgem) (Vaginal)", "dst": "肛塞（大灵魂宝石）（阴道）"}
+{"src": "Plug (Greater Soulgem) (Anal)", "dst": "肛塞（大灵魂宝石）（肛门）"}
+{"src": "A greater soul gem anal plug capable of providing stronger vibrations to the wearer.", "dst": "一个大灵魂宝石肛门肛塞，能够为佩戴者提供更强的震动。"}
+{"src": "Plug (Grand Soulgem) (Vaginal)", "dst": "肛塞（大灵魂宝石）（阴道）"}
+{"src": "A grand soul gem vaginal plug capable of providing very powerful stimulation to the wearer.", "dst": "一个大灵魂宝石阴道肛塞，能够为佩戴者提供非常强大的刺激。"}
+{"src": "Plug (Grand Soulgem) (Anal)", "dst": "肛塞（大灵魂宝石）（肛门）"}
+{"src": "A grand soul gem anal plug capable of providing very powerful stimulation to the wearer.", "dst": "一个大灵魂宝石肛门肛塞，能够为佩戴者提供非常强大的刺激。"}
+{"src": "Plug (Black Soulgem) (Vaginal)", "dst": "肛塞（黑灵魂宝石）（阴道）"}
+{"src": "A black soul gem vaginal plug capable of providing both intense pleasure and pain.", "dst": "一个黑灵魂宝石阴道肛塞，能够为佩戴者提供强烈的愉悦和疼痛。"}
+{"src": "Plug (Black Soulgem) (Anal)", "dst": "肛塞（黑灵魂宝石）（肛门）"}
+{"src": "A black soul gem anal plug capable of providing both intense pleasure and pain.", "dst": "一个黑灵魂宝石肛门肛塞，能够为佩戴者提供强烈的愉悦和疼痛。"}
+{"src": "Plug (Filled Soulgem) (Vaginal)", "dst": "肛塞（填充灵魂宝石）（阴道）"}
+{"src": "A filled black soulgem vaginal plug with unpredictable effects.", "dst": "一个填充黑灵魂宝石的阴道肛塞，效果难以预测。"}
+{"src": "Plug (Filled Soulgem) (Anal)", "dst": "肛塞（填充灵魂宝石）（肛门）"}
+{"src": "A filled black soul gem anal plug with unpredictable effects.", "dst": "一个装满黑色灵魂宝石的肛塞，效果难以预测。"}
+{"src": "Plug (Shock) (Vaginal)", "dst": "肛塞 (电击) (阴道)"}
+{"src": "A shocking soul gem vaginal plug fit for naughty little slaves.", "dst": "一个适合调皮小奴隶的电击灵魂宝石阴道塞。"}
+{"src": "Plug (Shock) (Anal)", "dst": "肛塞 (电击) (肛门)"}
+{"src": "A shocking soul gem anal plug fit for naughty little slaves.", "dst": "一个适合调皮小奴隶的电击灵魂宝石肛塞。"}
+{"src": "Jeweled Piercings (Clitoral) (Common Soulgem)", "dst": "珠宝穿刺 (阴蒂) (普通灵魂宝石)"}
+{"src": "Jeweled Piercings (Nipples) (Common Soulgem)", "dst": "珠宝穿刺 (乳头) (普通灵魂宝石)"}
+{"src": "Jeweled Piercings (Clitoral) (Shock)", "dst": "珠宝穿刺 (阴蒂) (电击)"}
+{"src": "Jeweled Piercings (Nipples) (Shock)", "dst": "珠宝穿刺 (乳头) (电击)"}
+{"src": "Red Ebonite Slave Harness", "dst": "红色骨制奴隶束腰"}
+{"src": "Red Leather Slave Harness", "dst": "红色皮革奴隶束腰"}
+{"src": "Iron Scold's Bridle (Light)", "dst": "铁制责骂缰绳（轻型）"}
+{"src": "A lockable metal frame enclosing the head and forcing a gag between her lips.", "dst": "一个可上锁的金属框架，包围头部并在唇间强制放置口塞。"}
+{"src": "Iron Scold's Bridle", "dst": "铁质责骂缰绳"}
+{"src": "Iron Scold's Bridle (Heavy)", "dst": "铁质责骂缰绳（重型）"}
+{"src": "Rusty Iron Scold's Bridle (Light)", "dst": "生锈铁质责骂缰绳（轻型）"}
+{"src": "Rusty Iron Scold's Bridle", "dst": "生锈铁质责骂缰绳"}
+{"src": "Rusty Iron Scold's Bridle (Heavy)", "dst": "生锈铁质责骂缰绳（重型）"}
+{"src": "Iron Pear of Anguish (Anal)", "dst": "铁质痛苦梨（肛门）"}
+{"src": "Iron Pear of Anguish (Chain) (Anal)", "dst": "铁质痛苦梨（链条）（肛门）"}
+{"src": "Iron Pear of Anguish (Sign) (Anal)", "dst": "铁质痛苦梨（标志）（肛门）"}
+{"src": "Iron Pear of Anguish (Bell) (Anal)", "dst": "铁质痛苦梨（铃铛）（肛门）"}
+{"src": "Iron Pear of Anguish (Vaginal)", "dst": "铁质痛苦梨（阴道）"}
+{"src": "Iron Pear of Anguish (Chain) (Vaginal)", "dst": "铁质痛苦梨（链条）（阴道）"}
+{"src": "Iron Pear of Anguish (Bell) (Vaginal)", "dst": "铁质痛苦梨（铃铛）（阴道）"}
+{"src": "Iron Chain Harness (Body)", "dst": "铁质链条束身带（全身）"}
+{"src": "A heavy chain harness designed both to restrain and weigh down the subject locked in it.", "dst": "一种重型链条束缚带，既用于束缚也被设计成让被束缚者承受重量。"}
+{"src": "Iron Chain Harness (Legs)", "dst": "铁质链条束身带（腿部）"}
+{"src": "Iron Chain Harness (Arms)", "dst": "铁质链条束身带（手臂）"}
+{"src": "A chain harness for the arms that can be used to restrict a subject's movement as much or little as desired.", "dst": "用于限制被束缚者手臂活动的链条束缚装置，可根据需要限制其活动幅度。"}
+{"src": "Iron Chain Harness (Bra)", "dst": "铁质链条束身带（胸罩）"}
+{"src": "A chain harness designed for squeezing female breasts in a painful position.", "dst": "一种设计用于将女性乳房挤压在痛苦位置的链条束缚装置。"}
+{"src": "Iron Chain Harness (Ankles)", "dst": "铁质链条束身带（脚踝）"}
+{"src": "A set of ankle shackles designed to be used with a full body chain harness.", "dst": "一副脚踝镣铐，设计用于与全身锁链束缚具搭配使用。"}
+{"src": "Iron Chain Harness (Wrists)", "dst": "铁链束缚具（手腕）"}
+{"src": "Iron Chain Harness (Nipple Chain)", "dst": "铁链束缚具（乳头链）"}
+{"src": "A nipple piercing with chains that can be attached to a collar.", "dst": "一个带有链条的乳头穿刺，可连接到项圈上。"}
+{"src": "Iron Chain Harness", "dst": "铁链束缚具"}
+{"src": "Iron Gag (Choke Pear)", "dst": "铁口塞（窒息梨）"}
+{"src": "A pear-shaped instrument consisting of four leaves that can be opened inside a subject's mouth by turning the lockable screw at the top, to silence and choke her as desired.", "dst": "一个梨形装置，由四片叶子组成，通过顶部可锁定的螺丝旋转，可打开并放入被束缚者口中，以达到静音和窒息的效果。"}
+{"src": "Iron Collar (Nipple Chain)", "dst": "铁项圈（乳头链）"}
+{"src": "An iron collar with attached nipple chains.", "dst": "一个带有乳头链条的铁项圈。"}
+{"src": "Iron Collar", "dst": "铁项圈"}
+{"src": "A black iron collar.", "dst": "一个黑色铁项圈。"}
+{"src": "Rusty Iron Collar", "dst": "生锈铁项圈"}
+{"src": "A rusty iron collar.", "dst": "一个生锈的铁项圈。"}
+{"src": "Rusty Iron Chain Harness (Arms)", "dst": "生锈铁链束缚具（手臂）"}
+{"src": "Rusty Iron Chain Harness (Body)", "dst": "生锈铁链束缚具（身体）"}
+{"src": "Rusty Iron Chain Harness (Ankles)", "dst": "生锈铁链束缚具（脚踝）"}
+{"src": "Rusty Iron Chain Harness (Bra)", "dst": "生锈铁链束缚具（胸罩）"}
+{"src": "Rusty Iron Pear of Anguish (Chain) (Vaginal)", "dst": "生锈铁痛苦梨（链子）（阴道）"}
+{"src": "Rusty Iron Gag (Choke Pear)", "dst": "锈铁口塞（窒息梨）"}
+{"src": "Rusty Iron Chain Harness (Wrists)", "dst": "黑色皮革手腕锁链束具"}
+{"src": "Black Leather Hobble Dress (Extreme)", "dst": "黑色皮革窄摆裙（极端）"}
+{"src": "This extremely tight dress will prohibit its wearer from taking any but the smallest steps.", "dst": "这条极其紧身的裙子会阻止穿着者迈出任何除了最小步伐以外的步子。"}
+{"src": "Black Leather Slave Ballet Heels", "dst": "黑色皮革奴隶芭蕾高跟鞋"}
+{"src": "Red Leather Slave Ballet Heels", "dst": "红色皮革奴隶芭蕾高跟鞋"}
+{"src": "White Leather Slave Ballet Heels", "dst": "白色皮革奴隶芭蕾高跟鞋"}
+{"src": "Red Leather Hobble Dress (Extreme)", "dst": "红色皮革窄摆裙（极端）"}
+{"src": "White Leather Hobble Dress (Extreme)", "dst": "白色皮革窄摆裙（极端）"}
+{"src": "Red Leather Hobble Dress (Open)", "dst": "红色皮革窄摆裙（开放）"}
+{"src": "White Leather Hobble Dress (Open)", "dst": "白色皮革窄摆裙（开放）"}
+{"src": "Black Leather Hobble Dress (Open)", "dst": "黑色皮革窄摆裙（开放）"}
+{"src": "White Leather Hobble Dress (Extreme) (Open)", "dst": "白色皮革窄摆裙（极端）（开放）"}
+{"src": "Red Leather Hobble Dress (Extreme) (Open)", "dst": "红色皮革窄摆裙（极端）（开放）"}
+{"src": "Black Leather Hobble Dress (Extreme) (Open)", "dst": "黑色皮革窄摆裙（极端）（开放）"}
+{"src": "Black Leather Hobble Dress (Elegant)", "dst": "黑色皮革窄摆裙（优雅）"}
+{"src": "Red Leather Hobble Dress (Elegant)", "dst": "红色皮革窄摆裙（优雅）"}
+{"src": "White Leather Hobble Dress (Elegant)", "dst": "白色皮革窄摆裙（优雅）"}
+{"src": "This straitjacket completely immobilizes a subject's arms.", "dst": "这个束缚手套完全限制了被束缚者的手臂。"}
+{"src": "Iron Collar (Short Chain)", "dst": "铁制项圈 (短链)"}
+{"src": "A sturdy iron collar with a short chain dangling from it.", "dst": "一个结实的铁制项圈，带有一条短链垂挂。"}
+{"src": "Iron Collar (Medium Chain)", "dst": "铁制项圈 (中链)"}
+{"src": "A sturdy iron collar with a heavy chain attached.", "dst": "一个结实的铁制项圈，附有一条重链。"}
+{"src": "Iron Collar (Lengthy Chain)", "dst": "铁制项圈 (长链)"}
+{"src": "A sturdy iron collar with a significant length of chain hanging from it.", "dst": "一个结实的铁制项圈，带有一条较长的链子垂挂。"}
+{"src": "Iron Collar (Long Chain)", "dst": "铁制项圈 (长链)"}
+{"src": "Rusty Iron Collar (Short Chain)", "dst": "生锈铁制项圈 (短链)"}
+{"src": "A rusty iron collar with a short chain dangling from it.", "dst": "一个生锈的铁制项圈，带有一条短链垂挂。"}
+{"src": "Rusty Iron Collar (Medium Chain)", "dst": "生锈铁制项圈 (中链)"}
+{"src": "A rusty iron collar with a heavy chain attached.", "dst": "一个生锈的铁制项圈，附有一条重链。"}
+{"src": "Rusty Iron Collar (Lengthy Chain)", "dst": "生锈铁制项圈 (长链)"}
+{"src": "A rusty iron collar with a significant length of chain hanging from it.", "dst": "一个生锈的铁制项圈，带有一条较长的链子垂挂。"}
+{"src": "Rusty Iron Collar (Long Chain)", "dst": "生锈铁制项圈 (长链)"}
+{"src": "A simple iron plug with a ponytail made of hair.", "dst": "一个简单的铁制肛塞，带有一条由头发制成的马尾。"}
+{"src": "Plug (Tail) (\"Vör\")", "dst": "肛塞 (尾巴) (\"Vör\")"}
+{"src": "A simple iron plug with a braided tail made of hair.", "dst": "一个简单的铁制肛塞，带有一条由头发编织成的尾巴。"}
+{"src": "Plug (Tail) (\"Vör\" Bow)", "dst": "肛塞（尾巴）(\"Vör\"蝴蝶结)"}
+{"src": "A simple iron plug with a braided tail made of hair and a cute bow.", "dst": "一个简单的铁制肛塞，带有由头发编织成的蓬松尾巴和一个可爱蝴蝶结。"}
+{"src": "A simple iron plug with a puffy tail made of hair.", "dst": "一个简单的铁制肛塞，带有由头发制成的蓬松尾巴。"}
+{"src": "Iron Fetters (Chain)", "dst": "铁制脚镣（锁链）"}
+{"src": "Rusty Iron Fetters (Chain)", "dst": "生锈的铁制脚镣（锁链）"}
+{"src": "Iron Fetters (Ball & Chain)", "dst": "铁制脚镣（球与锁链）"}
+{"src": "These heavy shackles come with a huge iron ball that trails behind the wearer on a short chain.", "dst": "这些沉重的镣铐附带一个巨大的铁球，通过一条短链拖在佩戴者身后。"}
+{"src": "Iron Fetters (Ball & Chain) (Long)", "dst": "铁制脚镣（球与锁链）（长）"}
+{"src": "These heavy shackles come with a huge iron ball that trails behind the wearer on a long chain.", "dst": "这些沉重的镣铐附带一个巨大的铁球，通过一条长链拖在佩戴者身后。"}
+{"src": "Rusty Iron Fetters (Ball & Chain)", "dst": "生锈的铁制脚镣（球与锁链）"}
+{"src": "These heavy shackles come with a huge rusty ball that trails behind the wearer on a short chain.", "dst": "这些沉重的镣铐附带一个巨大的生锈铁球，通过一条短链拖在佩戴者身后。"}
+{"src": "Rusty Iron Fetters (Ball & Chain) (Long)", "dst": "生锈的铁制脚镣（球与锁链）（长）"}
+{"src": "These heavy shackles come with a huge rusty ball that trails behind the wearer on a long chain.", "dst": "这些沉重的镣铐附带一个巨大的生锈铁球，通过一条长链拖在佩戴者身后。"}
+{"src": "Rusty Iron Prisoner Chains", "dst": "生锈的铁制囚犯镣铐"}
+{"src": "A complete set of rusty irons all connected via a chain.", "dst": "一套完整的生锈铁制镣铐，全部通过链条连接。"}
+{"src": "Iron Handcuffs", "dst": "铁制手铐"}
+{"src": "Rusty Iron Handcuffs", "dst": "生锈的铁制手铐"}
+{"src": "Red Ebonite Straitjacket (Legbinder)", "dst": "红色乌木束缚手套（束腰）"}
+{"src": "Black Ebonite Straitjacket (Open, Legbinder)", "dst": "黑色乌木束缚手套（开放式，束腰）"}
+{"src": "Red Ebonite Straitjacket (Open, Legbinder)", "dst": "红色乌木束缚手套（开放式，束腰）"}
+{"src": "White Ebonite Straitjacket (Open, Legbinder)", "dst": "白色乌木束缚手套（开放式，束腰）"}
+{"src": "White Ebonite Straitjacket (Legbinder)", "dst": "白色乌木束缚手套（束腰）"}
+{"src": "Red Ebonite Straitjacket", "dst": "红色乌木束缚手套"}
+{"src": "Black Ebonite Straitjacket (Open)", "dst": "黑色皮革束缚手套（开放式）"}
+{"src": "This straitjacket completely immobilizes a subject's arms and seals her hands away.", "dst": "这个束缚手套完全限制了被束缚者的手臂并将其双手封存。"}
+{"src": "Red Ebonite Straitjacket (Topless)", "dst": "红色乌木束缚手套（无上衣）"}
+{"src": "White Ebonite Straitjacket (Topless)", "dst": "白色乌木束缚手套（无上衣）"}
+{"src": "White Ebonite Straitjacket", "dst": "白色乌木束缚手套"}
+{"src": "Black Leather Straitjacket", "dst": "黑色皮革束缚手套"}
+{"src": "Black Leather Straitjacket (Legbinder)", "dst": "黑色皮革束缚手套（束腰）"}
+{"src": "Red Leather Straitjacket (Legbinder)", "dst": "红色皮革束缚手套（束腰）"}
+{"src": "Red Leather Straitjacket", "dst": "红色皮革束缚手套"}
+{"src": "White Leather Straitjacket", "dst": "白色皮革束缚手套"}
+{"src": "Black Leather Straitjacket (Open, Legbinder)", "dst": "黑色皮革束缚手套（开放式，束腰）"}
+{"src": "Red Leather Straitjacket (Open, Legbinder)", "dst": "红色皮革束缚手套（开放式，束腰）"}
+{"src": "White Leather Straitjacket (Open, Legbinder)", "dst": "白色皮革束缚手套（开放式，束腰）"}
+{"src": "White Leather Straitjacket (Legbinder)", "dst": "白色皮革束缚手套（束腰）"}
+{"src": "White Leather Straitjacket (Open)", "dst": "白色皮革束缚手套（开放式）"}
+{"src": "Red Leather Straitjacket (Open)", "dst": "红色皮革束缚手套（开放式）"}
+{"src": "Black Leather Straitjacket (Open)", "dst": "黑色皮革束缚手套（开放式）"}
+{"src": "Black Ebonite Straitjacket Dress", "dst": "黑色乌木束缚手套连衣裙"}
+{"src": "Black Ebonite Straitjacket Dress (Topless)", "dst": "黑色乌木束缚手套 (小马)"}
+{"src": "Black Ebonite Gag (Pony)", "dst": "黑色乌木口塞 (小马)"}
+{"src": "A pony gag, which can be used to humiliate a subject in public.", "dst": "一种可以用于公开羞辱对象的口塞 (小马)"}
+{"src": "Black Leather Gag (Pony)", "dst": "黑色皮革口塞 (小马)"}
+{"src": "Black Ebonite Gag (Pony) (Strap)", "dst": "黑色乌木口塞 (小马) (带扣)"}
+{"src": "Black Leather Gag (Pony) (Strap)", "dst": "黑色皮革口塞 (小马) (带扣)"}
+{"src": "Black Ebonite Gag (Pony) (Ears)", "dst": "黑色乌木口塞 (小马) (耳朵)"}
+{"src": "Black Leather Gag (Pony) (Ears)", "dst": "黑色皮革口塞 (小马) (耳朵)"}
+{"src": "Black Ebonite Gag (Pony) (Blinders)", "dst": "黑色乌木口塞 (小马) (眼罩)"}
+{"src": "Black Leather Gag (Pony) (Blinders)", "dst": "黑色皮革口塞 (小马) (眼罩)"}
+{"src": "Black Ebonite Gag (Pony) (Harness)", "dst": "黑色乌木口塞 (小马) (束带)"}
+{"src": "Black Leather Gag (Pony) (Harness)", "dst": "黑色皮革口塞 (小马) (束带)"}
+{"src": "Red Ebonite Gag (Pony)", "dst": "红色乌木口塞 (小马)"}
+{"src": "Red Leather Gag (Pony)", "dst": "红色皮革口塞 (小马)"}
+{"src": "White Ebonite Gag (Pony)", "dst": "白色乌木口塞 (小马)"}
+{"src": "White Leather Gag (Pony)", "dst": "白色皮革口塞 (小马)"}
+{"src": "Red Ebonite Gag (Pony) (Strap)", "dst": "红色乌木口塞 (小马) (带扣)"}
+{"src": "Red Leather Gag (Pony) (Strap)", "dst": "红色皮革口塞 (小马) (带扣)"}
+{"src": "White Ebonite Gag (Pony) (Strap)", "dst": "白色乌木口塞 (小马) (带扣)"}
+{"src": "White Leather Gag (Pony) (Strap)", "dst": "白色皮革口塞 (小马) (带扣)"}
+{"src": "Red Ebonite Gag (Pony) (Ears)", "dst": "红色乌木口塞 (小马) (耳朵)"}
+{"src": "Red Leather Gag (Pony) (Ears)", "dst": "红色皮革口塞 (小马) (耳朵)"}
+{"src": "White Ebonite Gag (Pony) (Ears)", "dst": "白色乌木口塞 (小马) (耳朵)"}
+{"src": "White Leather Gag (Pony) (Ears)", "dst": "白色皮革口塞 (小马) (耳朵)"}
+{"src": "Red Ebonite Gag (Pony) (Blinders)", "dst": "红色乌木口塞 (小马) (眼罩)"}
+{"src": "White Ebonite Gag (Ball) (Simple)", "dst": "白色乌木口塞（球形）（简单）"}
+{"src": "White Leather Gag (Ring) (Simple)", "dst": "白色皮革口塞（环形）（简单）"}
+{"src": "White Ebonite Gag (Ring) (Simple)", "dst": "白色乌木口塞（环形）（简单）"}
+{"src": "White Leather Collar (Posture)", "dst": "白色皮革项圈（姿势）"}
+{"src": "White Ebonite Collar (Posture)", "dst": "白色乌木项圈（姿势）"}
+{"src": "Red Leather Collar (Harness)", "dst": "红色皮革项圈（束腰）"}
+{"src": "Red Ebonite Collar (Harness)", "dst": "红色乌木项圈（束腰）"}
+{"src": "Red Leather Collar", "dst": "红色皮革项圈"}
+{"src": "Red Ebonite Collar", "dst": "红色乌木项圈"}
+{"src": "Red Leather Cuffs (Arms)", "dst": "红色皮革镣铐（手臂）"}
+{"src": "Red Ebonite Cuffs (Arms)", "dst": "红色乌木镣铐（手臂）"}
+{"src": "Red Leather Cuffs (Legs)", "dst": "红色皮革镣铐（腿部）"}
+{"src": "Red Ebonite Cuffs (Legs)", "dst": "红色乌木镣铐（腿部）"}
+{"src": "Red Leather Gag (Ball) (Harness)", "dst": "红色皮革口塞（球形）（束腰）"}
+{"src": "Red Ebonite Gag (Ball) (Harness)", "dst": "红色乌木口塞（球形）（束腰）"}
+{"src": "Red Leather Gag (Ring) (Harness)", "dst": "红色皮革口塞（环形）（束腰）"}
+{"src": "Red Ebonite Gag (Ring) (Harness)", "dst": "红色乌木口塞（环形）（束腰）"}
+{"src": "Rusty Iron Chain Harness (Legs)", "dst": "生锈铁链束缚具（腿部）"}
+{"src": "Rusty Iron Chain Harness (Nipple Chain)", "dst": "生锈铁链束缚具（乳头链）"}
+{"src": "Steel Yoke", "dst": "钢制枷锁\\n"}
+{"src": "Steel Manacles", "dst": "钢制镣铐\\n"}
+{"src": "Black Steel Fetters (Chain)", "dst": "黑色钢制锁链（链式）\\n"}
+{"src": "Silver Fetters (Chain)", "dst": "银色锁链（链式）\\n"}
+{"src": "Black Leather Hood", "dst": "黑色皮革头罩\\n"}
+{"src": "Black Ebonite Mask (Open Eyes)", "dst": "黑色黑曜石面具（睁眼）\\n"}
+{"src": "Black Ebonite Mask (Open Face)", "dst": "黑色黑曜石面具（露脸）\\n"}
+{"src": "Black Ebonite Mask (Open)", "dst": "黑色黑曜石面具（全开）\\n"}
+{"src": "Blue Ebonite Catsuit", "dst": "蓝色黑曜石猫女服\\n"}
+{"src": "Cyan Ebonite Catsuit", "dst": "青色黑曜石猫女服\\n"}
+{"src": "Dark Green Ebonite Catsuit", "dst": "深绿色黑曜石猫女服\\n"}
+{"src": "Dark Grey Ebonite Catsuit", "dst": "深灰色黑曜石猫女服\\n"}
+{"src": "Dark Red Ebonite Catsuit", "dst": "深红色黑曜石猫女服\\n"}
+{"src": "Golden Ebonite Catsuit", "dst": "金色黑曜石猫女服\\n"}
+{"src": "Green Ebonite Catsuit", "dst": "绿色黑曜石猫女服\\n"}
+{"src": "Light Grey Ebonite Catsuit", "dst": "浅灰色黑曜石猫女服\\n"}
+{"src": "Orange Ebonite Catsuit", "dst": "橙色黑曜石猫女服\\n"}
+{"src": "Pink Ebonite Catsuit", "dst": "粉色黑曜石猫女服\\n"}
+{"src": "Purple Ebonite Catsuit", "dst": "紫色黑曜石猫女服\\n"}
+{"src": "Red Ebonite Catsuit", "dst": "红色黑曜石猫女服\\n"}
+{"src": "Red+White Ebonite Catsuit", "dst": "红白相间黑曜石猫女服\\n"}
+{"src": "White Ebonite Catsuit", "dst": "白色黑曜石猫女服"}
+{"src": "Pink Ebonite Catsuit Socks", "dst": "粉色象牙材质猫女连袜靴"}
+{"src": "Purple Ebonite Catsuit Socks", "dst": "紫色象牙材质猫女连袜靴"}
+{"src": "Red Ebonite Catsuit Socks", "dst": "红色象牙材质猫女连袜靴"}
+{"src": "Red+White Ebonite Catsuit Socks", "dst": "红白相间象牙材质猫女连袜靴"}
+{"src": "White Ebonite Catsuit Socks", "dst": "白色象牙材质猫女连袜靴"}
+{"src": "Yellow Ebonite Catsuit Socks", "dst": "黄色象牙材质猫女连袜靴"}
+{"src": "Blue Ebonite Catsuit Collar", "dst": "蓝色象牙材质猫女项圈"}
+{"src": "Cyan Ebonite Catsuit Collar", "dst": "青色象牙材质猫女项圈"}
+{"src": "Dark Green Ebonite Catsuit Collar", "dst": "深绿色象牙材质猫女项圈"}
+{"src": "Dark Grey Ebonite Catsuit Collar", "dst": "深灰色象牙材质猫女项圈"}
+{"src": "Dark Red Ebonite Catsuit Collar", "dst": "深红色象牙材质猫女项圈"}
+{"src": "Golden Ebonite Catsuit Collar", "dst": "金色象牙材质猫女项圈"}
+{"src": "Green Ebonite Catsuit Collar", "dst": "绿色象牙材质猫女项圈"}
+{"src": "Light Grey Ebonite Catsuit Collar", "dst": "浅灰色象牙材质猫女项圈"}
+{"src": "Orange Ebonite Catsuit Collar", "dst": "橙色象牙材质猫女项圈"}
+{"src": "Pink Ebonite Catsuit Collar", "dst": "粉色象牙材质猫女项圈"}
+{"src": "Purple Ebonite Catsuit Collar", "dst": "紫色象牙材质猫女项圈"}
+{"src": "Red Ebonite Catsuit Collar", "dst": "红色象牙材质猫女项圈"}
+{"src": "White Ebonite Catsuit Collar", "dst": "白色象牙材质猫女项圈"}
+{"src": "Yellow Ebonite Catsuit Collar", "dst": "黄色象牙材质猫女项圈"}
+{"src": "Blue Ebonite Catsuit Long Gloves", "dst": "蓝色象牙材质猫女长手套"}
+{"src": "Cyan Ebonite Catsuit Long Gloves", "dst": "青色象牙材质猫女长手套"}
+{"src": "Dark Green Ebonite Catsuit Long Gloves", "dst": "深绿色象牙材质猫女长手套"}
+{"src": "Dark Grey Ebonite Catsuit Long Gloves", "dst": "深灰色象牙材质猫女长手套"}
+{"src": "Dark Red Ebonite Catsuit Long Gloves", "dst": "深红色象牙材质猫女长手套"}
+{"src": "Golden Ebonite Catsuit Long Gloves", "dst": "金色乌木猫女连指手套\\n1. 绿色乌木猫女连指手套\\n2. 浅灰色乌木猫女连指手套\\n3. 橙色乌木猫女连指手套\\n4. 粉色乌木猫女连指手套\\n5. 紫色乌木猫女连指手套\\n6. 红色乌木猫女连指手套\\n7. 白色乌木猫女连指手套\\n8. 黄色乌木猫女连指手套\\n9. 蓝色乌木猫女芭蕾舞鞋\\n10. 青色乌木猫女芭蕾舞鞋\\n11. 深绿色乌木猫女芭蕾舞鞋\\n12. 深灰色乌木猫女芭蕾舞鞋\\n13. 深红色乌木猫女芭蕾舞鞋\\n14. 金色乌木猫女芭蕾舞鞋\\n15. 绿色乌木猫女芭蕾舞鞋\\n16. 浅灰色乌木猫女芭蕾舞鞋\\n17. 橙色乌木猫女芭蕾舞鞋\\n18. 粉色乌木猫女芭蕾舞鞋\\n19. 紫色乌木猫女芭蕾舞鞋\\n20. 红色乌木猫女芭蕾舞鞋\\n21. 白色乌木猫女芭蕾舞鞋\\n22. 黄色乌木猫女芭蕾舞鞋\\n23. 蓝色乌木防毒面具\\n24. 青色乌木防毒面具"}
+{"src": "Red Ebonite Gas Mask", "dst": "红色橡木气罩"}
+{"src": "Blue Ebonite Gas Mask (tube)", "dst": "蓝色橡木气罩（管状）"}
+{"src": "Cyan Ebonite Gas Mask (tube)", "dst": "青色橡木气罩（管状）"}
+{"src": "Dark Green Ebonite Gas Mask (tube)", "dst": "深绿色橡木气罩（管状）"}
+{"src": "Dark Grey Ebonite Gas Mask (tube)", "dst": "深灰色橡木气罩（管状）"}
+{"src": "Dark Red Ebonite Gas Mask (tube)", "dst": "深红色橡木气罩（管状）"}
+{"src": "Golden Ebonite Gas Mask (tube)", "dst": "金色橡木气罩（管状）"}
+{"src": "Green Ebonite Gas Mask (tube)", "dst": "绿色橡木气罩（管状）"}
+{"src": "Light Grey Ebonite Gas Mask (tube)", "dst": "浅灰色橡木气罩（管状）"}
+{"src": "Orange Ebonite Gas Mask (tube)", "dst": "橙色橡木气罩（管状）"}
+{"src": "Pink Ebonite Gas Mask (tube)", "dst": "粉色橡木气罩（管状）"}
+{"src": "Purple Ebonite Gas Mask (tube)", "dst": "紫色橡木气罩（管状）"}
+{"src": "Red Ebonite Gas Mask (tube)", "dst": "红色橡木气罩（管状）"}
+{"src": "White Ebonite Gas Mask (tube)", "dst": "白色橡木气罩（管状）"}
+{"src": "Yellow Ebonite Gas Mask (tube)", "dst": "黄色乌木防毒面具（管状）"}
+{"src": "Black Ebonite Gas Mask (tube)", "dst": "黑色乌木防毒面具（管状）"}
+{"src": "Blue Ebonite Gas Mask (filter)", "dst": "蓝色乌木防毒面具（过滤器）"}
+{"src": "Cyan Ebonite Gas Mask (filter)", "dst": "青色乌木防毒面具（过滤器）"}
+{"src": "Dark Green Ebonite Gas Mask (filter)", "dst": "深绿色乌木防毒面具（过滤器）"}
+{"src": "Dark Grey Ebonite Gas Mask (filter)", "dst": "深灰色乌木防毒面具（过滤器）"}
+{"src": "Dark Red Ebonite Gas Mask (filter)", "dst": "深红色乌木防毒面具（过滤器）"}
+{"src": "Golden Ebonite Gas Mask (filter)", "dst": "金色乌木防毒面具（过滤器）"}
+{"src": "Green Ebonite Gas Mask (filter)", "dst": "绿色乌木防毒面具（过滤器）"}
+{"src": "Light Grey Ebonite Gas Mask (filter)", "dst": "浅灰色乌木防毒面具（过滤器）"}
+{"src": "Orange Ebonite Gas Mask (filter)", "dst": "橙色乌木防毒面具（过滤器）"}
+{"src": "Pink Ebonite Gas Mask (filter)", "dst": "粉色乌木防毒面具（过滤器）"}
+{"src": "Purple Ebonite Gas Mask (filter)", "dst": "紫色乌木防毒面具（过滤器）"}
+{"src": "Red Ebonite Gas Mask (filter)", "dst": "红色乌木防毒面具（过滤器）"}
+{"src": "White Ebonite Gas Mask (filter)", "dst": "白色乌木防毒面具（过滤器）"}
+{"src": "Yellow Ebonite Gas Mask (filter)", "dst": "黄色乌木防毒面具（过滤器）"}
+{"src": "Black Ebonite Gas Mask (filter)", "dst": "黑色乌木防毒面具（过滤器）"}
+{"src": "Blue Ebonite Gas Mask (rebreather)", "dst": "蓝色乌木防毒面具（呼吸器）"}
+{"src": "Cyan Ebonite Gas Mask (rebreather)", "dst": "青色乌木防毒面具（呼吸器）"}
+{"src": "Dark Green Ebonite Gas Mask (rebreather)", "dst": "深绿色乌木防毒面具（呼吸器）"}
+{"src": "Dark Grey Ebonite Gas Mask (rebreather)", "dst": "深灰色乌木防毒面具（呼吸器）"}
+{"src": "Dark Red Ebonite Gas Mask (rebreather)", "dst": "深红色乌木防毒面具（呼吸器）"}
+{"src": "Golden Ebonite Gas Mask (rebreather)", "dst": "金色乌木防毒面具（呼吸器）"}
+{"src": "Green Ebonite Gas Mask (rebreather)", "dst": "绿色乌木防毒面具（呼吸器）"}
+{"src": "Light Grey Ebonite Gas Mask (rebreather)", "dst": "浅灰色乌木防毒面具（呼吸器）"}
+{"src": "Golden Chastity Belt (Padded)", "dst": "金色贞操带（加垫）\\n"}
+{"src": "A lockable chastity belt for females made out of metal with a soft inner padding.", "dst": "一款为女性设计的可上锁贞操带，由金属制成，内衬柔软垫子。\\n"}
+{"src": "Golden Chastity Bra (Padded)", "dst": "金色贞操内衣（加垫）\\n"}
+{"src": "Silver Chastity Belt (Padded)", "dst": "银色贞操带（加垫）\\n"}
+{"src": "Silver Chastity Bra (Padded)", "dst": "银色贞操内衣（加垫）\\n"}
+{"src": "Golden Collar (Padded) (Posture)", "dst": "金色项圈（加垫）（姿势）\\n"}
+{"src": "Silver Collar (Padded) (Posture)", "dst": "银色项圈（加垫）（姿势）\\n"}
+{"src": "Golden Cuffs (Padded) (Arms)", "dst": "金色镣铐（加垫）（手臂）\\n"}
+{"src": "Golden Cuffs (Padded) (Legs)", "dst": "金色镣铐（加垫）（腿部）\\n"}
+{"src": "Golden Collar (Padded)", "dst": "金色项圈（加垫）\\n"}
+{"src": "Silver Cuffs (Padded) (Arms)", "dst": "银色镣铐（加垫）（手臂）\\n"}
+{"src": "Silver Collar (Padded)", "dst": "银色项圈（加垫）\\n"}
+{"src": "Silver Cuffs (Padded) (Legs)", "dst": "银色镣铐（加垫）（腿部）\\n"}
+{"src": "Red Leather Elbowbinder", "dst": "红色皮革臂缚\\n"}
+{"src": "Rope Blindfold", "dst": "绳索眼罩"}
+{"src": "Rope Ball Gag", "dst": "绳索球型口塞"}
+{"src": "Rope Bit Gag", "dst": "绳索衔铁口塞"}
+{"src": "Rope Collar", "dst": "绳索项圈"}
+{"src": "A very tight armbinder, made of rope.", "dst": "一款非常紧身的绳索臂缚。"}
+{"src": "Rope Body Restraint", "dst": "绳索全身束缚具"}
+{"src": "A full body harness, made of rope.", "dst": "一款由绳索制成的全身束带。"}
+{"src": "Rope Armbinder", "dst": "绳索臂缚"}
+{"src": "An armbinder made of rope.", "dst": "一款由绳索制成的臂缚。"}
+{"src": "Transparent Mask (Open)", "dst": "透明面罩（开启）\\n"}
+{"src": "Black Leather Pet Suit", "dst": "黑色皮革宠物装\\n"}
+{"src": "A pet suit, designed to force a subject into a crawl.", "dst": "一种设计迫使被束缚者爬行的宠物装。\\n"}
+{"src": "Red Leather Pet Suit", "dst": "红色皮革宠物装\\n"}
+{"src": "White Leather Pet Suit", "dst": "白色皮革宠物装\\n"}
+{"src": "Tape Gag", "dst": "胶带口塞\\n"}
+{"src": "A tape gag.", "dst": "一个胶带口塞。\\n"}
+{"src": "Black Leather Straitjacket Dress", "dst": "黑色皮革束身衣连衣裙\\n"}
+{"src": "Black Leather Straitjacket Dress (Topless)", "dst": "黑色皮革束身衣连衣裙（无上衣）\\n"}
+{"src": "Red Leather Straitjacket Dress", "dst": "红色皮革束身衣连衣裙\\n"}
+{"src": "White Leather Straitjacket Dress", "dst": "白色皮革束身衣连衣裙\\n"}
+{"src": "Red Leather Straitjacket Dress (Topless)", "dst": "红色皮革束身衣连衣裙（无上衣）\\n"}
+{"src": "White Leather Straitjacket Dress (Topless)", "dst": "白色皮革束身衣连衣裙（无上衣）\\n"}
+{"src": "A simple Ebonite collar with a padlock.", "dst": "一个简单的乌木项圈，带一把挂锁。"}
+{"src": "Red Ebonite Collar (Simple)", "dst": "红色乌木项圈（简单）"}
+{"src": "White Ebonite Collar (Simple)", "dst": "白色乌木项圈（简单）"}
+{"src": "Black Ebonite Collar (Studded)", "dst": "黑色乌木项圈（带金属钉）"}
+{"src": "Red Ebonite Collar (Studded)", "dst": "红色乌木项圈（带金属钉）"}
+{"src": "White Ebonite Collar (Studded)", "dst": "白色乌木项圈（带金属钉）"}
+{"src": "Black Ebonite Collar (Spiked)", "dst": "黑色乌木项圈（带尖刺）"}
+{"src": "Red Ebonite Collar (Spiked)", "dst": "红色乌木项圈（带尖刺）"}
+{"src": "White Ebonite Collar (Spiked)", "dst": "白色乌木项圈（带尖刺）"}
+{"src": "Crotch Rope", "dst": "阴部绳"}
+{"src": "Rope Arm Cuffs", "dst": "绳臂镣铐"}
+{"src": "Arm cuffs made of rope.", "dst": "由绳子制成的臂镣铐。"}
+{"src": "Rope Leg Cuffs", "dst": "绳腿镣铐"}
+{"src": "Leg cuffs made of rope.", "dst": "由绳子制成的腿镣铐。"}
+{"src": "Full Top Chaotic Rope Harness", "dst": "全身顶部混乱绳束缚具"}
+{"src": "Hishi Chaotic Rope Harness", "dst": "鸡蛋混乱绳束缚具"}
+{"src": "Pentagram Chaotic Rope Harness", "dst": "五芒星混乱绳束缚具"}
+{"src": "An intricate harness made up of rope.", "dst": "由绳子制成的复杂束缚具。"}
+{"src": "Top Chaotic Rope Harness", "dst": "顶部混乱绳束缚具"}
+{"src": "Chaotic Rope Harness", "dst": "混乱绳束缚具"}
+{"src": "Pentagram Chaotic Rope Corset", "dst": "五芒星混乱绳索束腰"}
+{"src": "An intricate harness made of rope.", "dst": "由绳索制成的复杂束腰装置"}
+{"src": "Simple Chaotic Rope Corset", "dst": "简单混乱绳索束腰"}
+{"src": "Top Chaotic Rope Corset", "dst": "上部混乱绳索束腰"}
+{"src": "Chaotic Rope Corset", "dst": "混乱绳索束腰"}
+{"src": "Pentagram Rope Corset", "dst": "五芒星绳索束腰"}
+{"src": "Simple Rope Corset", "dst": "简单绳索束腰"}
+{"src": "Top Rope Corset", "dst": "上部绳索束腰"}
+{"src": "Rope Corset", "dst": "绳索束腰"}
+{"src": "Chaotic Pentagram Rope Corset (Exp)", "dst": "混乱五芒星绳索束腰（扩展）"}
+{"src": "Chaotic Simple Rope Corset (Exp)", "dst": "混乱简单绳索束腰（扩展）"}
+{"src": "Chaotic Top Rope Corset (Exp)", "dst": "混乱上部绳索束腰（扩展）"}
+{"src": "Chaotic Rope Corset (Exp)", "dst": "混乱绳索束腰（扩展）"}
+{"src": "Pentagram Rope Corset (Exp)", "dst": "五芒星绳索束腰（扩展）"}
+{"src": "Simple Rope Corset (Exp)", "dst": "简单绳索束腰（扩展）"}
+{"src": "Top Rope Corset (Exp)", "dst": "上部绳索束腰（扩展）"}
+{"src": "Rope Corset (Exp)", "dst": "绳索束腰（扩展）"}
+{"src": "Extreme Rope Harness", "dst": "极端绳索束腰装置"}
+{"src": "Full Top Rope Harness", "dst": "完整上部绳索束腰装置"}
+{"src": "Hishi Karada Rope Harness", "dst": "日本式绳索束腰装置"}
+{"src": "Pentagram Crotch Rope Harness", "dst": "五芒星裆部绳索束腰装置"}
+{"src": "Pentagram Rope Harness", "dst": "五芒星绳索束腰装置"}
+{"src": "Simple Crotch Rope Harness", "dst": "简单裆部绳索束腰装置"}
+{"src": "Simple Rope Harness", "dst": "简单绳索束腰装置"}
+{"src": "Top Crotch Rope Harness", "dst": "上部裆部绳索束腰装置"}
+{"src": "Top Rope Harness", "dst": "顶部绳索束腰"}
+{"src": "Chain Collar", "dst": "链条项圈"}
+{"src": "A chain collar.", "dst": "一条链条项圈。"}
+{"src": "Bell Collar", "dst": "铃铛项圈"}
+{"src": "A collar for pet play.", "dst": "用于宠物扮演的项圈。"}
+{"src": "Kitten Collar", "dst": "小猫项圈"}
+{"src": "Pet Collar", "dst": "宠物项圈"}
+{"src": "Puppy Collar", "dst": "小狗项圈"}
+{"src": "Black Bone Gag", "dst": "黑骨口塞"}
+{"src": "Pink Bone Gag", "dst": "粉色骨口塞"}
+{"src": "Red Bone Gag", "dst": "红色骨口塞"}
+{"src": "Extreme Ball Gag Harness (Purple)", "dst": "极端球形口塞束腰（紫色）"}
+{"src": "Extreme Ball Gag Harness (Red)", "dst": "极端球形口塞束腰（红色）"}
+{"src": "Extreme Panel Gag Harness", "dst": "极端面板口塞束腰"}
+{"src": "Extreme Ball Gag Harness (Black)", "dst": "极端球形口塞束腰（黑色）"}
+{"src": "Red Crotch Rope", "dst": "红色胯部绳索"}
+{"src": "Red Rope Arm Cuffs", "dst": "红色绳索手臂镣铐"}
+{"src": "Red Rope Leg Cuffs", "dst": "红色绳索腿部镣铐"}
+{"src": "Red Full Top Chaotic Rope Harness", "dst": "红色全顶部混乱绳索束腰"}
+{"src": "Red Hishi Chaotic Rope Harness", "dst": "红色十字架混乱绳索束腰"}
+{"src": "Red Chaotic Rope Harness", "dst": "红色混乱绳索束腰"}
+{"src": "Red Pentagram Chaotic Rope Harness", "dst": "红色五芒星乱缠绳束缚带"}
+{"src": "Red Simple Chaotic Rope Harness", "dst": "红色简单乱缠绳束缚带"}
+{"src": "Red Top Chaotic Rope Harness", "dst": "红色上部乱缠绳束缚带"}
+{"src": "Red Chaotic Rope Corset", "dst": "红色乱缠绳束腰"}
+{"src": "Red Pentagram Chaotic Rope Corset", "dst": "红色五芒星乱缠绳束腰"}
+{"src": "Red Simple Chaotic Rope Corset", "dst": "红色简单乱缠绳束腰"}
+{"src": "Red Top Chaotic Rope Corset", "dst": "红色上部乱缠绳束腰"}
+{"src": "Red Rope Corset", "dst": "红色绳束腰"}
+{"src": "Red Pentagram Rope Corset", "dst": "红色五芒星绳束腰"}
+{"src": "Red Simple Rope Corset", "dst": "红色简单绳束腰"}
+{"src": "Red Top Rope Corset", "dst": "红色上部绳束腰"}
+{"src": "Red Chaotic Rope Corset (Exp)", "dst": "红色乱缠绳束腰（专家）"}
+{"src": "Red Chaotic Pentagram Rope Corset (Exp)", "dst": "红色乱缠五芒星绳束腰（专家）"}
+{"src": "Red Chaotic Simple Rope Corset (Exp)", "dst": "红色乱缠简单绳束腰（专家）"}
+{"src": "Red Chaotic Top Rope Corset (Exp)", "dst": "红色乱缠上部绳束腰（专家）"}
+{"src": "Red Rope Corset (Exp)", "dst": "红色绳束腰（专家）"}
+{"src": "Red Pentagram Rope Corset (Exp)", "dst": "红色五芒星绳束腰（专家）"}
+{"src": "Red Simple Rope Corset (Exp)", "dst": "红色简单绳束腰（专家）"}
+{"src": "Red Top Rope Corset (Exp)", "dst": "红色上部绳束腰（专家）"}
+{"src": "Red Extreme Rope Harness", "dst": "红色极端绳束缚带"}
+{"src": "Red Full Top Rope Harness", "dst": "红色全上部绳束缚带"}
+{"src": "Red Pentagram Crotch Rope Harness", "dst": "红色五芒星下部绳束缚带"}
+{"src": "Red Pentagram Rope Harness", "dst": "红色五芒星绳束缚带"}
+{"src": "Red Simple Crotch Rope Harness", "dst": "红色简单下部绳束缚带"}
+{"src": "Red Simple Rope Harness", "dst": "红色简单绳索束腰"}
+{"src": "Red Top Crotch Rope Harness", "dst": "红色上部胯部绳索束腰"}
+{"src": "Red Top Rope Harness", "dst": "红色上部绳索束腰"}
+{"src": "Black Crotch Rope", "dst": "黑色胯部绳索"}
+{"src": "Black Rope Arm Cuffs", "dst": "黑色绳索手臂镣铐"}
+{"src": "Black Rope Leg Cuffs", "dst": "黑色绳索腿部镣铐"}
+{"src": "Black Full Top Chaotic Rope Harness", "dst": "黑色全上部混乱绳索束腰"}
+{"src": "Black Hishi Chaotic Rope Harness", "dst": "黑色十字架混乱绳索束腰"}
+{"src": "Black Chaotic Rope Harness", "dst": "黑色混乱绳索束腰"}
+{"src": "Black Pentagram Chaotic Rope Harness", "dst": "黑色五芒星混乱绳索束腰"}
+{"src": "Black Simple Chaotic Rope Harness", "dst": "黑色简单混乱绳索束腰"}
+{"src": "Black Top Chaotic Rope Harness", "dst": "黑色上部混乱绳索束腰"}
+{"src": "Black Chaotic Rope Corset", "dst": "黑色混乱绳索束腰"}
+{"src": "Black Pentagram Chaotic Rope Corset", "dst": "黑色五芒星混乱绳索束腰"}
+{"src": "Black Simple Chaotic Rope Corset", "dst": "黑色简单混乱绳索束腰"}
+{"src": "Black Top Chaotic Rope Corset", "dst": "黑色上部混乱绳索束腰"}
+{"src": "Black Rope Corset", "dst": "黑色绳索束腰"}
+{"src": "Black Pentagram Rope Corset", "dst": "黑色五芒星绳索束腰"}
+{"src": "Black Simple Rope Corset", "dst": "黑色简单绳索束腰"}
+{"src": "Black Top Rope Corset", "dst": "黑色上部绳索束腰"}
+{"src": "Black Chaotic Rope Corset (Exp)", "dst": "黑色混乱绳索束腰（专家）"}
+{"src": "Black Chaotic Pentagram Rope Corset (Exp)", "dst": "黑色混乱五芒星绳索束腰（专家）"}
+{"src": "Black Chaotic Simple Rope Corset (Exp)", "dst": "黑色混乱简单绳索束腰（专家）"}
+{"src": "Black Chaotic Top Rope Corset (Exp)", "dst": "黑色混乱上部绳索束腰（专家）"}
+{"src": "Black Rope Corset (Exp)", "dst": "黑色绳索束腰（专家）"}
+{"src": "Black Pentagram Rope Corset (Exp)", "dst": "黑色五芒星绳束腰 (Exp)"}
+{"src": "Black Simple Rope Corset (Exp)", "dst": "黑色简单绳束腰 (Exp)"}
+{"src": "Black Top Rope Corset (Exp)", "dst": "黑色上部绳束腰 (Exp)"}
+{"src": "Black Extreme Rope Harness", "dst": "黑色极端绳束缚带"}
+{"src": "Black Full Top Rope Harness", "dst": "黑色全上部绳束缚带"}
+{"src": "Black Pentagram Crotch Rope Harness", "dst": "黑色五芒星下部绳束缚带"}
+{"src": "Black Pentagram Rope Harness", "dst": "黑色五芒星绳束缚带"}
+{"src": "Black Simple Crotch Rope Harness", "dst": "黑色简单下部绳束缚带"}
+{"src": "Black Simple Rope Harness", "dst": "黑色简单绳束缚带"}
+{"src": "Black Top Crotch Rope Harness", "dst": "黑色上部下部绳束缚带"}
+{"src": "Black Top Rope Harness", "dst": "黑色上部绳束缚带"}
+{"src": "White Crotch Rope", "dst": "白色下部绳"}
+{"src": "White Rope Arm Cuffs", "dst": "白色绳手臂镣铐"}
+{"src": "White Rope Leg Cuffs", "dst": "白色绳腿部镣铐"}
+{"src": "White Full Top Chaotic Rope Harness", "dst": "白色全上部混乱绳束缚带"}
+{"src": "White Hishi Chaotic Rope Harness", "dst": "白色十字架混乱绳束缚带"}
+{"src": "White Chaotic Rope Harness", "dst": "白色混乱绳束缚带"}
+{"src": "White Pentagram Chaotic Rope Harness", "dst": "白色五芒星混乱绳束缚带"}
+{"src": "White Simple Chaotic Rope Harness", "dst": "白色简单混乱绳束缚带"}
+{"src": "White Top Chaotic Rope Harness", "dst": "白色上部混乱绳束缚带"}
+{"src": "White Top Chaotic Rope Corset", "dst": "白色上部混乱绳束腰"}
+{"src": "White Rope Corset", "dst": "白色束腰装置\\n"}
+{"src": "White Pentagram Rope Corset", "dst": "白色五芒星绳束腰装置\\n"}
+{"src": "White Simple Rope Corset", "dst": "白色简单绳束腰装置\\n"}
+{"src": "White Top Rope Corset", "dst": "白色上部绳束腰装置\\n"}
+{"src": "White Chaotic Rope Corset (Exp)", "dst": "白色混乱绳束腰装置（扩展）\\n"}
+{"src": "White Chaotic Pentagram Rope Corset (Exp)", "dst": "白色混乱五芒星绳束腰装置（扩展）\\n"}
+{"src": "White Chaotic Simple Rope Corset (Exp)", "dst": "白色混乱简单绳束腰装置（扩展）\\n"}
+{"src": "White Chaotic Top Rope Corset (Exp)", "dst": "白色混乱上部绳束腰装置（扩展）\\n"}
+{"src": "White Rope Corset (Exp)", "dst": "白色绳束腰装置（扩展）\\n"}
+{"src": "White Pentagram Rope Corset (Exp)", "dst": "白色五芒星绳束腰装置（扩展）\\n"}
+{"src": "White Simple Rope Corset (Exp)", "dst": "白色简单绳束腰装置（扩展）\\n"}
+{"src": "White Top Rope Corset (Exp)", "dst": "白色上部绳束腰装置（扩展）\\n"}
+{"src": "White Extreme Rope Harness", "dst": "白色极端绳束腰装置\\n"}
+{"src": "White Full Top Rope Harness", "dst": "白色全上部绳束腰装置\\n"}
+{"src": "White Hishi Karada Rope Harness", "dst": "白色菱形绳束腰装置\\n"}
+{"src": "White Pentagram Crotch Rope Harness", "dst": "白色五芒星下部绳束腰装置\\n"}
+{"src": "White Pentagram Rope Harness", "dst": "白色五芒星绳束腰装置\\n"}
+{"src": "White Simple Crotch Rope Harness", "dst": "白色简单下部绳束腰装置\\n"}
+{"src": "White Simple Rope Harness", "dst": "白色简单绳束腰装置\\n"}
+{"src": "White Top Crotch Rope Harness", "dst": "白色上部下部绳束腰装置\\n"}
+{"src": "White Top Rope Harness", "dst": "白色上部绳束腰装置\\n"}
+{"src": "Elbow Shackles with Collar", "dst": "肘部镣铐与项圈\\n"}
+{"src": "Hooked Elbow Shackles", "dst": "带有钩子的肘部镣铐\\n"}
+{"src": "Elbow Shackles", "dst": "肘部镣铐"}
+{"src": "Inflatable Panel Gag", "dst": "充气面板口塞"}
+{"src": "White Leather Slave Harness, No Collar", "dst": "白色皮革奴隶束腰（无项圈）"}
+{"src": "White Leather Chastity Harness, No Collar", "dst": "白色皮革贞操束腰（无项圈）"}
+{"src": "Red Leather Chastity Harness, No Collar", "dst": "红色皮革贞操束腰（无项圈）"}
+{"src": "Golden Chastity Belt (Padded) (Open)", "dst": "金色贞操带（加垫）（开放式）"}
+{"src": "Silver Chastity Belt (Padded) (Open)", "dst": "银色贞操带（加垫）（开放式）"}
+{"src": "Red Chastity Bra (Padded)", "dst": "红色贞操内衣（加垫）"}
+{"src": "Red Chastity Belt (Padded)", "dst": "红色贞操带（加垫）"}
+{"src": "White Chastity Belt (Padded)", "dst": "白色贞操带（加垫）"}
+{"src": "Black Chastity Belt (Padded)", "dst": "黑色贞操带（加垫）"}
+{"src": "White Chastity Bra (Padded)", "dst": "白色贞操内衣（加垫）"}
+{"src": "Black Chastity Bra (Padded)", "dst": "黑色贞操内衣（加垫）"}
+{"src": "Red Collar (Padded) (Posture)", "dst": "红色项圈（加垫）（姿势）"}
+{"src": "White Collar (Padded) (Posture)", "dst": "白色项圈（加垫）（姿势）"}
+{"src": "Black Collar (Padded) (Posture)", "dst": "黑色项圈（加垫）（姿势）"}
+{"src": "Red Cuffs (Padded) (Arms)", "dst": "红色镣铐（加垫）（手臂）"}
+{"src": "White Cuffs (Padded) (Arms)", "dst": "白色镣铐（加垫）（手臂）"}
+{"src": "Black Cuffs (Padded) (Arms)", "dst": "黑色镣铐（加垫）（手臂）"}
+{"src": "Red Collar (Padded)", "dst": "红色项圈（加垫）"}
+{"src": "White Collar (Padded)", "dst": "白色项圈（加垫）"}
+{"src": "Black Collar (Padded)", "dst": "黑色项圈（加垫）"}
+{"src": "Red Cuffs (Padded) (Legs)", "dst": "红色镣铐（加垫）（腿部）"}
+{"src": "White Cuffs (Padded) (Legs)", "dst": "白色镣铐（加垫）（腿部）"}
+{"src": "Black Cuffs (Padded) (Legs)", "dst": "黑色镣铐（加垫）（腿部）"}
+{"src": "Black Chastity Belt (Padded) (Open)", "dst": "黑色贞操带（加垫）（开放）"}
+{"src": "White Chastity Belt (Padded) (Open)", "dst": "白色贞操带（加垫）（开放）"}
+{"src": "Mask of Shame", "dst": "羞耻面具"}
+{"src": "Iron Shackles", "dst": "铁镣铐"}
+{"src": "Iron Gag (Ring)", "dst": "铁口塞（环形）"}
+{"src": "An iron ring gag.", "dst": "一个铁制环形口塞。"}
+{"src": "Iron Gag (Bit)", "dst": "铁口塞（咬环）"}
+{"src": "A iron bit gag.", "dst": "一个铁制咬环口塞。"}
+{"src": "Iron Gag (Wood Bit)", "dst": "铁口塞（木制咬环）"}
+{"src": "A iron bit gag that forces a piece of wood between the wearer's lips.", "dst": "一个迫使佩戴者嘴唇间夹着木块的铁制咬环口塞。"}
+{"src": "Iron Ballet Boots", "dst": "铁芭蕾舞鞋"}
+{"src": "Rusty Iron Ballet Boots", "dst": "生锈铁芭蕾舞鞋"}
+{"src": "Rusty Iron Gag (Bit)", "dst": "生锈铁口塞（咬环）"}
+{"src": "Rusty Iron Gag (Wood Bit)", "dst": "生锈铁口塞（木制咬环）"}
+{"src": "Rusty Iron Shackles", "dst": "生锈铁镣铐"}
+{"src": "Rusty Iron Gag (Ring)", "dst": "生锈铁口塞（环形）"}
+{"src": "Rusty Iron Collar (Nipple Chain)", "dst": "生锈铁项圈（乳头链）"}
+{"src": "Rusty Iron Pear of Anguish (Bell) (Anal)", "dst": "生锈铁痛苦梨（铃铛）（肛门）"}
+{"src": "Rusty Iron Pear of Anguish (Sign) (Anal)", "dst": "生锈铁痛苦梨（标志）（肛门）"}
+{"src": "Rusty Iron Pear of Anguish (Bell) (Vaginal)", "dst": "生锈铁痛苦梨（铃铛）（阴道）"}
+{"src": "Rusty Iron Pear of Anguish (Chain) (Anal)", "dst": "生锈铁痛苦梨（链子）（肛门）"}
+{"src": "White Leather Gag (Pony) (Blinders)", "dst": "白色皮革口塞（小马）（眼罩）\\n"}
+{"src": "Red Leather Gag (Pony) (Harness)", "dst": "红色皮革口塞（小马）（束具）\\n"}
+{"src": "White Leather Gag (Pony) (Harness)", "dst": "白色皮革口塞（小马）（束具）\\n"}
+{"src": "Iron Breast Yoke", "dst": "铁质胸枷\\n"}
+{"src": "A metal yoke that spreads the wearer's arms and holds them securely in place, locked to her breasts.", "dst": "一种金属胸枷，将穿戴者的双臂分开并牢固固定，锁在胸部位置。\\n"}
+{"src": "A rubber collar with optional padlock.", "dst": "一个橡胶项圈，可选配锁扣。\\n"}
+{"src": "A rubber gas mask with a lockable collar that cannot be removed without the proper key.", "dst": "一个橡胶防毒面具，带有不可移除的锁扣项圈，需正确钥匙才能打开。\\n"}
+{"src": "Zipsuit", "dst": "拉链装\\n"}
+{"src": "Transparent Catsuit High Heels", "dst": "透明猫装高跟鞋\\n"}
+{"src": "Orange Ebonite Catsuit Long Gloves", "dst": "橙色象牙材质猫女长手套\\n1. 粉色象牙材质猫女长手套\\n2. 紫色象牙材质猫女长手套\\n3. 红色象牙材质猫女长手套\\n4. 白色象牙材质猫女长手套\\n5. 黄色象牙材质猫女长手套\\n6. 蓝色象牙材质猫女芭蕾靴\\n7. 青色象牙材质猫女芭蕾靴\\n8. 深绿色象牙材质猫女芭蕾靴\\n9. 深灰色象牙材质猫女芭蕾靴\\n10. 深红色象牙材质猫女芭蕾靴\\n11. 金色象牙材质猫女芭蕾靴\\n12. 绿色象牙材质猫女芭蕾靴\\n13. 浅灰色象牙材质猫女芭蕾靴\\n14. 橙色象牙材质猫女芭蕾靴\\n15. 粉色象牙材质猫女芭蕾靴\\n16. 紫色象牙材质猫女芭蕾靴\\n17. 红色象牙材质猫女芭蕾靴\\n18. 白色象牙材质猫女芭蕾靴\\n19. 黄色象牙材质猫女芭蕾靴\\n20. 蓝色象牙材质防毒面具\\n21. 青色象牙材质防毒面具\\n22. 红色贞操带（加垫）（开放式）\\n23. 红色象牙材质面部面具\\n24. 白色象牙材质面具（开放式面部）"}
+{"src": "Red Leather Hood", "dst": "红色皮革头罩\\n"}
+{"src": "White Leather High Heels", "dst": "白色皮革高跟鞋\\n"}
+{"src": "Red Leather High Heels", "dst": "红色皮革高跟鞋\\n"}
+{"src": "Black Leather High Heels", "dst": "黑色皮革高跟鞋\\n"}
+{"src": "Black Lustrous Collar (Padded) (Posture)", "dst": "黑色光泽贞操项圈（加垫）（姿势）\\n"}
+{"src": "Black Lustrous Chastity Bra (Padded)", "dst": "黑色光泽贞操文胸（加垫）\\n"}
+{"src": "White Lustrous Chastity Belt (Padded)", "dst": "白色光泽贞操束腰（加垫）\\n"}
+{"src": "Red Lustrous Chastity Belt (Padded)", "dst": "红色光泽贞操束腰（加垫）\\n"}
+{"src": "Black Lustrous Chastity Belt (Padded)", "dst": "黑色光泽贞操束腰（加垫）\\n"}
+{"src": "White Leather Muzzle Lips Gag", "dst": "白色皮革嘴唇口塞\\n"}
+{"src": "Red Leather Muzzle Lips Gag", "dst": "红色皮革嘴唇口塞\\n"}
+{"src": "Pink Leather Muzzle Lips Gag", "dst": "粉色皮革嘴唇口塞\\n"}
+{"src": "Black Lustrous Chastity Belt (Padded) (Open)", "dst": "黑色光泽贞操束腰（加垫）（开放）\\n"}
+{"src": "White Rope Harness", "dst": "白色绳索束腰带"}
+{"src": "Red Rope Harness", "dst": "红绳束腰"}
+{"src": "Black Rope Harness", "dst": "黑绳束腰"}
+{"src": "Rope Harness", "dst": "绳索束腰"}
+{"src": "Red Rope Body Restraint", "dst": "红绳身体束缚具"}
+{"src": "White Rope Bit Gag", "dst": "白绳口塞"}
+{"src": "White Rope Blindfold", "dst": "白绳眼罩"}
+{"src": "Red Rope Blindfold", "dst": "红绳眼罩"}
+{"src": "Black Rope Blindfold", "dst": "黑绳眼罩"}
+{"src": "White Rope Armbinder", "dst": "白绳臂缚"}
+{"src": "Red Rope Armbinder", "dst": "红绳臂缚"}
+{"src": "Black Rope Armbinder", "dst": "黑绳臂缚"}
+{"src": "RD-Ebonite Panel Gag Plug", "dst": "RD-乌木板口塞肛塞"}
+{"src": "Put it on", "dst": "穿上"}
+{"src": "Unlock", "dst": "解锁"}
+{"src": "Tie", "dst": "绑上"}
+{"src": "Untie", "dst": "解开"}
+{"src": "Call out for help", "dst": "呼救"}
+{"src": "Put them on", "dst": "穿上它们"}
+{"src": "Force them open", "dst": "强行打开"}
+{"src": "Take them off", "dst": "拿下它们"}
+{"src": "Force it open", "dst": "强行打开它"}
+{"src": "A chain harness designed for squeezing female breasts in a painful position. You decide to...", "dst": "一种用于将女性乳房挤压在痛苦位置的锁链束腰。你决定..."}
+{"src": "You cannot unlock the chain harness unless all of its other parts are removed first.", "dst": "除非先移除锁链束腰的所有其他部件，否则你无法解锁它。"}
+{"src": "OK", "dst": "好的"}
+{"src": "You cannot lock on this device without the main body harness being worn.", "dst": "你不能在未佩戴主体束缚带的情况下锁定此装置。"}
+{"src": "Put them in", "dst": "放入它们"}
+{"src": "Force them out", "dst": "强行取出它们"}
+{"src": "After carefully examining the hood, you decide to...", "dst": "在仔细检查了头罩后，你决定要..."}
+{"src": "Take it off", "dst": "拿掉它"}
+{"src": "Endure your bonds", "dst": "忍耐你的束缚"}
+{"src": "Manipulate the locks", "dst": "操纵锁"}
+{"src": "Put it away", "dst": "收起来"}
+{"src": "These heavy leg irons severely restrict a subject's stride to small steps only and prevents her from performing kicking attacks.", "dst": "这些沉重的腿铐严重限制了被束缚者的步伐，只能迈出小步，并且阻止她进行踢击攻击。"}
+{"src": "Magicka Penalty", "dst": "魔法惩罚"}
+{"src": "Devious Drip, Sustained", "dst": "恶毒滴落，持续"}
+{"src": "Devious Drip", "dst": "恶毒滴落"}
+{"src": "Shocking!", "dst": "震惊!"}
+{"src": "Poison Event", "dst": "毒素事件"}
+{"src": "Pierced Nipples", "dst": "穿刺乳头"}
+{"src": "Pierced Clitoris", "dst": "穿刺阴蒂"}
+{"src": "Speech Debuff", "dst": "语言减益"}
+{"src": "Blacksmith's Loan", "dst": "铁匠贷款"}
+{"src": "Pony Collar", "dst": "小马项圈"}
+{"src": "Steel Chastity Belt (Padded)", "dst": "钢制贞操带（加垫）"}
+{"src": "Iron Chastity Belt", "dst": "铁制贞操带"}
+{"src": "Black Leather Gag (Panel) (Harness)", "dst": "黑色皮革口塞（面板）（束缚具）"}
+{"src": "Black Leather Gag (Ring) (Harness)", "dst": "黑色皮革口塞（环）（束缚具）"}
+{"src": "Plug (Soulgem) (Chargeable)", "dst": "肛塞（灵魂宝石）（可充电）"}
+{"src": "A chargeable soulgem plug for female orifices.", "dst": "一种用于女性开口的可充电灵魂宝石肛塞。"}
+{"src": "Test Plugs", "dst": "测试肛塞"}
+{"src": "Plug (Iron) (Vaginal)", "dst": "肛塞（铁制）（阴道）"}
+{"src": "Plug (Iron) (Anal)", "dst": "肛塞（铁制）（肛门）"}
+{"src": "Plug (Primitive) (Vaginal)", "dst": "肛塞（原始）（阴道）"}
+{"src": "Plug (Primitive) (Anal)", "dst": "肛塞（原始）（肛门）"}
+{"src": "Plug (Soulgem) (Anal)", "dst": "肛塞（灵魂宝石）（肛门）"}
+{"src": "Plug (Soulgem) (Vaginal)", "dst": "肛塞（灵魂宝石）（阴道）"}
+{"src": "Black Leather Harness", "dst": "黑色皮革束缚具"}
+{"src": "Black Leather Collar (Harness)", "dst": "黑色皮革项圈（束缚具）"}
+{"src": "Steel Chastity Belt (Padded) (Open)", "dst": "钢制贞操带（加垫）（开放式）"}
+{"src": "Black Leather Cuffs (Legs)", "dst": "黑色皮革镣铐（腿部）"}
+{"src": "Black Leather Cuffs (Arms)", "dst": "黑色皮革镣铐（手臂）"}
+{"src": "Black Leather Collar", "dst": "黑色皮革项圈"}
+{"src": "Black Leather Gag (Ball) (Simple)", "dst": "黑色皮革口塞（球形）（简单）"}
+{"src": "Black Leather Gag (Ring) (Simple)", "dst": "黑色皮革口塞（环形）（简单）"}
+{"src": "Plug (Training) (Vaginal)", "dst": "阴道塞（训练用）"}
+{"src": "Jeweled Piercings (Nipples) (Soulgem)", "dst": "珠宝穿刺（乳头）（灵魂宝石）"}
+{"src": "Device Hider", "dst": "装置隐藏器"}
+{"src": "Black Leather Collar (Posture)", "dst": "黑色皮革项圈（姿势）"}
+{"src": "A leather collar meant to ensure proper posture by covering the whole neck.", "dst": "一款覆盖整个颈部的皮革项圈，用于确保正确姿势。"}
+{"src": "Jeweled Piercings (Clitoral) (Soulgem)", "dst": "珠宝穿刺（阴蒂）（灵魂宝石）"}
+{"src": "A pair of long leather gloves with locks and metal restraints.", "dst": "一对手长皮革手套，带有锁和金属束缚具。"}
+{"src": "Iron Yoke", "dst": "铁枷锁"}
+{"src": "Plug (Shocker) (Vaginal)", "dst": "肛塞（电击）（阴道）"}
+{"src": "Plug (Chaos) (Vaginal)", "dst": "肛塞（混乱）（阴道）"}
+{"src": "Plug (Locking) (Vaginal)", "dst": "肛塞（锁定）（阴道）"}
+{"src": "Plug (Locking) (Anal)", "dst": "肛塞（锁定）（肛门）"}
+{"src": "Forbidden Bookshelf", "dst": "禁忌书架"}
+{"src": "Spell Tome: Devious Drip, Sustained", "dst": "魔法书：持续性邪恶滴落"}
+{"src": "Plug (Iron) (Set)", "dst": "肛塞（铁制）（套装）"}
+{"src": "Steel Collar (Padded) (Posture)", "dst": "钢制项圈（加垫）（姿势）"}
+{"src": "Steel Chastity Bra (Padded)", "dst": "钢制贞操束胸（加垫）"}
+{"src": "Steel Cuffs (Padded) (Arms)", "dst": "钢制镣铐（加垫）（手臂）"}
+{"src": "Steel Collar (Padded)", "dst": "钢制项圈（加垫）"}
+{"src": "Steel Cuffs (Padded) (Legs)", "dst": "钢制镣铐（加垫）（腿部）"}
+{"src": "Steel Cuffs (Padded) (Set)", "dst": "钢制镣铐（加垫）（套装）"}
+{"src": "A complete set of padded metal cuffs for all extremities.", "dst": "一套完整的加垫金属镣铐，适用于所有四肢。"}
+{"src": "Plug (Primitive) (Set)", "dst": "肛塞（原始）（套装）"}
+{"src": "Plug (Inflatable) (Set)", "dst": "肛塞（充气）（套装）"}
+{"src": "Plug (Soulgem) (Set)", "dst": "肛塞（灵魂宝石）（套装）"}
+{"src": "Internal item to work around event ugliness", "dst": "用于绕过事件丑陋的内部物品"}
+{"src": "Black Leather Gag (Ball) (Harness)", "dst": "黑色皮革口塞（球形）（束具）"}
+{"src": "Spell Tome: Devious Surge, Sustained", "dst": "魔法书：诡计之涌，持续"}
+{"src": "Spell Tome: Devious Flood, Sustained", "dst": "魔法书：诡计之洪，持续"}
+{"src": "Chastised", "dst": "受罚者"}
+{"src": "Chaurus Poison", "dst": "雌性毒液"}
+{"src": "Chaurus Parasite", "dst": "寄生虫"}
+{"src": "Chaurus Breeder", "dst": "繁殖者"}
+{"src": "Forced Orgasms", "dst": "强制高潮"}
+{"src": "Chaurus Egg Fluid", "dst": "雌性卵液"}
+{"src": "R Milk", "dst": "左乳汁"}
+{"src": "L Milk", "dst": "右乳汁"}
+{"src": "Parasite", "dst": "寄生虫"}
+{"src": "Dwemer Binders", "dst": "机械束缚带"}
+{"src": "Dwemer Belt", "dst": "机械贞操带"}
+{"src": "Slime Etc02", "dst": "粘液等02"}
+{"src": "Parasite Chaurus Egg", "dst": "寄生虫雌性卵"}
+{"src": "Spider Parasite", "dst": "蜘蛛寄生虫"}
+{"src": "Spider Breeder", "dst": "蜘蛛繁殖者"}
+{"src": "Dwemer Parasite", "dst": "雏龙寄生虫"}
+{"src": "Dwemer Breeder", "dst": "雏龙繁殖者"}
+{"src": "zzEstrusAEEtc01", "dst": "zz发情等01"}
+{"src": "Estrus Unified Birth Proxy", "dst": "统一发情出生代理"}
+{"src": "Parasite Spider Egg", "dst": "蜘蛛卵寄生虫"}
+{"src": "Dwemer Sphere", "dst": "雏龙球体"}
+{"src": "Black Leather Slave Harness", "dst": "黑色皮革奴隶束身带"}
+{"src": "This elegant straitjacket dress completely immobilizes a subject's arms and also restricts a woman's steps while still leaving her some degree of freedom.", "dst": "这款优雅的束缚连衣裙完全限制了主体的手臂活动，并且限制女性只能迈出很小的步子，但仍保留了一定的自由度。"}
+{"src": "A lockable gag that forces an oversized Ebonite ball between the wearer's lips and makes speaking impossible.", "dst": "一个可上锁的口塞，迫使佩戴者的大乌木球卡在嘴唇之间，使说话变得不可能。"}
+{"src": "A lockable head harness that forces an oversized Ebonite ball between the wearer's lips and makes speaking impossible.", "dst": "一个可上锁的头部束具，迫使佩戴者的大乌木球卡在嘴唇之间，使说话变得不可能。"}
+{"src": "A lockable head harness that forces an oversized ball between the wearer's lips and makes speaking impossible.", "dst": "一个可上锁的头部束具，迫使佩戴者的大球卡在嘴唇之间，使说话变得不可能。"}
+{"src": "A lockable gag that forces an oversized ball between the wearer's lips and makes speaking impossible.", "dst": "一个可上锁的口塞，迫使佩戴者的大球卡在嘴唇之间，使说话变得不可能。"}
+{"src": "Black Ebonite Blindfold", "dst": "黑色骨瓷眼罩\\n"}
+{"src": "White Leather Chastity Harness", "dst": "白色皮革贞操束缚带\\n"}
+{"src": "White Ebonite Chastity Harness", "dst": "白色骨瓷贞操束缚带\\n"}
+{"src": "White Leather Armbinder", "dst": "白色皮革臂缚\\n"}
+{"src": "A lockable armbinder for females made out of leather, with sturdy reinforcing straps.", "dst": "一款由皮革制成的可上锁女性臂缚，配有坚固的加固带。\\n"}
+{"src": "White Ebonite Armbinder", "dst": "白色乌木臂缚\\n"}
+{"src": "White Leather Blindfold", "dst": "白色皮革眼罩\\n"}
+{"src": "White Ebonite Blindfold", "dst": "白色乌木眼罩\\n"}
+{"src": "Black Leather Pony Boots", "dst": "黑色皮革小马靴\\n"}
+{"src": "White Leather Pony Boots", "dst": "白色皮革小马靴\\n"}
+{"src": "A shocking clitoral piercing fit for naughty little slaves.", "dst": "一个电击阴蒂穿刺，适合调皮的小奴隶。"}
+{"src": "Red Leather Restrictive Boots", "dst": "红色皮革束缚靴\\n"}
+{"src": "White Leather Slave Harness", "dst": "白色皮革奴隶束腰带\\n"}
+{"src": "Iron Clamps (Nipples)", "dst": "铁制口塞（梨形）"}
+{"src": "A pair of nipple clamps.", "dst": "一个梨形装置，由四片叶子组成，通过顶部可锁螺杆旋转打开，可插入被束缚者口中以使其沉默并窒息。"}
+{"src": "Iron Piercings (Nipples)", "dst": "铁制项圈（乳头链）"}
+{"src": "A pair of iron nipple piercings.", "dst": "一个带有乳头链条的铁制项圈。"}
+{"src": "Rusty Iron Chain Harness", "dst": "锈铁锁链束身带\\n1. 羞耻面具\\n2. 一个带可锁项圈的铁头罩，没有正确钥匙无法移除。\\n3. 铁镣铐\\n4. 一副带垂链的铁腕镣铐。\\n5. 铁口塞（环形）\\n6. 一个铁环形口塞。\\n7. 铁口塞（咬嘴）\\n8. 一个铁咬嘴口塞。\\n9. 铁口塞（木咬嘴）\\n10. 一个迫使佩戴者嘴唇间夹着木块的铁咬嘴口塞。\\n11. 铁芭蕾舞鞋\\n12. 这些可锁铁芭蕾舞鞋会包裹佩戴者的双脚，并将脚跟抬高几英寸。\\n13. 加固铁芭蕾舞鞋\\n14. 锈蚀铁芭蕾舞鞋\\n15. 锈蚀加固铁芭蕾舞鞋\\n16. 锈蚀铁口塞（咬嘴）\\n17. 锈蚀铁口塞（木咬嘴）\\n18. 锈蚀铁镣铐\\n19. 锈蚀铁口塞（环形）\\n20. 锈蚀铁项圈（乳头锁链）\\n21. 锈蚀铁痛苦梨（铃铛）（肛门）\\n22. 锈蚀铁痛苦梨（标志）（肛门）\\n23. 锈蚀铁痛苦梨（铃铛）（阴道）\\n24. 锈蚀铁痛苦梨（锁链）（肛门）"}
+{"src": "Rusty Iron Pear of Anguish (Anal)", "dst": "锈铁痛苦梨 (肛门)"}
+{"src": "Rusty Iron Piercings (Nipples)", "dst": "锈铁穿刺 (乳头)"}
+{"src": "event reg and timer holder SP", "dst": "事件记录与定时器装置 SP"}
+{"src": "Detect Fertility", "dst": "检测生育能力"}
+{"src": "Inseminate Target", "dst": "精液注入目标"}
+{"src": "Impregnate Target", "dst": "怀孕目标"}
+{"src": "Force Birth", "dst": "强制分娩"}
+{"src": "Force Abortion", "dst": "强制流产"}
+{"src": "Fertile", "dst": "可生育"}
+{"src": "FG Monitor Spell", "dst": "生育状态监测法术"}
+{"src": "FG Apply Spell", "dst": "生育状态应用法术"}
+{"src": "perk reinforcer SP", "dst": "技能强化装置 SP"}
+{"src": "PMS", "dst": "月经周期"}
+{"src": "Spell for NPCs drinking potions", "dst": "用于NPC饮用药剂的法术"}
+{"src": "First Trimester", "dst": "第一孕期"}
+{"src": "Second Trimester", "dst": "第二孕期"}
+{"src": "Third Trimester", "dst": "第三孕期"}
+{"src": "Menstruation", "dst": "月经期"}
+{"src": "Spell for Array Compaction", "dst": "用于阵列压缩的法术"}
+{"src": "Spell for Cell Scans", "dst": "用于细胞扫描的法术"}
+{"src": "cell scan apply SP", "dst": "细胞扫描应用 SP"}
+{"src": "Spell for Actor Morphs", "dst": "用于角色变形的法术"}
+{"src": "FM+ LaborSpell", "dst": "FM+ 分娩法术"}
+{"src": "FM+ ScriptRollCall Spell", "dst": "FM+ 脚本点名法术"}
+{"src": "FME - Random Effect Trigger", "dst": "FME - 随机效果触发"}
+{"src": "FM+ Forced Quest Updater", "dst": "FM+ 强制任务更新器"}
+{"src": "Baby", "dst": "婴儿"}
+{"src": "Child's Clothes", "dst": "儿童服装"}
+{"src": "a reminder to not drink", "dst": "一个提醒不要饮酒"}
+{"src": "Breton", "dst": "布雷顿人"}
+{"src": "Dark Elf", "dst": "黑暗精灵"}
+{"src": "High Elf", "dst": "高精灵"}
+{"src": "Imperial", "dst": "帝国人"}
+{"src": "Khajiit", "dst": "基奇特人"}
+{"src": "Nord", "dst": "北境人"}
+{"src": "Orc", "dst": "奥克人"}
+{"src": "Snow Elf", "dst": "雪精灵"}
+{"src": "Wood Elf", "dst": "木精灵"}
+{"src": "Argonian", "dst": "阿尔戈尼亚人"}
+{"src": "Potion of Fertility", "dst": "育儿药剂"}
+{"src": "Temp Prevents Actor Scan", "dst": "暂时阻止角色扫描"}
+{"src": "Child's Shoes", "dst": "婴儿鞋"}
+{"src": "Shoes", "dst": "鞋子"}
+{"src": "Seduction Spell", "dst": "情诱咒语"}
+{"src": "Allows seduction on the target actor.", "dst": "允许对目标角色进行情诱。"}
+{"src": "Bewitch!", "dst": "魅惑！"}
+{"src": "Fornicate", "dst": "交合"}
+{"src": "Cast on a pair of actors to forcibly fornicate them. Spread the love!", "dst": "对一对角色施放此咒语，强制他们交合。传播爱吧！"}
+{"src": "Flower Girl Options", "dst": "花姑娘选项"}
+{"src": "Pleasure Self", "dst": "自我愉悦"}
+{"src": "FG Scene Lighting Spell", "dst": "FG场景照明咒语"}
+{"src": "Ejaculation Effect", "dst": "射精效果"}
+{"src": "Like an animal", "dst": "像动物一样"}
+{"src": "Receive Cunnilingus", "dst": "接受口交"}
+{"src": "MMF Actor 2", "dst": "MMF角色2"}
+{"src": "MMF Actor 1", "dst": "MMF角色1"}
+{"src": "Perform with dildo", "dst": "使用假阴茎表演"}
+{"src": "Give Kiss", "dst": "给予亲吻"}
+{"src": "Male Male Kiss", "dst": "男性男性亲吻"}
+{"src": "Anal Cow Position Male", "dst": "阴道牛位置男性"}
+{"src": "Male Female Kiss", "dst": "男性女性亲吻"}
+{"src": "Male dildo", "dst": "男性假阴茎"}
+{"src": "Solo Female", "dst": "单人女性"}
+{"src": "Solo Male", "dst": "单人男性"}
+{"src": "FFF Actor 1", "dst": "FFF 演员 1"}
+{"src": "FFF Actor 2", "dst": "FFF 演员 2"}
+{"src": "FFF Actor 3", "dst": "FFF 演员 3"}
+{"src": "Receive Oral", "dst": "接受口交"}
+{"src": "Perform Oral", "dst": "进行口交"}
+{"src": "Perform Cunnilingus", "dst": "进行舔阴"}
+{"src": "Ride him cowgirl", "dst": "骑他牛仔式"}
+{"src": "Ride me cowgirl", "dst": "骑我牛仔式"}
+{"src": "Straight Up", "dst": "直接进行"}
+{"src": "Missionary", "dst": "传教士式"}
+{"src": "FFM Actor 3", "dst": "FFM 演员 3"}
+{"src": "FFM Actor 2", "dst": "FFM 演员 2"}
+{"src": "FFM Actor 1", "dst": "FFM 演员 1"}
+{"src": "MMF Actor 3", "dst": "MMF 演员 3"}
+{"src": "May I turn you around Serana?", "dst": "可以让我转过身来，塞拉娜吗？"}
+{"src": "The All Maker wishes me to bend you over.", "dst": "全能造物主希望我让你趴下。"}
+{"src": "Take me from behind", "dst": "从后面来我"}
+{"src": "Serana, let's take a few moments for us?", "dst": "塞拉娜，让我们花点时间独处？"}
+{"src": "Frea, let's honor the All Maker with some love making?", "dst": "弗瑞亚，让我们用爱来敬奉全能造物主？"}
+{"src": "(Kiss him)", "dst": "（亲吻他）"}
+{"src": "(Kiss her)", "dst": "（亲吻她）"}
+{"src": "Serana, come join us for some fun?", "dst": "塞拉娜，来加入我们的乐趣？"}
+{"src": "Frea, come join us for some fun?", "dst": "弗瑞亚，来加入我们的乐趣？"}
+{"src": "Serana, let me spend time with you..", "dst": "塞拉娜，让我和你共度时光。"}
+{"src": "Frea, I would like to court you. (Start Seduction)", "dst": "弗瑞亚，我想追求你。（开始挑逗）"}
+{"src": "Your beauty matches your strength, I like that. (Start Seduction)", "dst": "你的美丽与力量相配，我喜欢。（开始挑逗）"}
+{"src": "You are both beautiful and smart! (Start Seduction)", "dst": "你们两个都美丽又聪明！（开始挑逗）"}
+{"src": "Your not too bad if I squint my eyes! (Start Seduction)", "dst": "如果我眯着眼看，你也不算太差！（开始挑逗）"}
+{"src": "You truly are a beauty to brighten the most leaden skies (Start Seduction)", "dst": "你真是个美人，能照亮最阴沉的天空。(开始调情)"}
+{"src": "Care to have another roll around sometime? (Start Seduction)", "dst": "你愿意有时和我一起滚床单吗？(开始调情)"}
+{"src": "Uthgerd, let us test our mettle together.", "dst": "乌特格德，让我们一起测试一下彼此的实力。"}
+{"src": "Your body is so curvaceous, do you think..", "dst": "你的身材如此丰满，你觉得..."}
+{"src": "Let me offer you my breasts.", "dst": "让我为你展示我的胸部。"}
+{"src": "Fetal Fluttering", "dst": "胎动"}
+{"src": "Braxton-Hicks Contraction", "dst": "布拉克斯顿-希克斯收缩"}
+{"src": "Cramps occasionally spasm through your swollen body at times as your body prepares for birth.", "dst": "偶尔，痉挛会穿过你肿胀的身体，因为你的身体正在为分娩做准备。"}
+{"src": "Fetal Kicking", "dst": "胎儿踢腿"}
+{"src": "Your unborn is hammering strongly within your swollen womb.", "dst": "你未出生的孩子在你肿胀的子宫内强有力地撞击着。"}
+{"src": "Lactacting Breasts", "dst": "乳汁分泌的乳房"}
+{"src": "Your breasts leak milk at times, showing your body has adapted to feeding your newborn.", "dst": "你的乳房偶尔会渗出乳汁，显示出你的身体已经适应了喂养新生儿。"}
+{"src": "Craving", "dst": "食欲"}
+{"src": "Randomly, you start to feel pangs of hunger.", "dst": "随机地，你会感到饥饿的刺痛。"}
+{"src": "Motion Pain", "dst": "运动疼痛"}
+{"src": "FME - Minor Stagger", "dst": "FME - 轻度踉跄"}
+{"src": "FME - Regular Stagger", "dst": "FME - 常规踉跄"}
+{"src": "FME - Major Stagger", "dst": "FME - 重度踉跄"}
+{"src": "Colostrum", "dst": "初乳"}
+{"src": "Your breasts have begun to swell and leak embarrassingly at times as your body prepares for the baby's arrival.", "dst": "你的乳房已经开始肿胀并偶尔渗出令人尴尬的乳汁，因为你的身体正在为宝宝的到来做准备。"}
+{"src": "Configuration Loader", "dst": "配置加载器"}
+{"src": "Birth from FME", "dst": "从FME分娩"}
+{"src": "FME - Vomit", "dst": "FME - 呕吐"}
+{"src": "Morning Sickness - Vomit Anim", "dst": "晨吐 - 呕吐动画"}
+{"src": "Trigger for FME's Random Events", "dst": "触发FME的随机事件"}
+{"src": "FME - Overlay Updater", "dst": "FME - 叠加更新器"}
+{"src": "A delicate clitoral piercing with a soul gem fragment attached.", "dst": "一款精致的阴蒂穿刺，带有灵魂宝石碎片。"}
+{"src": "A tight leather corset that hugs the wearer's waist while leaving the breasts exposed.", "dst": "一个紧身的皮革束腰，贴合佩戴者的腰部，同时露出胸部。"}
+{"src": "A set of iron plugs for female orifices meant to be used with a chastity belt to hold them in.", "dst": "一套铁制肛塞，用于女性开口处，搭配贞操带使用以固定其位置。"}
+{"src": "A set of primitive plugs for female orifices meant to be used with a chastity belt to hold them in.", "dst": "一套原始风格的肛塞，用于女性开口处，搭配贞操带使用以固定其位置。"}
+{"src": "A set of common soul gem plugs for female orifices meant to be used with a chastity belt to hold them in.", "dst": "一套普通灵魂宝石肛塞，用于女性开口处，搭配贞操带使用以固定其位置。"}
+{"src": "Forbidden Bookcase", "dst": "禁忌书架"}
+{"src": "Strange Sack", "dst": "奇怪的袋子"}
+{"src": "The Fridge", "dst": "冰箱"}
+{"src": "The Safe", "dst": "防盗箱"}
+{"src": "Soulgem Plug Mount", "dst": "灵魂宝石肛塞安装架"}
+{"src": "Rechargeable Soulgem", "dst": "可充电灵魂宝石"}
+{"src": "Rechargeable Soulgem (Charged)", "dst": "可充电灵魂宝石（已充能）"}
+{"src": "Put it in", "dst": "放入"}
+{"src": "Take it out", "dst": "取出"}
+{"src": "Squeeze pump", "dst": "挤压泵"}
+{"src": "Check plug", "dst": "检查肛塞"}
+{"src": "Deflate plug", "dst": "收缩肛塞"}
+{"src": "Devious Smithing", "dst": "阴险锻造"}
+{"src": "Tug", "dst": "拉扯"}
+{"src": "Masturbate", "dst": "自慰"}
+{"src": "You ponder the best way to apply your magic to the task of freeing yourself.", "dst": "你思考着如何最好地运用魔法来完成解放自己的任务。"}
+{"src": "Destruction", "dst": "破坏"}
+{"src": "Alteration", "dst": "改变"}
+{"src": "Conjuration", "dst": "联结术"}
+{"src": "Restoration", "dst": "恢复术"}
+{"src": "Illusion", "dst": "幻术"}
+{"src": "Pick the lock", "dst": "开锁"}
+{"src": "Cast a spell", "dst": "施法"}
+{"src": "Use brute force", "dst": "使用蛮力"}
+{"src": "Leave it on", "dst": "保持原状"}
+{"src": "After carefully examining the leg cuffs, you decide to...", "dst": "在仔细检查了脚踝铐之后，你决定..."}
+{"src": "After carefully examining the collar, you decide to...", "dst": "在仔细检查了项圈之后，你决定..."}
+{"src": "After carefully examining the set of cuffs, you decide to...", "dst": "在仔细检查了手铐套装之后，你决定..."}
+{"src": "After carefully examining the bra, you decide to...", "dst": "在仔细检查了内衣之后，你决定..."}
+{"src": "After carefully examining the vaginal plug, you decide to...", "dst": "在仔细检查了阴道肛塞之后，你决定..."}
+{"src": "Remain gagged", "dst": "保持口塞"}
+{"src": "Give up", "dst": "放弃"}
+{"src": "Remove Device", "dst": "放弃装置"}
+{"src": "Submit", "dst": "顺从"}
+{"src": "Insert the plug", "dst": "插入肛塞"}
+{"src": "Remove the plug", "dst": "取出肛塞"}
+{"src": "Investigate", "dst": "调查"}
+{"src": "Leave", "dst": "离开"}
+{"src": "After carefully examining the nipple rings, you decide to...", "dst": "在仔细检查乳头穿刺后，你决定要..."}
+{"src": "Take out with Tool", "dst": "用工具取出"}
+{"src": "Force it out", "dst": "强行取出"}
+{"src": "As you arrange the pieces of the metal restraint you can't help but wonder how it would feel to be wearing such an immobilizing device.\r\nOnce the individual parts of the device are laid out in front of you, you decide to...", "dst": "当你整理金属束缚装置的各个部件时，不禁想象如果自己戴上这种令人无法动弹的装置会是什么感觉。一旦装置的各个部件被铺展在你面前，你决定要..."}
+{"src": "You squirm and struggle as much as you can in order to test your bonds and regain your freedom, but even your best efforts are no match for the rigid metal frame holding your arms in place. You let out a frustrated moan as you realize that there seems to be no quick and easy way out of your entrapment.", "dst": "你拼命扭动挣扎，试图测试束缚并重新获得自由，但即使你尽了最大努力，也无法与固定金属框架抗衡，它牢牢地束缚着你的手臂。你发出一声沮丧的呻吟，意识到似乎没有快速简便的方法能从束缚中逃脱。"}
+{"src": "Examine the Device", "dst": "检查装置"}
+{"src": "Squeeze Pump", "dst": "挤压泵"}
+{"src": "Check Plug", "dst": "检查插塞"}
+{"src": "Deflate Plug", "dst": "放气插塞"}
+{"src": "Nevermind", "dst": "放弃"}
+{"src": "You try to cut open your restraint...", "dst": "你试图剪开你的束缚具..."}
+{"src": "This device has no jammed lock. There is nothing to repair.", "dst": "这个装置没有卡住的锁。没有什么可修复的。"}
+{"src": "Silly me!", "dst": "我真傻！"}
+{"src": "This device has a jammed lock. You cannot unlock it in this state. Do you want to try to repair it?", "dst": "这个装置的锁卡住了。你不能在这种状态下解锁它。你想尝试修复它吗？"}
+{"src": "Yes", "dst": "是的"}
+{"src": "No", "dst": "不"}
+{"src": "Success! You manage to pry all remaining bits from the lock and reset it, so you can try to properly unlock it again!", "dst": "成功！你成功撬开了锁中剩余的所有部分并重置了它，所以你可以再次尝试正确解锁它！"}
+{"src": "The idea of being restrained and helpless makes you horny. You decide to have some fun and lock the device on you. When you hear the lock click shut, you wonder if it was all that smart an idea...", "dst": "被束缚和无助的想法让你感到性奋。你决定玩一下，把装置锁在自己身上。当你听到锁咔嗒一声关上时，你开始怀疑自己刚才的决定是否明智..."}
+{"src": "You insert the key in the lock, but when you try to turn it, it suddenly breaks! Thankfully, no piece of it remains stuck in the lock, but your key is useless now. If you do not possess another key, you will have to wear this restraint a while longer!", "dst": "你把钥匙插入锁中，但当你尝试转动时，锁突然断了！幸运的是，没有碎片卡在锁里，但你的钥匙现在没用了。如果你没有其他钥匙，你将不得不继续佩戴这个束缚具一段时间。"}
+{"src": "Darn!", "dst": "真倒霉！"}
+{"src": "Pick lock", "dst": "开锁"}
+{"src": "Cut open", "dst": "剪开"}
+{"src": "Examine", "dst": "检查"}
+{"src": "Repair lock", "dst": "修理锁"}
+{"src": "After carefully examining the device, you decide to...", "dst": "在仔细检查了装置后，你决定要..."}
+{"src": "This chastity bra locks tightly around a woman's chest, completely sealing access to her breasts. Its lock cannot be opened without the proper key, putting her at the mercy of her keyholder. This device is keyed to used standard chastity keys.", "dst": "这个贞操内衣紧紧包裹住女性的胸部，完全封住了她的乳房。它的锁无法在没有正确钥匙的情况下打开，使她处于钥匙持有者的支配之下。这个装置使用标准贞操钥匙。"}
+{"src": "This collar will lock tight around a subject's neck. And while it won't restrain her much by itself, it is almost impossible to hide in public and wil often mark her as somebody's property. This device is keyed to used standard restraints keys.", "dst": "这个项圈会紧紧锁在被束缚者的脖子上。虽然它本身不会对她造成太多束缚，但在公共场合几乎无法隐藏，通常会标记她为某人的财产。这个装置使用标准束缚具钥匙。"}
+{"src": "This chastity belt locks tightly around a woman's hips and crotch, completely preventing access to her private parts. Its lock cannot be opened without the proper key, putting her at the mercy of her keyholder. This device is keyed to used standard chastity keys.", "dst": "这个贞操带紧紧包裹住女性的骨盆和下体，完全阻止对私密部位的接触。它的锁无法在没有正确钥匙的情况下打开，使她处于钥匙持有者的支配之下。这个装置使用标准贞操钥匙。"}
+{"src": "This steel yoke locks a subject's arms in a strict and very uncomfortable position next to her head. This extremely restrictive device is almost impossible to escape without help, even when in possession of the keys. It is keyed to use standard restraints keys.", "dst": "这个钢制枷锁将被束缚者的双臂固定在头部旁边，处于一种严格且非常不舒服的位置。这种极其限制性的装置在没有帮助的情况下几乎无法逃脱，即使拥有钥匙也是如此。这个装置使用标准束缚具钥匙。"}
+{"src": "This pair of lockable gloves cannot be removed without the proper key. This device is keyed to use standard restraints keys.", "dst": "这双可上锁的手套无法在没有正确钥匙的情况下移除。这个装置使用标准束缚具钥匙。"}
+{"src": "These nipple piercings are lockable and cannot be removed without the proper key. This device is keyed to used standard piercing removal tools.", "dst": "这些乳头穿刺是可上锁的，无法在没有正确钥匙的情况下移除。这个装置使用标准穿刺移除工具。"}
+{"src": "This clitoris piercing is lockable and cannot be removed without the proper key. This device is keyed to used standard piercing removal tools.", "dst": "这个阴蒂穿刺是可上锁的，无法在没有正确钥匙的情况下移除。这个装置使用标准穿刺移除工具。"}
+{"src": "This straitjacket binds a subject's arms tightly to her chest and seals her hands away, not allowing her to interact with the environment in any meaningful fashion. This extremely restrictive restraint is fitted with padlocks to make escape without help almost impossible.", "dst": "这个直立约束衣将被束缚者的双臂紧紧绑在胸部，并将双手封存起来，使她无法以任何有意义的方式与环境互动。这种极其限制性的束缚具配有锁扣，使在没有帮助的情况下逃脱几乎不可能。"}
+{"src": "Try to Escape", "dst": "尝试逃脱"}
+{"src": "Lock it on!", "dst": "锁上它！"}
+{"src": "This set of steel shackles locks a subject's wrists tightly together and severly restricts her freedom. This restraint is keyed to use standard restraints keys.", "dst": "这套钢制镣铐会将被束缚者的手腕紧紧锁在一起，并严重限制她的自由。这种束缚具需要使用标准束缚具钥匙才能开启。"}
+{"src": "Another item must be worn to equip this device!", "dst": "另一个物品必须穿戴才能装备这个装置！"}
+{"src": "[DD] Latex ballet Boot", "dst": "[DD] 拉丁舞靴"}
+{"src": "Latex ballet Boot", "dst": "拉丁舞靴"}
+{"src": "[DD] Latex ballet Boot_TP", "dst": "[DD] 拉丁舞靴_TP"}
+{"src": "Latex ballet Boot_TP", "dst": "拉丁舞靴_TP"}
+{"src": "[DD] Latex ballet Boot_Black", "dst": "[DD] 拉丁舞靴_黑色"}
+{"src": "Latex ballet Boot_Black", "dst": "拉丁舞靴_黑色"}
+{"src": "[DD] Latex ballet Boot_Black_TP", "dst": "[DD] 拉丁舞靴_黑色_TP"}
+{"src": "Latex ballet Boot_Black_TP", "dst": "拉丁舞靴_黑色_TP"}
+{"src": "[DD] Latex ballet Glove", "dst": "[DD] 拉丁舞手套"}
+{"src": "Latex ballet Glove", "dst": "拉丁舞手套"}
+{"src": "[DD] Latex ballet Glove_TP", "dst": "[DD] 拉丁舞手套_TP"}
+{"src": "Latex ballet Glove_TP", "dst": "拉丁舞手套_TP"}
+{"src": "[DD] Latex ballet Glove_Black", "dst": "[DD] 拉丁舞手套_黑色"}
+{"src": "Latex ballet Glove_Black", "dst": "拉丁舞手套_黑色"}
+{"src": "[DD] Latex ballet Glove_Black_TP", "dst": "[DD] 拉丁舞手套_黑色_TP"}
+{"src": "Latex ballet Glove_Black_TP", "dst": "拉丁舞手套_黑色_TP"}
+{"src": "[DD] Latex ballet Corset", "dst": "[DD] 拉丁舞束腰"}
+{"src": "Latex ballet Corset", "dst": "拉丁舞束腰"}
+{"src": "[DD] Latex ballet Corset_Black", "dst": "[DD] 拉丁舞束腰_黑色"}
+{"src": "Latex ballet Corset_Black", "dst": "拉丁舞束腰_黑色"}
+{"src": "[DD] Latex ballet Hood", "dst": "[DD] 拉丁舞头罩"}
+{"src": "Latex ballet Hood", "dst": "拉丁舞头罩"}
+{"src": "[DD] Latex ballet Hood_Black", "dst": "[DD] 拉丁舞头罩_黑色"}
+{"src": "Latex ballet Hood_Black", "dst": "拉丁舞头罩_黑色"}
+{"src": "[DD] Latex ballet Collar", "dst": "[DD] 拉丁舞项圈"}
+{"src": "Latex ballet Collar", "dst": "拉丁舞项圈"}
+{"src": "[DD] Latex ballet Collar_Black", "dst": "[DD] 拉丁舞项圈_黑色"}
+{"src": "Latex ballet Collar_Black", "dst": "拉丁舞项圈_黑色"}
+{"src": "[DD] Latex ballet Cat Suit", "dst": "[DD] 拉丁舞猫装"}
+{"src": "[DD] Latex ballet Cat Suit_TP", "dst": "[DD] 拉丁舞猫装_TP"}
+{"src": "Latex ballet Cat Suit_TP", "dst": "拉丁舞猫装_TP"}
+{"src": "[DD] Latex ballet Cat Suit_Black", "dst": "[DD] 拉丁舞猫装_黑色"}
+{"src": "[DD] Latex ballet Cat Suit_Black_TP", "dst": "[DD] 拉丁舞猫装_黑色_TP"}
+{"src": "Latex ballet Cat Suit_Black_TP", "dst": "拉丁舞猫装_黑色_TP"}
+{"src": "Latex Lover - Skirt", "dst": "橡胶爱好者 - 裙子"}
+{"src": "Latex_Lover_Corset_Plus_Dress", "dst": "橡胶爱好者_束腰_连衣裙"}
+{"src": "[DD] Latex Lover - Arm Restraint", "dst": "[DD] 橡胶爱好者 - 手束缚"}
+{"src": "Latex_Lover_Corset_Plus_Binding_Gloves", "dst": "橡胶爱好者_束腰_束缚手套"}
+{"src": "[DD] Latex Lover - Gloves", "dst": "[DD] 橡胶爱好者 - 手套"}
+{"src": "Latex_Lover_Corset_Plus_Gloves", "dst": "橡胶爱好者_束腰_手套"}
+{"src": "Latex_Lover_Corset_Plus_Gloves_RD Bondage mittens enchant", "dst": "橡胶爱好者_束腰_手套_RD 约束手套附魔"}
+{"src": "[DD] Latex Lover - Bodysuit", "dst": "[DD] 橡胶爱好者 - 贴身衣"}
+{"src": "Latex_Lover_Corset_Plus_Body", "dst": "橡胶爱好者_束腰_身体"}
+{"src": "Latex_Lover_Corset_Plus_Body_RD Squeaky noises enchant", "dst": "橡胶爱好者_束腰_身体_RD 咬牙附魔"}
+{"src": "[DD] Latex Lover - Arm Cuffs", "dst": "[DD] 橡胶爱好者 - 手镣"}
+{"src": "Latex_Lover_Corset_Plus_Arm_Manacles", "dst": "橡胶爱好者_束腰_手镣"}
+{"src": "Latex_Lover_Corset_Plus_Arm_Manacles_RD", "dst": "橡胶爱好者_束腰_手镣_RD"}
+{"src": "[DD] Latex Lover - Boots", "dst": "[DD] 橡胶爱好者 - 靴子"}
+{"src": "Latex_Lover_Corset_Plus_Boots", "dst": "橡胶爱好者_束腰_靴子"}
+{"src": "Latex_Lover_Corset_Plus_Boots_RD", "dst": "橡胶爱好者_束腰_靴子_RD"}
+{"src": "[DD] Latex Lover - Leg Irons (Boots)", "dst": "[DD] 橡胶爱好者 - 脚镣（靴子）"}
+{"src": "Latex_Lover_Corset_Plus_Leg_Manacles", "dst": "橡胶爱好者_束腰_脚镣"}
+{"src": "Latex_Lover_Corset_Plus_Leg_Manacles_RD", "dst": "橡胶爱好者_束腰_脚镣_RD"}
+{"src": "[DD] Latex Lover - Corset", "dst": "[DD] 橡胶爱好者 - 束腰"}
+{"src": "Latex_Lover_Corset_Plus_LatexCorset", "dst": "橡胶爱好者_束腰_橡胶束腰"}
+{"src": "Latex_Lover_Corset_Plus_LatexCorset_RD", "dst": "橡胶爱好者_束腰_橡胶束腰_RD"}
+{"src": "[DD] Latex Lover - Collar", "dst": "[DD] 橡胶爱好者 - 项圈"}
+{"src": "[DD] Latex Lover - Vaginal Plug (Inflatable)", "dst": "[DD] 橡胶爱好者 - 阴道肛塞（可充气）"}
+{"src": "Latex_Lover_Corset_Plus_Inflatable_penis_RD", "dst": "橡胶束腰+可充气阴茎_RD"}
+{"src": "[DD] Latex Lover - Anal Plug (Inflatable)", "dst": "[DD] 橡胶爱好者 - 肛门肛塞（可充气）"}
+{"src": "Latex Lover - Panties A", "dst": "橡胶爱好者 - 短裤A"}
+{"src": "Latex_Lover_Corset_Plus_PantiesA_RD", "dst": "橡胶束腰+短裤A_RD"}
+{"src": "Latex Lover - Panties B", "dst": "橡胶爱好者 - 短裤B"}
+{"src": "Latex_Lover_Corset_Plus_PantiesB_RD", "dst": "橡胶束腰+短裤B_RD"}
+{"src": "Latex Lover - Panties C", "dst": "橡胶爱好者 - 短裤C"}
+{"src": "Latex_Lover_Corset_Plus_PantiesC_RD", "dst": "橡胶束腰+短裤C_RD"}
+{"src": "[DD] Latex Lover - Socks", "dst": "[DD] 橡胶爱好者 - 袜子"}
+{"src": "Latex_Lover_Corset_Plus_Socks_RD", "dst": "橡胶束腰+袜子_RD"}
+{"src": "[DD] Latex Lover - Corset (No Panties)", "dst": "[DD] 橡胶爱好者 - 束腰（无短裤）"}
+{"src": "Latex_Lover_Corset_Plus_LatexCorsetN_RD", "dst": "橡胶束腰+橡胶束腰N_RD"}
+{"src": "[DD] Latex Lover - Leg Irons (Socks)", "dst": "[DD] 橡胶爱好者 - 腿铁（袜子）"}
+{"src": "Latex_Lover_Corset_Plus_Leg_ManaclesS_RD", "dst": "橡胶束腰+腿镣铐S_RD"}
+{"src": "[DD] Latex Lover - Harness Gag (Inflatable)", "dst": "[DD] 橡胶爱好者 - 口塞束带（可充气）"}
+{"src": "Latex_Lover_Corset_Plus_Harness_Gag_RD", "dst": "橡胶束腰+口塞束带_RD"}
+{"src": "[DD] Latex Lover - Harness Gag (Ring)", "dst": "[DD] 橡胶爱好者 - 腰带口塞（环形）"}
+{"src": "Latex_Lover_Corset_Plus_Mouth_Shackles", "dst": "橡胶爱好者_束腰_加_口铐"}
+{"src": "Latex_Lover_Corset_Plus_Mouth_Shackles_RD", "dst": "橡胶爱好者_束腰_加_口铐_修订版"}
+{"src": "[DD] Latex Lover - Harness Gag (Ball)", "dst": "[DD] 橡胶爱好者 - 腰带口塞（球形）"}
+{"src": "Latex_Lover_Corset_Plus_Mouth_Ball", "dst": "橡胶爱好者_束腰_加_口球"}
+{"src": "Latex_Lover_Corset_Plus_Mouth_Ball_RD", "dst": "橡胶爱好者_束腰_加_口球_修订版"}
+{"src": "[DD] Latex Lover - Hood", "dst": "[DD] 橡胶爱好者 - 头罩"}
+{"src": "Latex_Lover_Corset_Plus_Hood", "dst": "橡胶爱好者_束腰_加_头罩"}
+{"src": "Latex_Lover_Corset_Plus_Hood_RD", "dst": "橡胶爱好者_束腰_加_头罩_修订版"}
+{"src": "[DD] Latex Lover - Nipple Rings", "dst": "[DD] 橡胶爱好者 - 乳头环"}
+{"src": "Latex_Lover_Corset_Plus_NippleRing", "dst": "橡胶爱好者_束腰_加_乳头环"}
+{"src": "Latex_Lover_Corset_Plus_NippleRing_RD", "dst": "橡胶爱好者_束腰_加_乳头环_修订版"}
+{"src": "[DD] Latex Lover - Face Corset", "dst": "[DD] 橡胶爱好者 - 面部束腰"}
+{"src": "Latex_Lover_Corset_Plus_Head_Corset", "dst": "橡胶爱好者_束腰_加_头部束腰"}
+{"src": "Latex_Lover_Corset_Plus_Head_Corset_RD", "dst": "橡胶爱好者_束腰_加_头部束腰_修订版"}
+{"src": "[DD] Latex Lover - Eye Mask (Special)", "dst": "[DD] 橡胶爱好者 - 眼罩（特殊）"}
+{"src": "Latex_Lover_Corset_Plus_Eye_Mask", "dst": "橡胶爱好者_束腰_加_眼罩"}
+{"src": "Latex_Lover_Corset_Plus_Eye_Mask_RD", "dst": "橡胶爱好者_束腰_加_眼罩_修订版"}
+{"src": "[DD] Latex Lover - Mask", "dst": "[DD] 橡胶爱好者 - 面具"}
+{"src": "Latex_Lover_Corset_Plus_Mask", "dst": "橡胶爱好者_束腰_加_面具"}
+{"src": "Latex_Lover_Corset_Plus_Mask_RD", "dst": "橡胶爱好者_束腰_加_面具_修订版"}
+{"src": "[DD] Latex Lover - Eye Patch", "dst": "[DD] 橡胶爱好者 - 眼罩"}
+{"src": "Latex_Lover_Corset_Plus_Head_Corset_Patch", "dst": "橡胶爱好者_束腰_加_头部束腰贴片"}
+{"src": "Latex_Lover_Corset_Plus_Head_Corset_Patch_RD", "dst": "橡胶爱好者_束腰_加_头部束腰贴片_修订版"}
+{"src": "[DD] Latex Lover - Hood (Full Wrap)", "dst": "[DD] 橡胶爱好者 - 头罩（全包裹）"}
+{"src": "Latex_Lover_Corset_Plus_Hood_Trans_Full", "dst": "拉丁爱人束腰加头罩套装_完整版"}
+{"src": "Latex_Lover_Corset_Plus_Hood_Trans_Full_RD", "dst": "拉丁爱人束腰加头罩套装_完整版_修订版"}
+{"src": "[DD] Latex Lover - Bodysuit 2", "dst": "[DD] 拉丁爱人 - 贴身连体衣 2"}
+{"src": "Latex_Lover_Corset_Plus_Body2", "dst": "拉丁爱人束腰加身体2"}
+{"src": "Latex_Lover_Corset_Plus_Body2_RD", "dst": "拉丁爱人束腰加身体2_修订版"}
+{"src": "[DD] Latex Lover - Bodysuit 3", "dst": "[DD] 拉丁爱人 - 贴身连体衣 3"}
+{"src": "Latex_Lover_Corset_Plus_Body3", "dst": "拉丁爱人束腰加身体3"}
+{"src": "Latex_Lover_Corset_Plus_Body3_RD", "dst": "拉丁爱人束腰加身体3_修订版"}
+{"src": "[DD] Latex Lover - Face Corset (Tied)", "dst": "[DD] 拉丁爱人 - 面部束腰（绑带）"}
+{"src": "Latex_Lover_Corset_Plus_Head_Corset_Tie", "dst": "拉丁爱人束腰加头部束腰绑带"}
+{"src": "Latex_Lover_Corset_Plus_Head_Corset_Tie_RD", "dst": "拉丁爱人束腰加头部束腰绑带_修订版"}
+{"src": "月光女猎手 鞋子1", "dst": "月光女猎手 鞋子1\\n"}
+{"src": "月光女猎手 裙子1", "dst": "月光女猎手 裙子1\\n"}
+{"src": "月光女猎手 手套1", "dst": "月光女猎手 手套1\\n"}
+{"src": "月光女猎手 帽子1", "dst": "月光女猎手 帽子1\\n"}
+{"src": "月光女猎手 内裤1", "dst": "月光女猎手 内裤1\\n"}
+{"src": "月光女猎手 上衣1", "dst": "月光女猎手 上衣1\\n"}
+{"src": "月光女猎手 鞋子4", "dst": "月光女猎手 鞋子4\\n"}
+{"src": "月光女猎手 鞋子5", "dst": "月光女猎手 鞋子5\\n"}
+{"src": "月光女猎手 裙子2", "dst": "月光女猎手 裙子2\\n"}
+{"src": "月光女猎手 裙子3", "dst": "月光女猎手 裙子3\\n"}
+{"src": "月光女猎手 裙子4", "dst": "月光女猎手 裙子4\\n"}
+{"src": "月光女猎手 裙子5", "dst": "月光女猎手 裙子5\\n"}
+{"src": "月光女猎手 上衣2", "dst": "月光女猎手 上衣2\\n"}
+{"src": "月光女猎手 上衣3", "dst": "月光女猎手 上衣3\\n"}
+{"src": "月光女猎手 上衣4", "dst": "月光女猎手 上衣4\\n"}
+{"src": "月光女猎手 上衣5", "dst": "月光女猎手 上衣5\\n"}
+{"src": "月光女猎手 裙子1ps", "dst": "月光女猎手 裙子1ps\\n"}
+{"src": "月光女猎手 裙子2ps", "dst": "月光女猎手 裙子2ps\\n"}
+{"src": "月光女猎手 裙子3ps", "dst": "月光女猎手 裙子3ps\\n"}
+{"src": "月光女猎手 裙子4ps", "dst": "月光女猎手 裙子4ps\\n"}
+{"src": "月光女猎手 裙子5ps", "dst": "月光女猎手 裙子5ps\\n"}
+{"src": "月光女猎手 上衣1ps", "dst": "月光女猎手 上衣1ps\\n"}
+{"src": "月光女猎手 上衣2ps", "dst": "月光女猎手 上衣2ps\\n"}
+{"src": "月光女猎手 上衣3ps", "dst": "月光女猎手 上衣3ps\\n"}
+{"src": "月光女猎手 上衣4ps", "dst": "月光女猎手 上衣4ps\\n"}
+{"src": "Plugged Arousal Rate Multiplier", "dst": "魔法施放震颤率（限9字）"}
+{"src": "Hobble Dress Slowdown Strength", "dst": "约束服饰迟缓度（限9字）"}
+{"src": "Critical Fail Chance", "dst": "致命失败率"}
+{"src": "Device Hider Slot", "dst": "隐藏槽位"}
+{"src": "Device Hider on NPCs", "dst": "隐器于NPC ［限5字］"}
+{"src": "Messages and Notifications", "dst": "信息与提示 ［限7字］"}
+{"src": "Show Struggle Minigame Tutorial", "dst": "显示挣扎教程 ［限9字］"}
+{"src": "Show Struggle Minigame Notifications", "dst": "显示挣扎提示 ［限11字］"}
+{"src": "Set the chance for a(n)", "dst": "设定几率为 ［限7字］"}
+{"src": "event to occur.", "dst": "事起 ［限4字］"}
+{"src": "Body - Full (32)", "dst": "全身 ［限4字］"}
+{"src": "Long Hair (41)", "dst": "长发 ［限4字］"}
+{"src": "Heavy Bondage/Cloak (46)", "dst": "重缚/披风 ［限7字］"}
+{"src": "Anal Plug (48)", "dst": "肛塞 ［限4字］"}
+{"src": "Chastity Belt (49)", "dst": "节制带 ［限5字］"}
+{"src": "Genital Piercing (50)", "dst": "性器穿孔 ［限6字］"}
+{"src": "Nipple Piercings (51)", "dst": "乳环穿孔 (51) ［限6字］"}
+{"src": "Leg Cuffs (53)", "dst": "腿铐 (53) ［限4字］"}
+{"src": "Arm Cuffs/Armbinder (59)", "dst": "手铐/臂环 (59) ［限7字］"}
+{"src": "animations are meant for the def", "dst": "动画为默认设定（9）"}
+{"src": "value and will look off at lower", "dst": "值偏低则外观异常（9）"}
+{"src": "vibrators are inherently louder", "dst": "震动器本就响亮 ［限9字］"}
+{"src": "his function will try to remove all DD items. Wiping quest items may result in broke", "dst": "会移除所有DD物品。清除任务物品可能导致任务失败（27）"}
+{"src": "DD restraints is strongly discou", "dst": "DD束缚强烈不建议（9）"}
+{"src": "Done. Exit config menu!", "dst": "完成。退出配置！"}
+{"src": "enabled, keys can be used to unl", "dst": "启用，键可解绑 ［限9字］"}
+{"src": "only one device, and will be con", "dst": "唯一装置，将连接 ［限9字］"}
+{"src": "Set the arousal exposure multiplier for plugged actors.", "dst": "设定插电角色刺激倍率 ［限17字］"}
+{"src": "the use of the animation filter.", "dst": "使用动画过滤器 ［限9字］"}
+{"src": "For example, if an actor is belted, she can't", "dst": "例如，若角色束腰，无法 ［限14字］"}
+{"src": "Set how loud an actor's moans are during orgasms.", "dst": "设置角色高潮时呻吟音量 ［限15字］"}
+{"src": "Load mod settings from a configuration file.", "dst": "从配置文件加载模组设置 ［限13字］"}
+{"src": "fog mode makes only a small radi", "dst": "仅小范围雾气 限9字"}
+{"src": "When enabled, device locks cannot jam when a restraint key breaks.", "dst": "启用后, 设备锁不被破坏所阻 ［限21字］"}
+{"src": "or not the minigame is used for", "dst": "或不用于小游戏 ［限9字］"}
+{"src": "not, the old method of a simple", "dst": "否, 旧方法简单 ［限9字］"}
+{"src": "Toggles device-related messages for NPCs.", "dst": "切换NPC设备提示 ［限12字］"}
+{"src": "how loud the player's vibrators", "dst": "玩家震动器音量 ［限9字］"}
+{"src": "Set the number of NPCs (per area) to be processed by DD's bondage features (like vibration effects).", "dst": "设定 DD 绑架功能（如震动效果）每区域 NPC 数量。（32）"}
+{"src": "Set how the Device Hider should handle non-Devious Device items on NPCs.", "dst": "设定设备隐藏器对 NPC 非恶作剧物品处理方式。（23）"}
+{"src": "items will drop to the ground an", "dst": "物品将掉落至地面。（9）"}
+{"src": "you can try to pick them up agai", "dst": "可尝试再次拾取。（9）"}
+{"src": "is for players who want a more h", "dst": "供欲更 h 玩家［限9字］"}
+{"src": "Muffle Noise Volume", "dst": "阻音音量"}
+{"src": "Chastity Bra (56)", "dst": "纯贞胸甲"}
+{"src": "Vaginal Plug (57)", "dst": "阴道塞"}
+{"src": "Hide When Bound", "dst": "绑定则隐"}
+{"src": "[DD] Metal ballet Top", "dst": "[DD] 金属芭蕾上衣"}
+{"src": "Metal ballet Top", "dst": "金属芭蕾上衣"}
+{"src": "[DD] Metal ballet Full Body", "dst": "[DD] 金属芭蕾全身装"}
+{"src": "Metal ballet Full Body", "dst": "金属芭蕾全身装"}
+{"src": "[DD] Metal ballet Boot", "dst": "[DD] 金属芭蕾靴子"}
+{"src": "Metal ballet Boot", "dst": "金属芭蕾靴子"}
+{"src": "[DD] Metal ballet Arm", "dst": "[DD] 金属芭蕾手臂"}
+{"src": "Metal ballet Arm", "dst": "金属芭蕾手臂"}
+{"src": "[DD] Metal ballet Belt", "dst": "[DD] 金属芭蕾束腰"}
+{"src": "Metal ballet Belt", "dst": "金属芭蕾束腰"}
+{"src": "[DD] Metal ballet Cuff Arm", "dst": "[DD] 金属芭蕾手铐手臂"}
+{"src": "Metal ballet Cuff Arm", "dst": "金属芭蕾手铐手臂"}
+{"src": "[DD] Metal ballet Cuff Boot", "dst": "[DD] 金属芭蕾手铐靴子"}
+{"src": "Metal ballet Cuff Boot", "dst": "金属芭蕾手铐靴子"}
+{"src": "[DD] Metal ballet Cuff Neck", "dst": "[DD] 金属芭蕾手铐颈部"}
+{"src": "Metal ballet Cuff Neck", "dst": "金属芭蕾手铐颈部"}
+{"src": "Mark of Arkay: Recall", "dst": "阿卡伊印记：回忆\\n1. 阿卡伊的诅咒\\n2. 复活保护\\n3. 阿卡伊印记：复活\\n4. 阿卡伊印记：牺牲\\n5. 阿卡伊印记：印记\\n6. 阿卡伊祝福\\n7. 复活蹒跚效果\\n8. 大规模治疗\\n9. 大规模复活\\n10. 技能不会提升。\\n11. 阿卡伊印记：生成测试\\n12. 不得偷窃\\n13. 拥有此法术的演员不会从玩家那里偷窃（再次）\\n14. 诅咒共济失调 I\\n15. 诅咒骨裂热 I\\n16. 诅咒脑腐 I\\n17. 诅咒摇晃 I\\n18. 诅咒岩石关节 I\\n19. 诅咒智慧之毒 I\\n20. 诅咒黑心腐烂 I\\n21. 诅咒下垂 I\\n22. 诅咒共济失调 II\\n23. 诅咒共济失调 III\\n24. 诅咒共济失调 IV"}
+{"src": "Cursed Black Heart Blight III", "dst": "禁忌黑心腐化III"}
+{"src": "Cursed Brain Rot II", "dst": "禁忌脑腐II"}
+{"src": "Cursed Brain Rot III", "dst": "禁忌脑腐III"}
+{"src": "Cursed Brain Rot IV", "dst": "禁忌脑腐IV"}
+{"src": "Cursed Droops II", "dst": "禁忌垂坠II"}
+{"src": "Cursed Droops III", "dst": "禁忌垂坠III"}
+{"src": "Cursed Droops IV", "dst": "禁忌垂坠IV"}
+{"src": "Cursed Rattles II", "dst": "禁忌响铃II"}
+{"src": "Cursed Rattles III", "dst": "禁忌响铃III"}
+{"src": "Cursed Rattles IV", "dst": "禁忌响铃IV"}
+{"src": "Cursed Rock Joint II", "dst": "禁忌岩石关节II"}
+{"src": "Cursed Rock Joint III", "dst": "禁忌岩石关节III"}
+{"src": "Cursed Rock Joint IV", "dst": "禁忌岩石关节IV"}
+{"src": "Cursed Witbane II", "dst": "禁忌智障II"}
+{"src": "Cursed Witbane III", "dst": "禁忌智障III"}
+{"src": "Cursed Witbane IV", "dst": "禁忌智障IV"}
+{"src": "Bleed", "dst": "出血"}
+{"src": "Phantom", "dst": "幽灵"}
+{"src": "Ghost Fear Cloak Ability", "dst": "幽灵恐惧披风能力"}
+{"src": "Phasmophobia", "dst": "幽灵恐惧症"}
+{"src": "NPC Pacifier", "dst": "NPC 安抚装置"}
+{"src": "Soul Mark", "dst": "灵魂印记"}
+{"src": "Spell Tome: Recall", "dst": "魔法书：召回"}
+{"src": "Spell Tome: Mark", "dst": "魔法书：印记"}
+{"src": "Spell Tome: Revival", "dst": "魔法书：复苏"}
+{"src": "Chest", "dst": "胸腔"}
+{"src": "Vessel", "dst": "容器"}
+{"src": "Lost Items", "dst": "遗失物品"}
+{"src": "Arkay Mark", "dst": "亚基尔印记"}
+{"src": "Stolen Items", "dst": "被偷物品"}
+{"src": "Arkay's Curse", "dst": "阿卡伊的诅咒"}
+{"src": "Revival Protection", "dst": "复活保护"}
+{"src": "Mark of Arkay: Revival", "dst": "阿卡伊印记：复活"}
+{"src": "Mark of Arkay: Sacrifice", "dst": "阿卡伊印记：牺牲"}
+{"src": "Mark of Arkay: Mark", "dst": "阿卡伊印记：印记"}
+{"src": "Blessing of Arkay", "dst": "阿卡伊祝福"}
+{"src": "Mass Healing", "dst": "大规模治疗"}
+{"src": "Mass Revival", "dst": "大规模复活"}
+{"src": "Skills don't improve.", "dst": "技能不会提升。"}
+{"src": "Mark of Arkay: Spawn Test", "dst": "阿卡伊印记：生成测试"}
+{"src": "Shalt Not Steal", "dst": "不得偷窃"}
+{"src": "The actor who has this spell won't steal from player (again)", "dst": "拥有此法术的演员不会从玩家那里偷窃（再次）"}
+{"src": "Cursed Ataxia I", "dst": "禁忌失调 I"}
+{"src": "Cursed Brain Rot I", "dst": "禁忌脑腐 I"}
+{"src": "Cursed Rattles I", "dst": "禁忌摇晃 I"}
+{"src": "Cursed Rock Joint I", "dst": "禁忌岩石关节 I"}
+{"src": "Cursed Witbane I", "dst": "禁忌智慧之毒 I"}
+{"src": "Cursed Droops I", "dst": "禁忌下垂 I"}
+{"src": "Cursed Ataxia II", "dst": "禁忌失调 II"}
+{"src": "Cursed Ataxia III", "dst": "禁忌失调 III"}
+{"src": "Cursed Ataxia IV", "dst": "禁忌失调 IV"}
+{"src": "[DD] Latex High Heels Auburn", "dst": "[DD] 焦糖色乳胶高跟鞋"}
+{"src": "Lockable version of Latex High Heels Auburn. Generic restraint key.", "dst": "焦糖色乳胶高跟鞋的可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex Corset Auburn", "dst": "[DD] 焦糖色乳胶束腰"}
+{"src": "Lockable version of Latex Corset Auburn. Generic restraint key.", "dst": "焦糖色乳胶束腰的可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex Gloves Auburn", "dst": "[DD] 焦糖色乳胶手套"}
+{"src": "Lockable version of Latex Gloves Auburn. Generic restraint key.", "dst": "焦糖色乳胶手套的可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex High Heels Black", "dst": "[DD] 黑色乳胶高跟鞋"}
+{"src": "Lockable version of Latex High Heels Black. Generic restraint key.", "dst": "黑色乳胶高跟鞋的可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex Corset Black", "dst": "[DD] 黑色乳胶束腰"}
+{"src": "Lockable version of Latex Corset Black. Generic restraint key.", "dst": "黑色乳胶束腰的可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex Gloves Black", "dst": "[DD] 黑色乳胶手套"}
+{"src": "Lockable version of Latex Gloves Black. Generic restraint key.", "dst": "黑色乳胶手套的可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex High Heels Blue", "dst": "[DD] 蓝色乳胶高跟鞋"}
+{"src": "Lockable version of Latex High Heels Blue. Generic restraint key.", "dst": "蓝色乳胶高跟鞋的可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex Corset Blue", "dst": "[DD] 蓝色乳胶束腰"}
+{"src": "Lockable version of Latex Corset Blue. Generic restraint key.", "dst": "蓝色乳胶束腰的可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex Gloves Blue", "dst": "[DD] 蓝色乳胶手套"}
+{"src": "Lockable version of Latex Gloves Blue. Generic restraint key.", "dst": "蓝色乳胶手套的可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex High Heels Brown", "dst": "[DD] 棕色乳胶高跟鞋"}
+{"src": "Lockable version of Latex High Heels Brown. Generic restraint key.", "dst": "棕色乳胶高跟鞋的可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex Corset Brown", "dst": "[DD] 棕色乳胶束腰"}
+{"src": "Lockable version of Latex Corset Brown. Generic restraint key.", "dst": "棕色乳胶束腰的可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex Gloves Brown", "dst": "[DD] 棕色乳胶手套"}
+{"src": "Lockable version of Latex Gloves Brown. Generic restraint key.", "dst": "棕色乳胶手套的可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex High Heels Dark Gray", "dst": "[DD] 黑色乳胶高跟鞋"}
+{"src": "Lockable version of Latex High Heels Dark Gray. Generic restraint key.", "dst": "黑色乳胶高跟鞋可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex Corset Dark Gray", "dst": "[DD] 黑色乳胶束腰"}
+{"src": "Lockable version of Latex Corset Dark Gray. Generic restraint key.", "dst": "黑色乳胶束腰可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex Gloves Dark Gray", "dst": "[DD] 黑色乳胶手套"}
+{"src": "Lockable version of Latex Gloves Dark Gray. Generic restraint key.", "dst": "黑色乳胶手套可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex High Heels Green", "dst": "[DD] 绿色乳胶高跟鞋"}
+{"src": "Lockable version of Latex High Heels Green. Generic restraint key.", "dst": "绿色乳胶高跟鞋可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex Corset Green", "dst": "[DD] 绿色乳胶束腰"}
+{"src": "Lockable version of Latex Corset Green. Generic restraint key.", "dst": "绿色乳胶束腰可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex Gloves Green", "dst": "[DD] 绿色乳胶手套"}
+{"src": "Lockable version of Latex Gloves Green. Generic restraint key.", "dst": "绿色乳胶手套可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex High Heels Light Gray", "dst": "[DD] 灰色乳胶高跟鞋"}
+{"src": "[DD] Latex Corset Light Gray", "dst": "[DD] 灰色乳胶束腰"}
+{"src": "[DD] Latex Gloves Light Gray", "dst": "[DD] 灰色乳胶手套"}
+{"src": "[DD] Latex High Heels Orange", "dst": "[DD] 橙色乳胶高跟鞋"}
+{"src": "Lockable version of Latex High Heels Orange. Generic restraint key.", "dst": "橙色乳胶高跟鞋可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex Corset Orange", "dst": "[DD] 橙色乳胶束腰"}
+{"src": "Lockable version of Latex Corset Orange. Generic restraint key.", "dst": "橙色乳胶束腰可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex Gloves Orange", "dst": "[DD] 橙色乳胶手套"}
+{"src": "Lockable version of Latex Gloves Orange. Generic restraint key.", "dst": "橙色乳胶手套可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex High Heels Pink", "dst": "[DD] 粉色乳胶高跟鞋"}
+{"src": "[DD] Latex Corset Pink", "dst": "[DD] 乳胶束腰粉色"}
+{"src": "Lockable version of Latex Corset Pink. Generic restraint key.", "dst": "橙色锁芯乳胶束腰粉色。通用束缚具钥匙。"}
+{"src": "[DD] Latex Gloves Pink", "dst": "[DD] 乳胶手套粉色"}
+{"src": "Lockable version of Latex Gloves Pink. Generic restraint key.", "dst": "橙色锁芯乳胶手套粉色。通用束缚具钥匙。"}
+{"src": "[DD] Latex High Heels Purple", "dst": "[DD] 乳胶高跟鞋紫色"}
+{"src": "[DD] Latex Corset Purple", "dst": "[DD] 乳胶束腰紫色"}
+{"src": "Lockable version of Latex Corset Purple. Generic restraint key.", "dst": "橙色锁芯乳胶束腰紫色。通用束缚具钥匙。"}
+{"src": "[DD] Latex Gloves Purple", "dst": "[DD] 乳胶手套紫色"}
+{"src": "Lockable version of Latex Gloves Purple. Generic restraint key.", "dst": "橙色锁芯乳胶手套紫色。通用束缚具钥匙。"}
+{"src": "[DD] Latex High Heels Red", "dst": "[DD] 乳胶高跟鞋红色"}
+{"src": "Lockable version of Latex High Heels Red. Generic restraint key.", "dst": "橙色锁芯乳胶高跟鞋红色。通用束缚具钥匙。"}
+{"src": "[DD] Latex Corset Red", "dst": "[DD] 乳胶束腰红色"}
+{"src": "Lockable version of Latex Corset Red. Generic restraint key.", "dst": "橙色锁芯乳胶束腰红色。通用束缚具钥匙。"}
+{"src": "[DD] Latex Gloves Red", "dst": "[DD] 乳胶手套红色"}
+{"src": "Lockable version of Latex Gloves Red. Generic restraint key.", "dst": "橙色锁芯乳胶手套红色。通用束缚具钥匙。"}
+{"src": "[DD] Latex Bodysuit Auburn", "dst": "[DD] 乳胶连体衣栗色"}
+{"src": "Lockable version of Latex Bodysuit Auburn. Generic restraint key.", "dst": "橙色锁芯乳胶连体衣栗色。通用束缚具钥匙。"}
+{"src": "[DD] Latex Bodysuit Black", "dst": "[DD] 乳胶连体衣黑色"}
+{"src": "Lockable version of Latex Bodysuit Black. Generic restraint key.", "dst": "橙色锁芯乳胶连体衣黑色。通用束缚具钥匙。"}
+{"src": "[DD] Latex Bodysuit Blue", "dst": "[DD] 乳胶连体衣蓝色"}
+{"src": "Lockable version of Latex Bodysuit Blue. Generic restraint key.", "dst": "橙色锁芯乳胶连体衣蓝色。通用束缚具钥匙。"}
+{"src": "[DD] Latex Bodysuit Brown", "dst": "[DD] 乳胶连体衣棕色"}
+{"src": "Lockable version of Latex Bodysuit Brown. Generic restraint key.", "dst": "橙色锁芯乳胶连体衣棕色。通用束缚具钥匙。"}
+{"src": "[DD] Latex Bodysuit Dark Gray", "dst": "[DD] 黑色乳胶连体衣"}
+{"src": "Lockable version of Latex Bodysuit Dark Gray. Generic restraint key.", "dst": "黑色乳胶连体衣可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex Bodysuit Green", "dst": "[DD] 绿色乳胶连体衣"}
+{"src": "Lockable version of Latex Bodysuit Green. Generic restraint key.", "dst": "绿色乳胶连体衣可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex Bodysuit Light Gray", "dst": "[DD] 灰色乳胶连体衣"}
+{"src": "Lockable version of Latex Bodysuit Light Gray. Generic restraint key.", "dst": "灰色乳胶连体衣可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex Bodysuit Orange", "dst": "[DD] 橙色乳胶连体衣"}
+{"src": "Lockable version of Latex Bodysuit Orange. Generic restraint key.", "dst": "橙色乳胶连体衣可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex Bodysuit Pink", "dst": "[DD] 粉色乳胶连体衣"}
+{"src": "Lockable version of Latex Bodysuit Pink. Generic restraint key.", "dst": "粉色乳胶连体衣可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex Bodysuit Purple", "dst": "[DD] 紫色乳胶连体衣"}
+{"src": "Lockable version of Latex Bodysuit Purple. Generic restraint key.", "dst": "紫色乳胶连体衣可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex Bodysuit Red", "dst": "[DD] 红色乳胶连体衣"}
+{"src": "Lockable version of Latex Bodysuit Red. Generic restraint key.", "dst": "红色乳胶连体衣可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex High Heels Light Blue", "dst": "[DD] 蓝色乳胶高跟鞋"}
+{"src": "[DD] Latex Corset Light Blue", "dst": "[DD] 蓝色乳胶束腰"}
+{"src": "[DD] Latex Gloves Light Blue", "dst": "[DD] 蓝色乳胶手套"}
+{"src": "[DD] Latex Bodysuit Light Blue", "dst": "[DD] 蓝色乳胶连体衣"}
+{"src": "Lockable version of Latex Bodysuit Light Blue. Generic restraint key.", "dst": "蓝色乳胶连体衣可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex High Heels Lime", "dst": "[DD] 草绿色乳胶高跟鞋"}
+{"src": "Lockable version of Latex High Heels Lime. Generic restraint key.", "dst": "草绿色乳胶高跟鞋可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex Corset Lime", "dst": "[DD] 草绿色乳胶束腰"}
+{"src": "Lockable version of Latex Corset Lime. Generic restraint key.", "dst": "橡胶束腰柠檬色可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex Gloves Lime", "dst": "[DD] 橡胶手套柠檬色"}
+{"src": "Lockable version of Latex Gloves Lime. Generic restraint key.", "dst": "橡胶手套柠檬色可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex Bodysuit Lime", "dst": "[DD] 橡胶连体衣柠檬色"}
+{"src": "Lockable version of Latex Bodysuit Lime. Generic restraint key.", "dst": "橡胶连体衣柠檬色可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex High Heels Gold", "dst": "[DD] 橡胶高跟鞋金色"}
+{"src": "Lockable version of Latex High Heels Gold. Generic restraint key.", "dst": "橡胶高跟鞋金色可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex Corset Gold", "dst": "[DD] 橡胶束腰金色"}
+{"src": "Lockable version of Latex Corset Gold. Generic restraint key.", "dst": "橡胶束腰金色可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex Gloves Gold", "dst": "[DD] 橡胶手套金色"}
+{"src": "Lockable version of Latex Gloves Gold. Generic restraint key.", "dst": "橡胶手套金色可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex Bodysuit Gold", "dst": "[DD] 橡胶连体衣金色"}
+{"src": "Lockable version of Latex Bodysuit Gold. Generic restraint key.", "dst": "橡胶连体衣金色可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex High Heels Hot Magenta", "dst": "[DD] 橡胶高跟鞋热紫红色"}
+{"src": "Lockable version of Latex High Heels Hot Magenta. Generic restraint key.", "dst": "橡胶高跟鞋热紫红色可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex Corset Hot Magenta", "dst": "[DD] 橡胶束腰热紫红色"}
+{"src": "Lockable version of Latex Corset Hot Magenta. Generic restraint key.", "dst": "橡胶束腰热紫红色可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex Gloves Hot Magenta", "dst": "[DD] 橡胶手套热紫红色"}
+{"src": "Lockable version of Latex Gloves Hot Magenta. Generic restraint key.", "dst": "橡胶手套热紫红色可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex Bodysuit Hot Magenta", "dst": "[DD] 橡胶连体衣热紫红色"}
+{"src": "Lockable version of Latex Bodysuit Hot Magenta. Generic restraint key.", "dst": "橡胶连体衣热紫红色可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex High Heels Nude", "dst": "[DD] 橡胶高跟鞋裸色"}
+{"src": "Lockable version of Latex High Heels Nude. Generic restraint key.", "dst": "橡胶高跟鞋裸色可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex Corset Nude", "dst": "[DD] 橡胶束腰裸色"}
+{"src": "Lockable version of Latex Corset Nude. Generic restraint key.", "dst": "橡胶束腰裸色可上锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Latex Gloves Nude", "dst": "[DD] 纯色乳胶手套"}
+{"src": "Lockable version of Latex Gloves Nude. Generic restraint key.", "dst": "可上锁的纯色乳胶手套。通用束缚具钥匙。"}
+{"src": "[DD] Latex Bodysuit Nude", "dst": "[DD] 纯色乳胶连体衣"}
+{"src": "Lockable version of Latex Bodysuit Nude. Generic restraint key.", "dst": "可上锁的纯色乳胶连体衣。通用束缚具钥匙。"}
+{"src": "[DD] Sleeved Latex Leotard Auburn", "dst": "[DD] 有袖乳胶紧身衣栗色"}
+{"src": "Lockable version of Sleeved Latex Leotard Auburn. Generic restraint key.", "dst": "可上锁的有袖乳胶紧身衣栗色。通用束缚具钥匙。"}
+{"src": "[DD] Short Latex Gloves Auburn", "dst": "[DD] 短款乳胶手套栗色"}
+{"src": "Lockable version of Short Latex Gloves Auburn. Generic restraint key.", "dst": "可上锁的短款乳胶手套栗色。通用束缚具钥匙。"}
+{"src": "[DD] Sleeved Latex Leotard Black", "dst": "[DD] 有袖乳胶紧身衣黑色"}
+{"src": "Lockable version of Sleeved Latex Leotard Black. Generic restraint key.", "dst": "可上锁的有袖乳胶紧身衣黑色。通用束缚具钥匙。"}
+{"src": "[DD] Short Latex Gloves Black", "dst": "[DD] 短款乳胶手套黑色"}
+{"src": "Lockable version of Short Latex Gloves Black. Generic restraint key.", "dst": "可上锁的短款乳胶手套黑色。通用束缚具钥匙。"}
+{"src": "[DD] Sleeved Latex Leotard Blue", "dst": "[DD] 有袖乳胶紧身衣蓝色"}
+{"src": "Lockable version of Sleeved Latex Leotard Blue. Generic restraint key.", "dst": "可上锁的有袖乳胶紧身衣蓝色。通用束缚具钥匙。"}
+{"src": "[DD] Short Latex Gloves Blue", "dst": "[DD] 短款乳胶手套蓝色"}
+{"src": "Lockable version of Short Latex Gloves Blue. Generic restraint key.", "dst": "可上锁的短款乳胶手套蓝色。通用束缚具钥匙。"}
+{"src": "[DD] Sleeved Latex Leotard Brown", "dst": "[DD] 有袖乳胶紧身衣棕色"}
+{"src": "Lockable version of Sleeved Latex Leotard Brown. Generic restraint key.", "dst": "可上锁的有袖乳胶紧身衣棕色。通用束缚具钥匙。"}
+{"src": "[DD] Short Latex Gloves Brown", "dst": "[DD] 短款乳胶手套棕色"}
+{"src": "Lockable version of Short Latex Gloves Brown. Generic restraint key.", "dst": "可上锁的短款乳胶手套棕色。通用束缚具钥匙。"}
+{"src": "[DD] Sleeved Latex Leotard Dark Gray", "dst": "[DD] 有袖乳胶紧身衣深灰色"}
+{"src": "Lockable version of Sleeved Latex Leotard Dark Gray. Generic restraint key.", "dst": "可上锁的有袖乳胶紧身衣深灰色。通用束缚具钥匙。"}
+{"src": "[DD] Short Latex Gloves Dark Gray", "dst": "[DD] 短款乳胶手套深灰色"}
+{"src": "Lockable version of Short Latex Gloves Dark Gray. Generic restraint key.", "dst": "可上锁的短款乳胶手套深灰色。通用束缚具钥匙。"}
+{"src": "[DD] Sleeved Latex Leotard Gold", "dst": "[DD] 有袖乳胶紧身衣金色"}
+{"src": "Lockable version of Sleeved Latex Leotard Gold. Generic restraint key.", "dst": "可上锁的套袖乳胶连体衣金色。通用束缚具钥匙。"}
+{"src": "[DD] Short Latex Gloves Gold", "dst": "[DD] 短乳胶手套金色"}
+{"src": "[DD] Sleeved Latex Leotard Green", "dst": "[DD] 套袖乳胶连体衣绿色"}
+{"src": "Lockable version of Sleeved Latex Leotard Green. Generic restraint key.", "dst": "可上锁的套袖乳胶连体衣绿色。通用束缚具钥匙。"}
+{"src": "[DD] Short Latex Gloves Green", "dst": "[DD] 短乳胶手套绿色"}
+{"src": "[DD] Sleeved Latex Leotard Hot Magenta", "dst": "[DD] 套袖乳胶连体衣热紫红色"}
+{"src": "Lockable version of Sleeved Latex Leotard Hot Magenta. Generic restraint key.", "dst": "可上锁的套袖乳胶连体衣热紫红色。通用束缚具钥匙。"}
+{"src": "[DD] Short Latex Gloves Hot Magenta", "dst": "[DD] 短乳胶手套热紫红色"}
+{"src": "[DD] Sleeved Latex Leotard Light Blue", "dst": "[DD] 套袖乳胶连体衣浅蓝色"}
+{"src": "Lockable version of Sleeved Latex Leotard Light Blue. Generic restraint key.", "dst": "可上锁的套袖乳胶连体衣浅蓝色。通用束缚具钥匙。"}
+{"src": "[DD] Short Latex Gloves Light Blue", "dst": "[DD] 短乳胶手套浅蓝色"}
+{"src": "[DD] Sleeved Latex Leotard Light Gray", "dst": "[DD] 套袖乳胶连体衣浅灰色"}
+{"src": "Lockable version of Sleeved Latex Leotard Light Gray. Generic restraint key.", "dst": "可上锁的套袖乳胶连体衣浅灰色。通用束缚具钥匙。"}
+{"src": "[DD] Short Latex Gloves Light Gray", "dst": "[DD] 短乳胶手套浅灰色"}
+{"src": "[DD] Sleeved Latex Leotard Lime", "dst": "[DD] 套袖乳胶连体衣浅绿色"}
+{"src": "Lockable version of Sleeved Latex Leotard Lime. Generic restraint key.", "dst": "可上锁的套袖乳胶连体衣浅绿色。通用束缚具钥匙。"}
+{"src": "[DD] Short Latex Gloves Lime", "dst": "[DD] 短乳胶手套浅绿色"}
+{"src": "Lockable version of Short Latex Gloves Lime. Generic restraint key.", "dst": "可上锁的短乳胶手套浅绿色。通用束缚具钥匙。"}
+{"src": "[DD] Sleeved Latex Leotard Nude", "dst": "[DD] 套袖乳胶连体衣裸色"}
+{"src": "Lockable version of Sleeved Latex Leotard Nude. Generic restraint key.", "dst": "可上锁的套袖乳胶连体衣裸色。通用束缚具钥匙。"}
+{"src": "[DD] Short Latex Gloves Nude", "dst": "[DD] 短款乳胶手套 无衣"}
+{"src": "Lockable version of Short Latex Gloves Nude. Generic restraint key.", "dst": "短款乳胶手套 无衣 可锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Sleeved Latex Leotard Orange", "dst": "[DD] 带袖乳胶连体衣 橙色"}
+{"src": "Lockable version of Sleeved Latex Leotard Orange. Generic restraint key.", "dst": "带袖乳胶连体衣 橙色 可锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Short Latex Gloves Orange", "dst": "[DD] 短款乳胶手套 橙色"}
+{"src": "Lockable version of Short Latex Gloves Orange. Generic restraint key.", "dst": "短款乳胶手套 橙色 可锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Sleeved Latex Leotard Pink", "dst": "[DD] 带袖乳胶连体衣 粉色"}
+{"src": "Lockable version of Sleeved Latex Leotard Pink. Generic restraint key.", "dst": "带袖乳胶连体衣 粉色 可锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Short Latex Gloves Pink", "dst": "[DD] 短款乳胶手套 粉色"}
+{"src": "Lockable version of Short Latex Gloves Pink. Generic restraint key.", "dst": "短款乳胶手套 粉色 可锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Sleeved Latex Leotard Purple", "dst": "[DD] 带袖乳胶连体衣 紫色"}
+{"src": "Lockable version of Sleeved Latex Leotard Purple. Generic restraint key.", "dst": "带袖乳胶连体衣 紫色 可锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Short Latex Gloves Purple", "dst": "[DD] 短款乳胶手套 紫色"}
+{"src": "Lockable version of Short Latex Gloves Purple. Generic restraint key.", "dst": "短款乳胶手套 紫色 可锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Sleeved Latex Leotard Red", "dst": "[DD] 带袖乳胶连体衣 红色"}
+{"src": "Lockable version of Sleeved Latex Leotard Red. Generic restraint key.", "dst": "带袖乳胶连体衣 红色 可锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Short Latex Gloves Red", "dst": "[DD] 短款乳胶手套 红色"}
+{"src": "Lockable version of Short Latex Gloves Red. Generic restraint key.", "dst": "短款乳胶手套 红色 可锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Transparent Sleeved Latex Leotard Auburn", "dst": "[DD] 透明带袖乳胶连体衣 棕红色"}
+{"src": "Lockable version of Transparent Sleeved Latex Leotard Auburn. Generic restraint key.", "dst": "透明带袖乳胶连体衣 棕红色 可锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Transparent Sleeved Latex Leotard Black", "dst": "[DD] 透明带袖乳胶连体衣 黑色"}
+{"src": "Lockable version of Transparent Sleeved Latex Leotard Black. Generic restraint key.", "dst": "透明带袖乳胶连体衣 黑色 可锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Transparent Sleeved Latex Leotard Blue", "dst": "[DD] 透明带袖乳胶连体衣 蓝色"}
+{"src": "Lockable version of Transparent Sleeved Latex Leotard Blue. Generic restraint key.", "dst": "透明带袖乳胶连体衣 蓝色 可锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Transparent Sleeved Latex Leotard Brown", "dst": "[DD] 透明带袖乳胶连体衣 棕色"}
+{"src": "[DD] Transparent Sleeved Latex Leotard Dark Gray", "dst": "[DD] 透明袖口乳胶连体衣深灰色"}
+{"src": "[DD] Transparent Sleeved Latex Leotard Gold", "dst": "[DD] 透明袖口乳胶连体衣金色"}
+{"src": "[DD] Transparent Sleeved Latex Leotard Green", "dst": "[DD] 透明袖口乳胶连体衣绿色"}
+{"src": "[DD] Transparent Sleeved Latex Leotard Hot Magenta", "dst": "[DD] 透明袖口乳胶连体衣热粉色"}
+{"src": "[DD] Transparent Sleeved Latex Leotard Light Blue", "dst": "[DD] 透明袖口乳胶连体衣浅蓝色"}
+{"src": "[DD] Transparent Sleeved Latex Leotard Light Gray", "dst": "[DD] 透明袖口乳胶连体衣浅灰色"}
+{"src": "[DD] Transparent Sleeved Latex Leotard Lime", "dst": "[DD] 透明袖口乳胶连体衣青绿色"}
+{"src": "Lockable version of Transparent Sleeved Latex Leotard Lime. Generic restraint key.", "dst": "可上锁的透明袖口乳胶连体衣青绿色。通用束缚具钥匙。"}
+{"src": "[DD] Transparent Sleeved Latex Leotard Nude", "dst": "[DD] 透明袖口乳胶连体衣裸色"}
+{"src": "[DD] Transparent Sleeved Latex Leotard Orange", "dst": "[DD] 透明袖口乳胶连体衣橙色"}
+{"src": "[DD] Transparent Sleeved Latex Leotard Pink", "dst": "[DD] 透明袖口乳胶连体衣粉色"}
+{"src": "[DD] Transparent Sleeved Latex Leotard Purple", "dst": "[DD] 透明袖口乳胶连体衣紫色"}
+{"src": "[DD] Transparent Sleeved Latex Leotard Red", "dst": "[DD] 透明袖口乳胶连体衣红色"}
+{"src": "[DD] Transparent Latex Bodysuit Auburn", "dst": "[DD] 透明乳胶连体衣 棕色"}
+{"src": "Lockable version of Transparent Latex Bodysuit Auburn. Generic restraint key.", "dst": "透明乳胶连体衣 棕色 可锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Transparent Latex Bodysuit Black", "dst": "[DD] 透明乳胶连体衣 黑色"}
+{"src": "Lockable version of Transparent Latex Bodysuit Black. Generic restraint key.", "dst": "透明乳胶连体衣 黑色 可锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Transparent Latex Bodysuit Blue", "dst": "[DD] 透明乳胶连体衣 蓝色"}
+{"src": "Lockable version of Transparent Latex Bodysuit Blue. Generic restraint key.", "dst": "透明乳胶连体衣 蓝色 可锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Transparent Latex Bodysuit Brown", "dst": "[DD] 透明乳胶连体衣 棕色"}
+{"src": "Lockable version of Transparent Latex Bodysuit Brown. Generic restraint key.", "dst": "透明乳胶连体衣 棕色 可锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Transparent Latex Bodysuit Dark Gray", "dst": "[DD] 透明乳胶连体衣 深灰色"}
+{"src": "Lockable version of Transparent Latex Bodysuit Dark Gray. Generic restraint key.", "dst": "透明乳胶连体衣 深灰色 可锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Transparent Latex Bodysuit Green", "dst": "[DD] 透明乳胶连体衣 绿色"}
+{"src": "Lockable version of Transparent Latex Bodysuit Green. Generic restraint key.", "dst": "透明乳胶连体衣 绿色 可锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Transparent Latex Bodysuit Light Gray", "dst": "[DD] 透明乳胶连体衣 浅灰色"}
+{"src": "Lockable version of Transparent Latex Bodysuit Light Gray. Generic restraint key.", "dst": "透明乳胶连体衣 浅灰色 可锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Transparent Latex Bodysuit Orange", "dst": "[DD] 透明乳胶连体衣 橙色"}
+{"src": "Lockable version of Transparent Latex Bodysuit Orange. Generic restraint key.", "dst": "透明乳胶连体衣 橙色 可锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Transparent Latex Bodysuit Pink", "dst": "[DD] 透明乳胶连体衣 粉色"}
+{"src": "Lockable version of Transparent Latex Bodysuit Pink. Generic restraint key.", "dst": "透明乳胶连体衣 粉色 可锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Transparent Latex Bodysuit Purple", "dst": "[DD] 透明乳胶连体衣 紫色"}
+{"src": "Lockable version of Transparent Latex Bodysuit Purple. Generic restraint key.", "dst": "透明乳胶连体衣 紫色 可锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Transparent Latex Bodysuit Red", "dst": "[DD] 透明乳胶连体衣 红色"}
+{"src": "Lockable version of Transparent Latex Bodysuit Red. Generic restraint key.", "dst": "透明乳胶连体衣 红色 可锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Transparent Latex Bodysuit Light Blue", "dst": "[DD] 透明乳胶连体衣 浅蓝色"}
+{"src": "Lockable version of Transparent Latex Bodysuit Light Blue. Generic restraint key.", "dst": "透明乳胶连体衣 浅蓝色 可锁版本。通用束缚具钥匙。"}
+{"src": "[DD] Transparent Latex Bodysuit Lime", "dst": "[DD] 透明乳胶连体衣 青柠色"}
+{"src": "Lockable version of Transparent Latex Bodysuit Lime. Generic restraint key.", "dst": "可上锁的透明乳胶连体衣青色版。通用束缚具钥匙。"}
+{"src": "[DD] Transparent Latex Bodysuit Gold", "dst": "[DD] 透明乳胶连体衣金色版"}
+{"src": "Lockable version of Transparent Latex Bodysuit Gold. Generic restraint key.", "dst": "可上锁的透明乳胶连体衣金色版。通用束缚具钥匙。"}
+{"src": "[DD] Transparent Latex Bodysuit Hot Magenta", "dst": "[DD] 透明乳胶连体衣热艳品红版"}
+{"src": "Lockable version of Transparent Latex Bodysuit Hot Magenta. Generic restraint key.", "dst": "可上锁的透明乳胶连体衣热艳品红版。通用束缚具钥匙。"}
+{"src": "[DD] Transparent Latex Bodysuit Nude", "dst": "[DD] 透明乳胶连体衣裸色版"}
+{"src": "Lockable version of Transparent Latex Bodysuit Nude. Generic restraint key.", "dst": "可上锁的透明乳胶连体衣裸色版。通用束缚具钥匙。"}
+{"src": "Child's Clothes - DB", "dst": "儿童服装 - DB"}
+{"src": "Child's Headscarf", "dst": "儿童头巾"}
+{"src": "Child's Shoes 01", "dst": "儿童鞋子 01"}
+{"src": "Child's Shoes 02", "dst": "儿童鞋子 02"}
+{"src": "Child's Shoes 03", "dst": "儿童鞋子 03"}
+{"src": "Child's Shoes 04", "dst": "儿童鞋子 04"}
+{"src": "Child's Shoes 05", "dst": "儿童鞋子 05"}
+{"src": "Child's Clothes - Inn", "dst": "儿童服装 - 酒馆"}
+{"src": "Child's Clothes - Smith", "dst": "儿童服装 - 铁匠"}
+{"src": "Child's Clothes - Smith2", "dst": "儿童服装 - 铁匠2"}
+{"src": "Child's Blacksmith Outfit - Variant", "dst": "儿童铁匠服装 - 变体"}
+{"src": "Child's Clothes - Tucked", "dst": "儿童服装 - 束腰"}
+{"src": "Child's Tucked Outfit - Variant", "dst": "儿童束腰服装 - 变体"}
+{"src": "Child's Clothes - Wander", "dst": "儿童服装 - 游侠"}
+{"src": "Child's Wanderer Outfit - Variant", "dst": "儿童游侠服装 - 变体"}
+{"src": "Child's Clothes - Wild", "dst": "儿童服装 - 野外"}
+{"src": "Child's Clothes - Aven", "dst": "儿童服装 - 阿文"}
+{"src": "Child's Skaal Boots", "dst": "儿童斯卡尔靴子"}
+{"src": "Child's Skaal Gauntlets", "dst": "儿童斯卡尔手套"}
+{"src": "Child's Skaal Coat", "dst": "儿童斯卡尔外套"}
+{"src": "Child's Skaal Hat", "dst": "儿童斯卡尔帽子"}
+{"src": "Dance", "dst": "舞蹈"}
+{"src": "sex", "dst": "性"}
+{"src": "Polymorph test", "dst": "多形测试"}
+{"src": "Companion Freedom", "dst": "伙伴自由"}
+{"src": "Refractory period", "dst": "情绪低落期"}
+{"src": "Spriggan Harmony", "dst": "喷灵和谐"}
+{"src": "Desired", "dst": "希望"}
+{"src": "Fungus juice light", "dst": "蘑菇汁液轻度"}
+{"src": "Stop combat", "dst": "停止战斗"}
+{"src": "Punishment", "dst": "惩罚"}
+{"src": "Sanguine Bound", "dst": "血色束缚"}
+{"src": "Weakness", "dst": "虚弱"}
+{"src": "Skooma Weakness", "dst": "猫头鹰虚弱"}
+{"src": "Kyne's Child", "dst": "肯之子"}
+{"src": "Polymorph Falmer", "dst": "多形矮人"}
+{"src": "Akatosh Skin FX FF", "dst": "阿卡托什皮肤特效"}
+{"src": "You are part Spriggan now. You can feel it's magic invading your body.", "dst": "你现在是喷灵的一部分了。你能感觉到它的魔法正在入侵你的身体。"}
+{"src": "_SDS_uninterested", "dst": "_SDS_不感兴趣"}
+{"src": "Gag (Simple) (WoodBit)", "dst": "口塞 (简易) (木牙)"}
+{"src": "A lockable gag that forces a wooden bit between the wearer's teeth and makes speaking impossible.", "dst": "一种可锁口塞，迫使木质牙环卡在佩戴者牙齿间，使说话变得不可能。"}
+{"src": "Cuffs (Iron) (Legs)", "dst": "镣铐 (铁制) (腿部)"}
+{"src": "Sanguine's collar", "dst": "萨冈尼的项圈"}
+{"src": "Sanguine's Collar", "dst": "萨冈尼的项圈"}
+{"src": "Spectral device.", "dst": "幽灵装置。"}
+{"src": "Sanguine's gag", "dst": "萨冈尼的口塞"}
+{"src": "Sanguine's Iron Cuffs", "dst": "萨冈尼的铁镣铐"}
+{"src": "Sanguine's shackles", "dst": "萨冈尼的镣铐"}
+{"src": "Spriggan hands", "dst": "喷奇根的手"}
+{"src": "Spriggan feet", "dst": "喷奇根的脚"}
+{"src": "Spriggan mask", "dst": "喷奇根的面具"}
+{"src": "Spriggan Mask", "dst": "喷奇根面具"}
+{"src": "Spriggan host body", "dst": "喷奇根寄生体"}
+{"src": "Sanguine Artifact", "dst": "萨冈尼圣物"}
+{"src": "An enchanted device firmly locked around your crotch.", "dst": "一个被魔法强化的装置，牢牢锁在你的下体。"}
+{"src": "Collar (Posture) (Steel)", "dst": "项圈 (姿势) (钢制)"}
+{"src": "A leather collar.", "dst": "一个皮革项圈。"}
+{"src": "Chaurus worm", "dst": "鹿角虫"}
+{"src": "A throbbing parasite feeding on vaginal secretions.", "dst": "一个在阴道分泌物中蠕动的寄生虫。"}
+{"src": "Spider egg cluster", "dst": "蜘蛛卵簇"}
+{"src": "A throbbing parasite feeding on feces.", "dst": "一个在粪便中蠕动的寄生虫。"}
+{"src": "Slave Iron Chains (open)", "dst": "奴隶铁链 (开放)"}
+{"src": "Slave Iron Chains", "dst": "奴隶铁链"}
+{"src": "Chaurus neck brace (Collar)", "dst": "鹿角虫颈托 (项圈)"}
+{"src": "A crude collar made of chaurus scales.", "dst": "一个由鹿角虫鳞片制成的粗糙项圈。"}
+{"src": "Chaurus neck brace", "dst": "鹿角虫颈托"}
+{"src": "Chaurus bindings", "dst": "鹿角虫束缚"}
+{"src": "Wrist bindings made of rough chaurus scales.", "dst": "由粗糙鹿角虫鳞片制成的手腕束缚。"}
+{"src": "Web bindings", "dst": "网状束缚"}
+{"src": "Sticky animal bindings.", "dst": "黏稠动物束缚。"}
+{"src": "Sticky web harness", "dst": "黏稠蛛网束腰"}
+{"src": "A crude harness made of sticky material.", "dst": "一个由黏稠材料制成的粗糙束腰。"}
+{"src": "Bindings", "dst": "绑带"}
+{"src": "Strapon", "dst": "骑乘带"}
+{"src": "Slave Gag", "dst": "奴隶口塞"}
+{"src": "Shackles", "dst": "链铐"}
+{"src": "Soul Gem Caretaker", "dst": "灵魂宝石守护者"}
+{"src": "Anal beads", "dst": "肛门珠"}
+{"src": "Bindings Ankle", "dst": "脚踝绑带"}
+{"src": "Spriggan body roots", "dst": "喷泉身体根部"}
+{"src": "Spriggan feet roots", "dst": "喷泉脚部根部"}
+{"src": "Spriggan hand roots", "dst": "喷泉手部根部"}
+{"src": "Island Deal", "dst": "岛屿交易"}
+{"src": "Arcomor's warning", "dst": "阿科莫尔的警告"}
+{"src": "Nord folklore & legends", "dst": "北欧民间传说与故事"}
+{"src": "Sanguine's Whip", "dst": "血色鞭子"}
+{"src": "Sexual Exertion", "dst": "性欲激发"}
+{"src": "Call Spriggan", "dst": "召唤树精"}
+{"src": "Kynes Grove Entrance", "dst": "肯尼斯丛林入口"}
+{"src": "Bondage Clothing", "dst": "束缚服装"}
+{"src": "Sanguine's robe", "dst": "血色长袍"}
+{"src": "Dibella has her tokens.... Boring", "dst": "迪贝拉拥有她的信物....无聊"}
+{"src": "Slave Iron Collar", "dst": "奴隶铁项圈"}
+{"src": "Spriggan Host", "dst": "树精宿主"}
+{"src": "Slave Collar", "dst": "奴隶项圈"}
+{"src": "Sexy gag ring", "dst": "诱人口塞戒指"}
+{"src": "Gag Ring", "dst": "口塞戒指"}
+{"src": "Gag Ball", "dst": "口塞球"}
+{"src": "Painful gag", "dst": "疼痛口塞"}
+{"src": "Iron Cuffs", "dst": "铁镣铐"}
+{"src": "Rough iron wrist cuffs.", "dst": "粗糙铁腕镣铐."}
+{"src": "Cuffs (Iron) (Collar)", "dst": "铁镣铐（项圈）"}
+{"src": "A rough iron collar..", "dst": "一块粗糙的铁项圈."}
+{"src": "Collar (Iron)", "dst": "铁项圈"}
+{"src": "Rusted box", "dst": "锈蚀的箱子"}
+{"src": "Barrel", "dst": "桶"}
+{"src": "Frozen Urn", "dst": "冰封的骨灰瓮"}
+{"src": "Slave locker", "dst": "奴隶储物柜"}
+{"src": "Fertile Spriggan Husk", "dst": "肥沃的树灵外壳"}
+{"src": "Broken Mask of Almalexia", "dst": "阿尔玛蕾西亚的破损面具"}
+{"src": "Sanguine's Throne", "dst": "血色的王座"}
+{"src": "Wall Shackle", "dst": "墙壁束缚具"}
+{"src": "Kyne's Altar", "dst": "肯尼的祭坛"}
+{"src": "Ground", "dst": "地面"}
+{"src": "Cane", "dst": "短杖"}
+{"src": "Sanguine Rose", "dst": "血色玫瑰"}
+{"src": "Tip", "dst": "尖端"}
+{"src": "Bound Sword", "dst": "绑缚之剑"}
+{"src": "Attuned Wabbajack", "dst": "调和的魔杖"}
+{"src": "Gold", "dst": "金币"}
+{"src": "Clavicus Tea", "dst": "克拉维库斯茶"}
+{"src": "Falmer fungus extract", "dst": "法尔默菌类提取物"}
+{"src": "Boethia Bannana Bread", "dst": "比奥提亚香蕉面包"}
+{"src": "Master? [Obsolete]", "dst": "主人？[已弃用]"}
+{"src": "Please.. let me go [Obsolete]", "dst": "请...让我走吧 [已弃用]"}
+{"src": "Mistress? [Obsolete]", "dst": "主人？[已弃用]"}
+{"src": "( snarl angrily and struggle )", "dst": "（愤怒地咆哮并挣扎）"}
+{"src": "Fuck me please!", "dst": "请...弄我！"}
+{"src": "( passive ) What must I do to please you?", "dst": "（被动）我必须做些什么才能取悦您？"}
+{"src": "Please, I'm so thirsty", "dst": "请...我好渴"}
+{"src": "Please, I'm so hungry", "dst": "请...我好饿"}
+{"src": "I can go free?", "dst": "我可以自由离开吗？"}
+{"src": "I'm Free?", "dst": "我是自由的吗？"}
+{"src": "Let me work for you. Pay for my freedom. You want an island to retire to? Right?", "dst": "让我为你工作。用自由来交换。你想有一个岛屿退休吗？对吧？"}
+{"src": "Is this enough?", "dst": "这够了吗？"}
+{"src": "I found some gold", "dst": "我找到了一些金币"}
+{"src": "I hunger for blood.", "dst": "我渴望鲜血。"}
+{"src": "I have returned. Now teach me!", "dst": "我回来了。现在教我！"}
+{"src": "(your owner holds you back)", "dst": "（你的主人拉住你）"}
+{"src": "Please.. Kill me now or give me something to wear so I don't freeze.", "dst": "请...现在杀了我或者给我点东西穿，不然我会冻死。"}
+{"src": "Can you help me get away from my owner?", "dst": "你能帮我逃开我的主人吗？"}
+{"src": "Yes.. I wish to be released and join your cause (join and remove collar)", "dst": "是的...我想被释放并加入你的事业（加入并移除项圈）"}
+{"src": "No. I cannot.", "dst": "不。我不能。"}
+{"src": "What do you mean?", "dst": "你是什么意思？"}
+{"src": "I see where this is going...  What choice do I have? Okay.", "dst": "我看到事情会往哪发展...我有什么选择？好吧。"}
+{"src": "No. Whatever you are thinking, no.", "dst": "不。无论你在想什么，都不行。"}
+{"src": "Where are we going?", "dst": "我们要去哪里？"}
+{"src": "(submit passively)", "dst": "（被动服从）"}
+{"src": "( passive ) I'll do anything if you let me go.", "dst": "（被动）如果您放我走，我什么都愿意做。"}
+{"src": "Can I go with you?", "dst": "我可以和你一起去吗？"}
+{"src": "Please... can you spare a coin or two?", "dst": "请...能给我几个硬币吗？"}
+{"src": "Do you want me to revive a cult in your honor, My Lord?", "dst": "你想要我以你的名义复兴一个教派吗，我的大人？"}
+{"src": "What do you want of me? worship you?", "dst": "你想要我做什么？崇拜你？"}
+{"src": "What do you want of me?", "dst": "你想要我做什么？"}
+{"src": "Enough with the riddle!", "dst": "足够了，别再猜谜了！"}
+{"src": "Do you need help?", "dst": "你需要帮助吗？"}
+{"src": "( anger ) If you were on fire and I had water, I'd drink it.", "dst": "（愤怒）如果你着火了，而我有水，我会喝下去。"}
+{"src": "( anger ) Are your parents siblings?", "dst": "（愤怒）你的父母是兄妹吗？"}
+{"src": "( anger ) Heir of a mongrel bitch!", "dst": "（愤怒）你是个混血贱种的后裔！"}
+{"src": "( anger ) What sort of beast sired you?", "dst": "（愤怒）你是什么样的野兽所生？"}
+{"src": "I am sorry.", "dst": "我很抱歉。"}
+{"src": "Can you help me with my chains?", "dst": "你能帮我处理一下这些锁链吗？"}
+{"src": "Can you help me with my chains? Please", "dst": "你能帮我处理一下这些锁链吗？请"}
+{"src": "Can you help me with my belt, please??", "dst": "你能帮我处理一下我的贞操带吗？请？？"}
+{"src": "Can you help me with my belt?", "dst": "你能帮我处理一下我的贞操带吗？"}
+{"src": "Can you help me with my collar?", "dst": "你能帮我处理一下我的项圈吗？"}
+{"src": "Can you help me with these cursed chains? Please", "dst": "你能帮我处理一下这些诅咒锁链吗？请"}
+{"src": "Can you help me with these cursed chains?", "dst": "你能帮我处理一下这些诅咒锁链吗？"}
+{"src": "Can you help me with these roots?", "dst": "你能帮我处理一下这些根吗？"}
+{"src": "Oh please Master... Can I join your cause and keep serving you?", "dst": "求求您主人...我可以加入您的事业并继续为您效劳吗？"}
+{"src": "I have a problem with these..err.. spider eggs (100 Gold)", "dst": "我有个问题，这些...呃...蜘蛛卵（100金）"}
+{"src": "I have a problem with these..err.. spider eggs", "dst": "我有个问题，这些...呃...蜘蛛卵"}
+{"src": "I have a problem with these..err.. spider eggs.", "dst": "我有个问题，这些...呃...蜘蛛卵。"}
+{"src": "Can you help me with my bra, please??", "dst": "你能帮我处理一下我的内衣吗？请？？"}
+{"src": "Can you help me with my corset, please??", "dst": "你能帮我处理一下我的束腰吗？请？？"}
+{"src": "Can you help me with my bra?", "dst": "你能帮我处理一下我的内衣吗？"}
+{"src": "Can you help me with my corset?", "dst": "你能帮我处理一下我的束腰吗？"}
+{"src": "Can you help me with my boots?", "dst": "你能帮我处理一下我的靴子吗？"}
+{"src": "I have a problem with this..err.. chaurus worm (100 Gold)", "dst": "我有个问题，这个...呃...查拉鲁斯虫（100金）"}
+{"src": "I have a problem with this..err.. chaurus worm", "dst": "我有个问题，这个...呃...查拉鲁斯虫"}
+{"src": "I have a problem with this..err.. chaurus worm.", "dst": "我有个问题..呃..查拉鲁斯蠕虫。"}
+{"src": "Do you need help with your chains?", "dst": "你需要帮助解除锁链吗？"}
+{"src": "Can I ask you something?", "dst": "我能问你一个问题吗？"}
+{"src": "THE Crassius Curio?", "dst": "那个克拉西乌斯·库里奥？"}
+{"src": "What is Lord Sanguine's favorite drink?", "dst": "红色的桑吉恩大人最喜欢喝什么？"}
+{"src": "Why did Sanguine choose me?", "dst": "为什么桑吉恩选中了我？"}
+{"src": "What is the Truth for Lord Sanguine?", "dst": "对桑吉恩大人来说，真相是什么？"}
+{"src": "Alright.. You were right. Sanguine wants me to indulge my nature and kill him.", "dst": "好吧..你说得对。桑吉恩想让我放纵本性，杀了他。"}
+{"src": "How do I know which scholar to talk to?", "dst": "我怎么知道该和哪个学者说话？"}
+{"src": "Who are the Alicias?", "dst": "阿莉西亚们是谁？"}
+{"src": "Who are the silent prisoners?", "dst": "那些沉默的囚犯是谁？"}
+{"src": "Why are you chained all the time?", "dst": "你为什么总是被锁链束缚？"}
+{"src": "Who are you?", "dst": "你是谁？"}
+{"src": "Can you send me back to where I was?", "dst": "你能把我送回原来的地方吗？"}
+{"src": "Can I go back somewhere safe?", "dst": "我能回到一个安全的地方吗？"}
+{"src": "I don't want to be here anymore.", "dst": "我不想再待在这里了。"}
+{"src": "Why the charade?  am I supposed to help you decide between your alicias?", "dst": "为什么还要演戏？我是要帮你决定你和阿莉西亚们之间的事吗？"}
+{"src": "Here is your drink my Lord.", "dst": "这是您的饮品，大人。"}
+{"src": "Here is your mead my Lord.", "dst": "这是您的蜜酒，大人。"}
+{"src": "What is truth, generally?", "dst": "什么是真理，通常？"}
+{"src": "Did anyone come close?", "dst": "有人接近过吗？"}
+{"src": "What was that garden about?", "dst": "那个花园是关于什么的？"}
+{"src": "How did I change?", "dst": "我是怎么改变的？"}
+{"src": "What do I have to do?", "dst": "我必须做什么？"}
+{"src": "More riddles?", "dst": "更多谜题？"}
+{"src": "Revelry and sex are my true nature My Lord.", "dst": "欢乐与性欲才是我的本性，大人。"}
+{"src": "I am at your command My Lord (lie)", "dst": "我服从您的命令，大人（谎言）"}
+{"src": "About the outfit you gave me.", "dst": "关于您给我的这套服装。"}
+{"src": "I miss the corset around my waist.", "dst": "我想念束腰环绕我的腰。"}
+{"src": "My arms feel naked without the gloves.", "dst": "没有手套我的手臂感觉光裸。"}
+{"src": "I can't walk without heels.", "dst": "没有高跟鞋我无法行走。"}
+{"src": "What is this place?", "dst": "这是什么地方？"}
+{"src": "What about my keys?", "dst": "我的钥匙呢？"}
+{"src": "Hello", "dst": "你好"}
+{"src": "Can I help you?", "dst": "我能帮您吗？"}
+{"src": "A mutual friend in Riften sent me for the shrine...", "dst": "一位在瑞芬的共同朋友让我来寻找神殿..."}
+{"src": "What do I have to do with your Alicias?", "dst": "我和你的艾莉西亚有什么关系？"}
+{"src": "I am ready to show my devotion to Lord Sanguine", "dst": "我准备好向血色领主表达我的忠诚了"}
+{"src": "I have the notes and I found the stone.", "dst": "我有笔记并且找到了那块石头。"}
+{"src": "I brought you the device you asked.. the Wabbajack", "dst": "我带来了您要的装置.. 那把瓦巴杰克"}
+{"src": "What should I do now?", "dst": "现在我该做什么？"}
+{"src": "I have a confession to make. I am under Daedric influences and I want it to stop", "dst": "我要坦白一件事。我受到了达达里克的影响，我想停止"}
+{"src": "[Explain everything.. Sanguine, Dreamworld and the connection to Alessia's soul]", "dst": "[解释一切.. 血色领主，梦境世界和与阿莱西娅灵魂的联系]"}
+{"src": "Do you accept custom requests?", "dst": "你们接受定制请求吗？"}
+{"src": "It's my feet.. I can't fit regular shoes anymore (100 gold)", "dst": "是我的脚.. 我已经穿不了普通鞋子了 (100金)"}
+{"src": "It's my feet.. I can't fit regular shoes anymore.", "dst": "是我的脚.. 我已经穿不了普通鞋子了。"}
+{"src": "I need.. you know.. protection against parasites and disease (500 gold)", "dst": "我需要.. 你知道.. 防止寄生虫和疾病的保护 (500金)"}
+{"src": "I need.. you know.. protection against parasites and disease.", "dst": "我需要.. 你知道.. 防止寄生虫和疾病的保护。"}
+{"src": "I would like a sturdy iron collar for .. hum.. style (50 gold)", "dst": "我想要一个结实的铁项圈用于 .. 嗯.. 风格 (50金)"}
+{"src": "I would like a sturdy iron collar for .. hum.. style", "dst": "我想要一个结实的铁项圈用于 .. 嗯.. 风格"}
+{"src": "SGO4: Normal Map Replacer", "dst": "SGO4: 正常贴图替换器"}
+{"src": "SGO4: Birth Largest Gem", "dst": "SGO4: 产出最大宝石"}
+{"src": "SGO4: Insert Gems...", "dst": "SGO4: 插入宝石..."}
+{"src": "SGO4: Enriched Assets", "dst": "SGO4: 增强资产"}
+{"src": "SGO4: Start Sex With Target", "dst": "SGO4: 与目标开始性行为"}
+{"src": "SGO4: Soulgem Scanner", "dst": "SGO4: 灵魂宝石扫描器"}
+{"src": "SGO4: Toggle Soulgem Scanner", "dst": "SGO4: 切换灵魂宝石扫描器"}
+{"src": "SGO4:  Main Menu...", "dst": "SGO4: 主菜单..."}
+{"src": "SGO4: Milk All Bottles", "dst": "SGO4: 倒空所有奶瓶"}
+{"src": "SGO4: My Milkshakes", "dst": "SGO4: 我的奶昔"}
+{"src": "SGO4: The Soulgem Oven", "dst": "SGO4: 灵魂宝石烤箱"}
+{"src": "SGO4: Inflated Belly", "dst": "SGO4: 膨胀的腹部"}
+{"src": "SGO4: Find Actors Trigger", "dst": "SGO4: 查找演员触发器"}
+{"src": "SGO4: Find Actors AOE", "dst": "SGO4: 查找演员范围"}
+{"src": "SGO4: Broodmother", "dst": "SGO4: 繁殖母体"}
+{"src": "SGO4: Cumdump", "dst": "SGO4: 精液倾倒"}
+{"src": "SGO4: Fertile Backrooms", "dst": "SGO4: 育婴后室"}
+{"src": "SGO4: Milk Maid", "dst": "SGO4: 奶奶工"}
+{"src": "SGO4: Transmuted Testicles", "dst": "SGO4: 转化睾丸"}
+{"src": "SGO4: Voracious Womb", "dst": "SGO4: 贪婪子宫"}
+{"src": "SGO4: Womb Tattoo", "dst": "SGO4: 子宫纹身"}
+{"src": "SGO4: Water Broken", "dst": "SGO4: 破水"}
+{"src": "SGO4: Morphing Mammaries", "dst": "SGO4: 变形乳房"}
+{"src": "SGO4: Lactacid Lover", "dst": "SGO4: 乳酸爱好者"}
+{"src": "SGO4: Altered Ovaries", "dst": "SGO4: 改造卵巢"}
+{"src": "SGO4: Soulgem Oven", "dst": "SGO4: 灵魂熔炉"}
+{"src": "SGO4: Stallion", "dst": "SGO4: 雄马"}
+{"src": "SGO4: Starting Stats", "dst": "SGO4: 初始属性"}
+{"src": "SGO4: Fecund Fauces", "dst": "SGO4: 多产咽喉"}
+{"src": "SGO4: Leak Tester", "dst": "SGO4: 泄漏测试"}
+{"src": "SGO4: Expel Cum", "dst": "SGO4: 排出精液"}
+{"src": "SGO4: Pregananant", "dst": "SGO4: 怀孕"}
+{"src": "SGO4: Terminal Thickness", "dst": "SGO4: 终极厚度"}
+{"src": "SGO4: Ultimate Udders", "dst": "SGO4: 最大乳房"}
+{"src": "Milker (Automatic)", "dst": "乳汁采集器（自动）"}
+{"src": "Automatically milks wearer.", "dst": "自动采集佩戴者乳汁。"}
+{"src": "VaginalCumLeak1", "dst": "阴道精液泄漏1"}
+{"src": "VaginalCumLeak2", "dst": "阴道精液泄漏2"}
+{"src": "VaginalCumLeak3", "dst": "阴道精液泄漏3"}
+{"src": "VaginalCumLeak4", "dst": "阴道精液泄漏4"}
+{"src": "VaginalCumLeak5", "dst": "阴道精液泄漏5"}
+{"src": "VaginalCumLeak6", "dst": "阴道精液泄漏6"}
+{"src": "VaginalCumLeak7", "dst": "阴道精液泄漏7"}
+{"src": "VaginalCumLeak8", "dst": "阴道精液泄漏8"}
+{"src": "VaginalCumLeak9", "dst": "阴道精液泄漏9"}
+{"src": "VaginalCumLeak10", "dst": "阴道精液泄漏10"}
+{"src": "VaginalCumLeak30", "dst": "阴道精液泄漏30"}
+{"src": "Soulgem Oven", "dst": "灵魂宝石烤炉"}
+{"src": "TODO: In-universe story telling about the art of Soulgem Incubation.", "dst": "TODO: 关于灵魂宝石培育艺术的设定故事。"}
+{"src": "Insert Soulgems...", "dst": "插入灵魂宝石..."}
+{"src": "Empty Milk Bottle", "dst": "空乳瓶"}
+{"src": "Ideal Seed", "dst": "理想种子"}
+{"src": "Milk", "dst": "乳汁"}
+{"src": "Rich Milk", "dst": "浓郁乳汁"}
+{"src": "Creamy Milk", "dst": "香浓乳汁"}
+{"src": "Cloudy Altmer Milk", "dst": "浑浊艾尔默尔乳汁"}
+{"src": "Rich Altmer Milk", "dst": "浓郁艾尔默尔乳汁"}
+{"src": "Creamy Altmer Milk", "dst": "香浓艾尔默尔乳汁"}
+{"src": "Cloudy Argonian \"Milk\"", "dst": "浑浊阿卡迪亚人\"乳汁\""}
+{"src": "Rich Argonian \"Milk\"", "dst": "浓郁阿卡迪亚人\"乳汁\""}
+{"src": "Creamy Argonian \"Milk\"", "dst": "香浓阿卡迪亚人\"乳汁\""}
+{"src": "Cloudy Bosmer Milk", "dst": "浑浊布斯默人乳汁"}
+{"src": "Rich Bosmer Milk", "dst": "浓郁布斯默人乳汁"}
+{"src": "Creamy Bosmer Milk", "dst": "香浓布斯默人乳汁"}
+{"src": "Cloudy Breton Milk", "dst": "浑浊布雷顿人乳汁"}
+{"src": "Rich Breton Milk", "dst": "浓郁布雷顿人乳汁"}
+{"src": "Creamy Breton Milk", "dst": "香浓布雷顿人乳汁"}
+{"src": "Cloudy Dunmer Milk", "dst": "浑浊杜姆人乳汁"}
+{"src": "Rich Dunmer Milk", "dst": "浓郁杜姆人乳汁"}
+{"src": "Creamy Dunmer Milk", "dst": "香浓杜姆人乳汁"}
+{"src": "Cloudy Imperial Milk", "dst": "浑浊帝国人乳汁"}
+{"src": "Rich Imperial Milk", "dst": "浓郁帝国人乳汁"}
+{"src": "Creamy Imperial Milk", "dst": "奶油状帝国乳汁"}
+{"src": "Cloudy Khajiit Milk", "dst": "浑浊的卡吉特乳汁"}
+{"src": "Rich Khajiit Milk", "dst": "浓郁的卡吉特乳汁"}
+{"src": "Creamy Khajiit Milk", "dst": "奶油状卡吉特乳汁"}
+{"src": "Cloudy Nord Milk", "dst": "浑浊的诺德乳汁"}
+{"src": "Rich Nord Milk", "dst": "浓郁的诺德乳汁"}
+{"src": "Creamy Nord Milk", "dst": "奶油状诺德乳汁"}
+{"src": "Cloudy Orsimer Milk", "dst": "浑浊的奥瑞米尔乳汁"}
+{"src": "Rich Orsimer Milk", "dst": "浓郁的奥瑞米尔乳汁"}
+{"src": "Creamy Orsimer Milk", "dst": "奶油状奥瑞米尔乳汁"}
+{"src": "Cloudy Chaurus Milk", "dst": "浑浊的查拉乌斯乳汁"}
+{"src": "Rich Chaurus Milk", "dst": "浓郁的查拉乌斯乳汁"}
+{"src": "Creamy Chaurus Milk", "dst": "奶油状查拉乌斯乳汁"}
+{"src": "Cloudy Dragonborn Milk", "dst": "浑浊的龙裔乳汁"}
+{"src": "Rich Dragonborn Milk", "dst": "浓郁的龙裔乳汁"}
+{"src": "Creamy Dragonborn Milk", "dst": "奶油状龙裔乳汁"}
+{"src": "Cloudy Falmer Milk", "dst": "浑浊的法勒默乳汁"}
+{"src": "Rich Falmer Milk", "dst": "浓郁的法勒默乳汁"}
+{"src": "Creamy Falmer Milk", "dst": "奶油状法勒默乳汁"}
+{"src": "Cloudy Succubus Milk", "dst": "浑浊的女妖乳汁"}
+{"src": "Rich Succubus Milk", "dst": "浓郁的女妖乳汁"}
+{"src": "Creamy Succubus Milk", "dst": "奶油状女妖乳汁"}
+{"src": "Cloudy Vampire Milk", "dst": "浓稠吸血鬼乳汁"}
+{"src": "Rich Vampire Milk", "dst": "浓郁吸血鬼乳汁"}
+{"src": "Creamy Vampire Milk", "dst": "香滑吸血鬼乳汁"}
+{"src": "Cloudy Dremora Milk", "dst": "浓稠德雷莫拉乳汁"}
+{"src": "Rich Dremora Milk", "dst": "浓郁德雷莫拉乳汁"}
+{"src": "Creamy Dremora Milk", "dst": "香滑德雷莫拉乳汁"}
+{"src": "Cloudy Snow Elf Milk", "dst": "浓稠雪精灵乳汁"}
+{"src": "Rich Snow Elf Milk", "dst": "浓郁雪精灵乳汁"}
+{"src": "Creamy Snow Elf Milk", "dst": "香滑雪精灵乳汁"}
+{"src": "Cloudy Spider Milk", "dst": "浓稠蜘蛛乳汁"}
+{"src": "Rich Spider Milk", "dst": "浓郁蜘蛛乳汁"}
+{"src": "Creamy Spider Milk", "dst": "香滑蜘蛛乳汁"}
+{"src": "Cloudy Dwemer Milk", "dst": "浓稠杜姆尔乳汁"}
+{"src": "Rich Dwemer Milk", "dst": "浓郁杜姆尔乳汁"}
+{"src": "Creamy Dwemer Milk", "dst": "香滑杜姆尔乳汁"}
+{"src": "Cloudy Skeleton Milk", "dst": "浓稠骷髅乳汁"}
+{"src": "Rich Skeleton Milk", "dst": "浓郁骷髅乳汁"}
+{"src": "Creamy Skeleton Milk", "dst": "香滑骷髅乳汁"}
+{"src": "Cloudy Lurker Milk", "dst": "浓稠潜伏者乳汁"}
+{"src": "Rich Lurker Milk", "dst": "浓郁潜伏者乳汁"}
+{"src": "Creamy Lurker Milk", "dst": "香滑潜伏者乳汁"}
+{"src": "Cloudy Netch Milk", "dst": "浓稠纳奇乳汁"}
+{"src": "Rich Netch Milk", "dst": "浓郁纳奇乳汁"}
+{"src": "Creamy Netch Milk", "dst": "香滑纳奇乳汁"}
+{"src": "Cloudy Seeker Milk", "dst": "浓稠追寻者乳汁"}
+{"src": "Rich Seeker Milk", "dst": "富裕追寻者乳汁"}
+{"src": "Creamy Seeker Milk", "dst": "香浓追寻者乳汁"}
+{"src": "Cloudy Spriggan Milk", "dst": "浑浊树灵乳汁"}
+{"src": "Rich Spriggan Milk", "dst": "富裕树灵乳汁"}
+{"src": "Creamy Spriggan Milk", "dst": "香浓树灵乳汁"}
+{"src": "Cloudy Gargoyle Milk", "dst": "浑浊石像鬼乳汁"}
+{"src": "Rich Gargoyle Milk", "dst": "富裕石像鬼乳汁"}
+{"src": "Creamy Gargoyle Milk", "dst": "香浓石像鬼乳汁"}
+{"src": "Lesser Lactacid", "dst": "较弱乳酸"}
+{"src": "Lactacid", "dst": "乳酸"}
+{"src": "Greater Lactacid", "dst": "强效乳酸"}
+{"src": "Essence Of Corruption: Cumdump", "dst": "腐蚀精华：精液倾倒"}
+{"src": "Essence Of Corruption: Soulgem Oven", "dst": "腐化之源：灵魂宝石烤箱"}
+{"src": "Lesser Nutrients", "dst": "次级营养"}
+{"src": "Nutrients", "dst": "营养"}
+{"src": "Greater Nutrients", "dst": "高级营养"}
+{"src": "SGO4: Debug: Leak Tester", "dst": "SGO4: 调试: 泄漏测试仪"}
+{"src": "ConsumeCum10", "dst": "吞食精液10%"}
+{"src": "ConsumeCum20", "dst": "吞食精液20%"}
+{"src": "ConsumeCum30", "dst": "吞食精液30%"}
+{"src": "ConsumeCum40", "dst": "吞食精液40%"}
+{"src": "ConsumeCum50", "dst": "吞食精液50%"}
+{"src": "ConsumeCum60", "dst": "吞食精液60%"}
+{"src": "ConsumeCum70", "dst": "吞食精液70%"}
+{"src": "ConsumeCum80", "dst": "吞食精液80%"}
+{"src": "ConsumeCum90", "dst": "吞食精液90%"}
+{"src": "ConsumeCum100", "dst": "吞食精液100%"}
+{"src": "Philtre Of Corruption: Womb Elasticizer", "dst": "腐蚀药剂：子宫弹性增强器"}
+{"src": "Nutrient X", "dst": "营养剂 X"}
+{"src": "Cloudy Draenei Milk", "dst": "浑浊德拉内伊乳汁"}
+{"src": "Rich Draenei Milk", "dst": "浓郁德拉内伊乳汁"}
+{"src": "Creamy Draenei Milk", "dst": "香浓德拉内伊乳汁"}
+{"src": "Cloudy Ohmes Raht Milk", "dst": "浑浊欧姆斯拉特乳汁"}
+{"src": "Rich Ohmes Raht Milk", "dst": "浓郁欧姆斯拉特乳汁"}
+{"src": "Creamy Ohmes Raht Milk", "dst": "香浓欧姆斯拉特乳汁"}
+{"src": "Cloudy Mawsus Milk", "dst": "浑浊马乌苏斯乳汁"}
+{"src": "Rich Mawsus Milk", "dst": "富贵马氏乳汁"}
+{"src": "Creamy Mawsus Milk", "dst": "香浓马氏乳汁"}
+{"src": "Cloudy Goblin Milk", "dst": "浑浊哥布林乳汁"}
+{"src": "Rich Goblin Milk", "dst": "富贵哥布林乳汁"}
+{"src": "Creamy Goblin Milk", "dst": "香浓哥布林乳汁"}
+{"src": "Cloudy Lykaios Milk", "dst": "浑浊利凯奥斯乳汁"}
+{"src": "Rich Lykaios Milk", "dst": "富贵利凯奥斯乳汁"}
+{"src": "Creamy Lykaios Milk", "dst": "香浓利凯奥斯乳汁"}
+{"src": "仙灵 连衣裙1", "dst": "仙灵 连衣裙"}
+{"src": "仙灵 发型1", "dst": "仙灵 发型"}
+{"src": "仙灵 头饰1", "dst": "仙灵 头饰"}
+{"src": "仙灵 鞋子1", "dst": "仙灵 鞋子"}
+{"src": "花之芭蕾 连衣裙", "dst": "花之芭蕾连衣裙"}
+{"src": "花之芭蕾 鞋子", "dst": "花之芭蕾鞋子"}
+{"src": "花之芭蕾 手部", "dst": "花之芭蕾手部"}
+{"src": "花之芭蕾 耳朵", "dst": "花之芭蕾耳朵"}
+{"src": "花之芭蕾 连衣裙1", "dst": "花之芭蕾连衣裙1"}
+{"src": "花之芭蕾 帽子", "dst": "花之芭蕾帽子"}
+{"src": "花之芭蕾 手部1", "dst": "花之芭蕾手部1"}
+{"src": "花之芭蕾 帽子1", "dst": "花之芭蕾帽子1"}
+{"src": "花之芭蕾 手部2", "dst": "花之芭蕾手部2"}
+{"src": "花之芭蕾 鞋子1", "dst": "花之芭蕾鞋子1"}
+{"src": "Heavy Armor On-Hit Procs", "dst": "重甲命中触发效果"}
+{"src": "重甲的命中额外能力", "dst": "重甲命中额外能力"}
+{"src": "All block on hit effects", "dst": "所有格挡命中效果"}
+{"src": "毁灭打击", "dst": "摧毁打击"}
+{"src": "Heavy irons to keep wrists tied behind the back.", "dst": "重型铁链，用于将手腕绑在背后。"}
+{"src": "Rope bindings for tying wrists behind the back.", "dst": "用于将手腕绑在背后的绳索束缚。"}
+{"src": "Leather panel gag with straps tying it securely.", "dst": "皮革面板口塞，用带子牢固固定。"}
+{"src": "Harness gag with ring gag and leather straps.", "dst": "配环口塞束缚带，皮革带固定。"}
+{"src": "Harness ball gag with leather straps.", "dst": "配球口塞束缚带，皮革带固定。"}
+{"src": "zbf Gag Panel 02", "dst": "口塞装置面板 02"}
+{"src": "zbf Gag Panel 03", "dst": "口塞装置面板 03"}
+{"src": "zbf Gag Devious Anim", "dst": "口塞装置恶作剧动画"}
+{"src": "zbf Gag Devious Tongue", "dst": "口塞装置恶作剧舌头"}
+{"src": "zbf Gag Log Bit 02", "dst": "口塞装置绳结位 02"}
+{"src": "zbf Gag Panel 04", "dst": "口塞装置面板 04"}
+{"src": "zbf Gag Wood Bit Gold", "dst": "口塞装置木制位 黄金"}
+{"src": "zbf Gag Panel 05", "dst": "口塞装置面板 05"}
+{"src": "zbf Cuffs Brown", "dst": "口塞装置镣铐 棕色"}
+{"src": "zbf Cuffs Black", "dst": "口塞装置镣铐 黑色"}
+{"src": "zbf Collar Brown", "dst": "口塞装置项圈 棕色"}
+{"src": "zbf Collar Black", "dst": "口塞装置项圈 黑色"}
+{"src": "zbf Cuffs Rope 01", "dst": "口塞装置镣铐 绳索 01"}
+{"src": "zbf Cuffs Iron Brown", "dst": "口塞装置镣铐 铁制 棕色"}
+{"src": "zbf Cuffs Iron Black", "dst": "口塞装置镣铐 铁制 黑色"}
+{"src": "zbf Cuffs Leather Binds", "dst": "口塞装置镣铐 皮革束缚"}
+{"src": "zbf Cuffs Rope 02", "dst": "口塞装置镣铐 绳索 02"}
+{"src": "zbf Ankle Leather Binds", "dst": "口塞装置脚踝 皮革束缚"}
+{"src": "zbf Ankle Steel", "dst": "口塞装置脚踝 钢制"}
+{"src": "zbf Ankle Rope 02", "dst": "脚踝绳索 02"}
+{"src": "zbf Ankle Rope 01", "dst": "脚踝绳索 01"}
+{"src": "zbf Ankle Iron Black", "dst": "脚踝铁链 黑色"}
+{"src": "zbf Ankle Iron Brown", "dst": "脚踝铁链 棕色"}
+{"src": "zbf Ankle Black", "dst": "脚踝 黑色"}
+{"src": "zbf Ankle Brown", "dst": "脚踝 棕色"}
+{"src": "zbf Ankle Iron HDT", "dst": "脚踝铁链 HDT"}
+{"src": "zbf Ankle Gold HDT", "dst": "脚踝金链 HDT"}
+{"src": "zbf Ankle Shiny HDT", "dst": "脚踝闪亮 HDT"}
+{"src": "zbf Ankle Shiny", "dst": "脚踝闪亮"}
+{"src": "zbf Ankle Gold", "dst": "脚踝金链"}
+{"src": "SpitRoast Equip", "dst": "嚼食装备"}
+{"src": "Tinkle-1 Equip", "dst": "小便装备 1"}
+{"src": "Tinkle-2 Equip", "dst": "小便装备 2"}
+{"src": "zbf Blind Mask 01", "dst": "眼罩面具 01"}
+{"src": "zbf Hood Large", "dst": "头罩 大号"}
+{"src": "zbf Collar Rope 01", "dst": "项圈绳索 01"}
+{"src": "zbf Hood Dark", "dst": "头罩 暗色"}
+{"src": "zbf Hood Light", "dst": "头罩 浅色"}
+{"src": "zbf Belt Doggie", "dst": "贞操带 狗狗"}
+{"src": "zbf Collar Iron Black", "dst": "项圈铁链 黑色"}
+{"src": "zbf Collar Iron Brown", "dst": "项圈铁链 棕色"}
+{"src": "zbf Collar GSB", "dst": "项圈 GSB"}
+{"src": "zbf Blind Mask 02", "dst": "眼罩面具 02"}
+{"src": "zbf Blind Mask 03", "dst": "眼罩面具 03"}
+{"src": "zbf Blind Mask 04", "dst": "眼罩面具 04"}
+{"src": "zbf Collar Rope 02", "dst": "项圈绳索 02"}
+{"src": "CocoonSuit-1 Equip", "dst": "茧衣套装-1 装备"}
+{"src": "zbf Cuffs GSB", "dst": "手镣 GSB"}
+{"src": "CocoonSuit-2 Equip", "dst": "茧衣套装-2 装备"}
+{"src": "CocoonSpool-1 Equip", "dst": "茧线卷轴-1 装备"}
+{"src": "CocoonWebbing-1 Equip", "dst": "茧带-1 装备"}
+{"src": "CocoonSuit-3 Equip", "dst": "茧衣套装-3 装备"}
+{"src": "zbf DD Wrist Armbinder 02", "dst": "DD 手臂束缚带 02"}
+{"src": "zbf DD Yoke Metal 03", "dst": "DD 金属枷锁 03"}
+{"src": "zbf DD Gag Harness Ball 01", "dst": "DD 口塞束腰球形 01"}
+{"src": "zbf DD Gag Harness Panel 01", "dst": "DD 口塞束腰面板 01"}
+{"src": "zbf DD Gag Harness Panel 02", "dst": "DD 口塞束腰面板 02"}
+{"src": "zbf DD Gag Harness Ring 01", "dst": "DD 口塞束腰环形 01"}
+{"src": "zbf DD Gag Strap Ball", "dst": "DD 口塞束腰球形"}
+{"src": "zbf DD Gag Strap Ring", "dst": "DD 口塞束腰环形"}
+{"src": "zbf DD Harness 01", "dst": "DD 束腰 01"}
+{"src": "zbf DD Blind Mask 05", "dst": "DD 眼罩面具 05"}
+{"src": "zbf DD Belt Chastity 03", "dst": "DD 贞操带 03"}
+{"src": "zbf DD Belt Chastity 04", "dst": "DD 贞操带 04"}
+{"src": "zbf DD Belt Chastity 05", "dst": "DD 贞操带 05"}
+{"src": "zbf DD Bra Chastity 01", "dst": "DD 贞操内衣 01"}
+{"src": "Dummy", "dst": "模拟物"}
+{"src": "Restraint Hider", "dst": "束缚隐藏装置"}
+{"src": "zbf Ankle Copper HDT", "dst": "0. 踝部铜制束缚具 HDT"}
+{"src": "zbf Wrist Copper", "dst": "1. 手腕铜制束缚具"}
+{"src": "zbf Yoke Metal Copper", "dst": "2. 金属铜制枷锁"}
+{"src": "zbf Ankle Copper", "dst": "3. 踝部铜制束缚具"}
+{"src": "zbf Collar Copper", "dst": "4. 铜制项圈"}
+{"src": "ZaZ F2 01ALeakyPussyDrops", "dst": "5. ZaZ F2 01A 泄漏阴道液"}
+{"src": "ZaZ F2 01BLeakyPussyDrops", "dst": "6. ZaZ F2 01B 泄漏阴道液"}
+{"src": "ZaZ F2 02ALeakyPussyStickyGoo", "dst": "7. ZaZ F2 02A 泄漏阴道液粘稠物"}
+{"src": "ZaZ F2 02BLeakyPussyStickyGoo", "dst": "8. ZaZ F2 02B 泄漏阴道液粘稠物"}
+{"src": "ZaZ F2 03ASquirtingPussy", "dst": "9. ZaZ F2 03A 喷射阴道液"}
+{"src": "ZaZ F2 03BSquirtingPussy", "dst": "10. ZaZ F2 03B 喷射阴道液"}
+{"src": "ZaZ F2 04ASquirtingPussy", "dst": "11. ZaZ F2 04A 喷射阴道液"}
+{"src": "ZaZ F2 04BSquirtingPussy", "dst": "12. ZaZ F2 04B 喷射阴道液"}
+{"src": "MoM Suction I", "dst": "13. MoM 吸附 I"}
+{"src": "ZaZ F2 Pee I", "dst": "14. ZaZ 特殊胸部装置"}
+{"src": "ZaZ F2 Pee II", "dst": "15. ZaZ \"正常\" 胸部装置"}
+{"src": "zbf Wrist Leather Binds", "dst": "16. ZaZ 豪华胸部装置"}
+{"src": "ZaZ Special Chest", "dst": "18. ZaZ 胸部装置"}
+{"src": "ZaZ Luxury Chest", "dst": "20. X 叉 II 暗色"}
+{"src": "ZaZ Devious Chest", "dst": "21. X 叉 II 暗色"}
+{"src": "Crux Rope", "dst": "拉克绳索"}
+{"src": "Crux Nailed", "dst": "拉克钉钉"}
+{"src": "Wooden Pony", "dst": "木制小马"}
+{"src": "OTK Spanking Chair A", "dst": "OTK 跪击椅 A"}
+{"src": "OTK Spanking Chair B", "dst": "OTK 跪击椅 B"}
+{"src": "Spit Roast", "dst": "咬肉架"}
+{"src": "X Cross", "dst": "X 字形架"}
+{"src": "Rack", "dst": "拉架"}
+{"src": "Vertical Stocks", "dst": "垂直脚镣"}
+{"src": "X Cross II Comfy", "dst": "X 字形架 II 舒适版"}
+{"src": "Tilted Wheel", "dst": "倾斜轮架"}
+{"src": "X Cross II Luxury", "dst": "X 字形架 II 尊贵版"}
+{"src": "Luxury Horse", "dst": "尊贵战马"}
+{"src": "Pillory Luxury", "dst": "尊贵铁枷"}
+{"src": "Vertical Stocks X", "dst": "垂直脚镣 X"}
+{"src": "X Cross II Light", "dst": "X 字形架 II 轻便版"}
+{"src": "Cross Nailed Pose 01", "dst": "钉钉十字架姿势 01"}
+{"src": "Cross Nailed Pose 02", "dst": "钉钉十字架姿势 02"}
+{"src": "Dwarven Milking Machine II", "dst": "矮人乳汁机 II"}
+{"src": "Cross Roped Pose 01", "dst": "绳索十字架姿势 01"}
+{"src": "Cross Roped Pose 02", "dst": "绳索十字架姿势 02"}
+{"src": "Cross Roped Pose 03", "dst": "绳索十字架姿势 03"}
+{"src": "High Wheel", "dst": "高轮"}
+{"src": "Low Wheel", "dst": "低轮"}
+{"src": "Multi Restraint Pole", "dst": "多束缚杆"}
+{"src": "Multi Restraint Wall", "dst": "多束缚墙"}
+{"src": "ZaZ Chest", "dst": "ZaZ 胸部"}
+{"src": "X Cross II Dark", "dst": "X 叉 II 深色"}
+{"src": "流光精灵 连衣裙（性感）", "dst": "流光精灵 情欲连衣裙"}
+{"src": "流光精灵 连衣裙（红色）", "dst": "流光精灵 红色连衣裙"}
+{"src": "流光精灵 袖子（红色）", "dst": "流光精灵 红色袖子"}
+{"src": "流光精灵 连衣裙（性感）（红色）", "dst": "流光精灵 情欲红色连衣裙"}
+{"src": "角色扮演连指手套-腕长款-白色蕾丝", "dst": "角色扮演连指手套-腕长款-白色蕾丝\\n"}
+{"src": "角色扮演连指手套-半掌款-白色蕾丝", "dst": "角色扮演连指手套-半掌款-白色蕾丝\\n"}
+{"src": "角色扮演护臂手套-肘长款-白色蕾丝", "dst": "角色扮演护臂手套-肘长款-白色蕾丝\\n"}
+{"src": "角色扮演护臂手套-腕长款-白色蕾丝", "dst": "角色扮演护臂手套-腕长款-白色蕾丝\\n"}
+{"src": "角色扮演吊袜带腰带-低腰款-白色花卉", "dst": "角色扮演吊袜带腰带-低腰款-白色花卉\\n"}
+{"src": "角色扮演吊袜带腰带-高腰款-白色花卉", "dst": "角色扮演吊袜带腰带-高腰款-白色花卉\\n"}
+{"src": "角色扮演袜圈-白色花卉", "dst": "角色扮演袜圈-白色花卉\\n"}
+{"src": "角色扮演过膝袜圈-白色花卉", "dst": "角色扮演过膝袜圈-白色花卉\\n"}
+{"src": "角色扮演及膝袜圈-白色花卉", "dst": "角色扮演及膝袜圈-白色花卉\\n"}
+{"src": "角色扮演吊袜带-白色花卉", "dst": "角色扮演吊袜带-白色花卉\\n"}
+{"src": "角色扮演长筒袜-白色蕾丝", "dst": "角色扮演长筒袜-白色蕾丝\\n"}
+{"src": "角色扮演过膝袜-白色蕾丝", "dst": "角色扮演过膝袜-白色蕾丝\\n"}
+{"src": "角色扮演中筒袜-白色蕾丝", "dst": "角色扮演中筒袜-白色蕾丝\\n"}
+{"src": "角色扮演短袜-白色蕾丝", "dst": "角色扮演短袜-白色蕾丝\\n"}
+{"src": "角色扮演露趾袜-白色蕾丝", "dst": "角色扮演露趾袜-白色蕾丝\\n"}
+{"src": "角色扮演吊带袜-白色蕾丝", "dst": "角色扮演吊带袜-白色蕾丝\\n"}
+{"src": "角色扮演超长筒袜-白色蕾丝", "dst": "角色扮演超长筒袜-白色蕾丝\\n"}
+{"src": "角色扮演连体袜-蕾丝", "dst": "角色扮演连体袜-蕾丝\\n"}
+{"src": "角色扮演连体袜-挂脖款-蕾丝", "dst": "角色扮演连体袜-挂脖款-蕾丝\\n"}
+{"src": "角色扮演连裤袜-高丹尼数", "dst": "角色扮演连裤袜-高丹尼数\\n"}
+{"src": "角色扮演连裤袜-高丹尼数（情色款）", "dst": "角色扮演连裤袜-高丹尼数（情色款）\\n"}
+{"src": "角色扮演连裤袜-高腰款-高丹尼数", "dst": "角色扮演连裤袜-高腰款-高丹尼数\\n"}
+{"src": "角色扮演连裤袜-低腰款-高丹尼数", "dst": "角色扮演连裤袜-低腰款-高丹尼数\\n"}
+{"src": "角色扮演连裤袜-反穿款-高丹尼数", "dst": "角色扮演连裤袜-反穿款-高丹尼数\\n"}
+{"src": "角色扮演连指手套-全长款-花卉", "dst": "角色扮演连指手套-全长款-花卉\\n"}
+{"src": "角色扮演护臂手套-全长款-新娘", "dst": "角色扮演护臂手套-全长款-新娘\\n"}
+{"src": "角色扮演手套-肘长款-白色棉质", "dst": "角色扮演手套-肘长款-白色棉质\\n"}
+{"src": "角色扮演手套-腕长款-白色棉质", "dst": "角色扮演手套-腕长款-白色棉质\\n"}
+{"src": "角色扮演手套-半掌款-白色棉质", "dst": "角色扮演手套-半掌款-白色棉质\\n"}
+{"src": "角色扮演连指手套-肘长款-花卉", "dst": "角色扮演连指手套-肘长款-花卉\\n"}
+{"src": "角色扮演连指手套-腕长款-花卉", "dst": "角色扮演连指手套-腕长款-花卉\\n"}
+{"src": "角色扮演连指手套-半掌款-花卉", "dst": "角色扮演连指手套-半掌款-花卉\\n"}
+{"src": "角色扮演护臂手套-肘长款-新娘", "dst": "角色扮演护臂手套-肘长款-新娘\\n"}
+{"src": "角色扮演护臂手套-腕长款-新娘", "dst": "角色扮演护臂手套-腕长款-新娘\\n"}
+{"src": "角色扮演长筒袜-白色棉质", "dst": "角色扮演长筒袜-白色棉质\\n"}
+{"src": "角色扮演过膝袜-白色棉质", "dst": "角色扮演过膝袜-白色棉质\\n"}
+{"src": "角色扮演中筒袜-白色棉质", "dst": "角色扮演中筒袜-白色棉质\\n"}
+{"src": "角色扮演短袜-白色棉质", "dst": "角色扮演短袜-白色棉质\\n"}
+{"src": "角色扮演露趾袜-白色棉质", "dst": "角色扮演露趾袜-白色棉质\\n"}
+{"src": "角色扮演超长筒袜-白色棉质", "dst": "角色扮演超长筒袜-白色棉质\\n"}
+{"src": "角色扮演连裤袜-瑜伽", "dst": "角色扮演连裤袜-瑜伽\\n"}
+{"src": "角色扮演连裤袜-瑜伽（情色款）", "dst": "角色扮演连裤袜-瑜伽（情色款）\\n"}
+{"src": "角色扮演手套-全长款-寄叶部队", "dst": "角色扮演手套-全长款-寄叶部队\\n"}
+{"src": "角色扮演连指手套-全长款-条纹", "dst": "角色扮演连指手套-全长款-条纹\\n"}
+{"src": "角色扮演护臂手套-全长款-法拉第", "dst": "角色扮演护臂手套-全长款-法拉第\\n"}
+{"src": "角色扮演手套-肘长款-寄叶部队", "dst": "角色扮演手套-肘长款-寄叶部队\\n"}
+{"src": "角色扮演手套-腕长款-寄叶部队", "dst": "角色扮演手套-腕长款-寄叶部队\\n"}
+{"src": "角色扮演手套-半掌款-寄叶部队", "dst": "角色扮演手套-半掌款-寄叶部队\\n"}
+{"src": "角色扮演连指手套-腕长款-条纹", "dst": "角色扮演连指手套-腕长款-条纹\\n"}
+{"src": "角色扮演连指手套-半掌款-条纹", "dst": "角色扮演连指手套-半掌款-条纹\\n"}
+{"src": "角色扮演护臂手套-肘长款-法拉第", "dst": "角色扮演护臂手套-肘长款-法拉第\\n"}
+{"src": "角色扮演护臂手套-腕长款-法拉第", "dst": "角色扮演护臂手套-腕长款-法拉第\\n"}
+{"src": "角色扮演长筒袜-条纹", "dst": "角色扮演长筒袜-条纹\\n"}
+{"src": "角色扮演过膝袜-条纹", "dst": "角色扮演过膝袜-条纹\\n"}
+{"src": "角色扮演中筒袜-条纹", "dst": "角色扮演中筒袜-条纹\\n"}
+{"src": "角色扮演短袜-条纹", "dst": "角色扮演短袜-条纹\\n"}
+{"src": "角色扮演露趾袜-条纹", "dst": "角色扮演露趾袜-条纹\\n"}
+{"src": "角色扮演超长筒袜-条纹", "dst": "角色扮演超长筒袜-条纹\\n"}
+{"src": "角色扮演美甲-绯红", "dst": "角色扮演美甲-绯红\\n"}
+{"src": "角色扮演美甲-红宝石", "dst": "角色扮演美甲-红宝石\\n"}
+{"src": "角色扮演美甲-草莓", "dst": "角色扮演美甲-草莓\\n"}
+{"src": "角色扮演脚趾美甲-绯红", "dst": "角色扮演脚趾美甲-绯红\\n"}
+{"src": "角色扮演脚趾美甲-红宝石", "dst": "角色扮演脚趾美甲-红宝石\\n"}
+{"src": "角色扮演脚趾美甲-草莓", "dst": "角色扮演脚趾美甲-草莓\\n"}
+{"src": "角色扮演美甲-淡雅", "dst": "角色扮演美甲-淡雅\\n"}
+{"src": "角色扮演美甲-石榴石雪", "dst": "角色扮演美甲-石榴石雪\\n"}
+{"src": "角色扮演美甲-大理石", "dst": "角色扮演美甲-大理石\\n"}
+{"src": "角色扮演美甲-斑马纹", "dst": "角色扮演美甲-斑马纹\\n"}
+{"src": "角色扮演脚趾美甲-淡雅", "dst": "角色扮演脚趾美甲-淡雅\\n"}
+{"src": "角色扮演脚趾美甲-石榴石雪", "dst": "角色扮演脚趾美甲-石榴石雪\\n"}
+{"src": "角色扮演脚趾美甲-大理石", "dst": "角色扮演脚趾美甲-大理石\\n"}
+{"src": "角色扮演脚趾美甲-斑马纹", "dst": "角色扮演脚趾美甲-斑马纹\\n"}
+{"src": "角色扮演美甲-春天", "dst": "角色扮演美甲-春天\\n"}
+{"src": "角色扮演美甲-魔法星尘", "dst": "角色扮演美甲-魔法星尘\\n"}
+{"src": "角色扮演脚趾美甲-绿松石", "dst": "角色扮演脚趾美甲-绿松石\\n"}
+{"src": "角色扮演脚趾美甲-和风", "dst": "角色扮演脚趾美甲-和风\\n"}
+{"src": "角色扮演脚趾美甲-春天", "dst": "角色扮演脚趾美甲-春天\\n"}
+{"src": "角色扮演脚趾美甲-魔法星尘", "dst": "角色扮演脚趾美甲-魔法星尘\\n"}
+{"src": "角色扮演美甲-鎏金", "dst": "角色扮演美甲-鎏金\\n"}
+{"src": "角色扮演美甲-宝藏", "dst": "角色扮演美甲-宝藏\\n"}
+{"src": "角色扮演美甲-豹纹", "dst": "角色扮演美甲-豹纹\\n"}
+{"src": "角色扮演美甲-沙砾", "dst": "角色扮演美甲-沙砾\\n"}
+{"src": "角色扮演脚趾美甲-鎏金", "dst": "角色扮演脚趾美甲-鎏金\\n"}
+{"src": "角色扮演脚趾美甲-宝藏", "dst": "角色扮演脚趾美甲-宝藏\\n"}
+{"src": "角色扮演脚趾美甲-豹纹", "dst": "角色扮演脚趾美甲-豹纹\\n"}
+{"src": "角色扮演脚趾美甲-沙砾", "dst": "角色扮演脚趾美甲-沙砾\\n"}
+{"src": "角色扮演私密贴-阴部-黑桃", "dst": "角色扮演私密贴-阴部-黑桃\\n"}
+{"src": "角色扮演私密贴-阴部-唇印", "dst": "角色扮演私密贴-阴部-唇印\\n"}
+{"src": "角色扮演乳头贴-黑桃", "dst": "角色扮演乳头贴-黑桃\\n"}
+{"src": "角色扮演乳头贴-唇印", "dst": "角色扮演乳头贴-唇印\\n"}
+{"src": "角色扮演蕾丝腰带A", "dst": "角色扮演蕾丝腰带A\\n"}
+{"src": "角色扮演蕾丝腰带B", "dst": "角色扮演蕾丝腰带B\\n"}
+{"src": "角色扮演蕾丝腰带C", "dst": "角色扮演蕾丝腰带C\\n"}
+{"src": "角色扮演蕾丝腰带D", "dst": "角色扮演蕾丝腰带D\\n"}
+{"src": "角色扮演吊袜带腰带-低腰款-花卉", "dst": "角色扮演吊袜带腰带-低腰款-花卉\\n"}
+{"src": "角色扮演吊袜带腰带-高腰款-花卉", "dst": "角色扮演吊袜带腰带-高腰款-花卉\\n"}
+{"src": "角色扮演吊袜带腰带-高腰款-系带", "dst": "角色扮演吊袜带腰带-高腰款-系带\\n"}
+{"src": "角色扮演连体袜-体操服款-蕾丝", "dst": "角色扮演连体袜-体操服款-蕾丝\\n"}
+{"src": "角色扮演连体袜-背带款-蕾丝", "dst": "角色扮演连体袜-背带款-蕾丝\\n"}
+{"src": "角色扮演乳头贴-心形（剥落款）", "dst": "角色扮演乳头贴-心形（剥落款）\\n"}
+{"src": "角色扮演乳头贴-胶带（剥落款）", "dst": "角色扮演乳头贴-胶带（剥落款）\\n"}
+{"src": "角色扮演乳头贴-金星（剥落款）", "dst": "角色扮演乳头贴-金星（剥落款）\\n"}
+{"src": "角色扮演乳头贴-硅胶（剥落款）", "dst": "角色扮演乳头贴-硅胶（剥落款）\\n"}
+{"src": "角色扮演乳头贴-创可贴（剥落款）", "dst": "角色扮演乳头贴-创可贴（剥落款）\\n"}
+{"src": "角色扮演乳头贴-贴花（剥落款）", "dst": "角色扮演乳头贴-贴花（剥落款）\\n"}
+{"src": "角色扮演乳头贴-黑桃（剥落款）", "dst": "角色扮演乳头贴-黑桃（剥落款）\\n"}
+{"src": "角色扮演乳头贴-唇印（剥落款）", "dst": "角色扮演乳头贴-唇印（剥落款）\\n"}
+{"src": "角色扮演私密贴-阴部-贴花（剥落款）", "dst": "角色扮演私密贴-阴部-贴花（剥落款）\\n"}
+{"src": "角色扮演私密贴-阴部-创可贴（剥落款）", "dst": "角色扮演私密贴-阴部-创可贴（剥落款）\\n"}
+{"src": "角色扮演私密贴-阴部-金星（剥落款）", "dst": "角色扮演私密贴-阴部-金星（剥落款）\\n"}
+{"src": "角色扮演私密贴-阴部-心形（剥落款）", "dst": "角色扮演私密贴-阴部-心形（剥落款）\\n"}
+{"src": "角色扮演私密贴-阴部-唇印（剥落款）", "dst": "角色扮演私密贴-阴部-唇印（剥落款）\\n"}
+{"src": "角色扮演私密贴-阴部-硅胶（剥落款）", "dst": "角色扮演私密贴-阴部-硅胶（剥落款）\\n"}
+{"src": "角色扮演私密贴-阴部-黑桃（剥落款）", "dst": "角色扮演私密贴-阴部-黑桃（剥落款）\\n"}
+{"src": "角色扮演私密贴-阴部-胶带（剥落款）", "dst": "角色扮演私密贴-阴部-胶带（剥落款）\\n"}
+{"src": "角色扮演连裤袜-低丹尼数（破损）", "dst": "角色扮演连裤袜-低丹尼数（破损）\\n"}
+{"src": "角色扮演连裤袜-丝滑（破损）", "dst": "角色扮演连裤袜-丝滑（破损）\\n"}
+{"src": "角色扮演连裤袜-网眼（破损）", "dst": "角色扮演连裤袜-网眼（破损）\\n"}
+{"src": "角色扮演连裤袜-高丹尼数（破损）", "dst": "角色扮演连裤袜-高丹尼数（破损）\\n"}
+{"src": "角色扮演连裤袜-网纱（破损）", "dst": "角色扮演连裤袜-网纱（破损）\\n"}
+{"src": "角色扮演连裤袜-透明（破损）", "dst": "角色扮演连裤袜-透明（破损）\\n"}
+{"src": "角色扮演长筒袜-透明（破损）", "dst": "角色扮演长筒袜-透明（破损）\\n"}
+{"src": "角色扮演超长筒袜-透明（破损）", "dst": "角色扮演超长筒袜-透明（破损）\\n"}
+{"src": "角色扮演长筒袜-蕾丝（破损）", "dst": "角色扮演长筒袜-蕾丝（破损）\\n"}
+{"src": "角色扮演超长筒袜-蕾丝（破损）", "dst": "角色扮演超长筒袜-蕾丝（破损）\\n"}
+{"src": "角色扮演长筒袜-丝滑（破损）", "dst": "角色扮演长筒袜-丝滑（破损）\\n"}
+{"src": "角色扮演超长筒袜-丝滑（破损）", "dst": "角色扮演超长筒袜-丝滑（破损）\\n"}
+{"src": "角色扮演长筒袜-网眼（破损）", "dst": "角色扮演长筒袜-网眼（破损）\\n"}
+{"src": "角色扮演超长筒袜-网眼（破损）", "dst": "角色扮演超长筒袜-网眼（破损）\\n"}
+{"src": "角色扮演长筒袜-白色蕾丝（破损）", "dst": "角色扮演长筒袜-白色蕾丝（破损）\\n"}
+{"src": "角色扮演超长筒袜-白色蕾丝（破损）", "dst": "角色扮演超长筒袜-白色蕾丝（破损）\\n"}
+{"src": "角色扮演长筒袜-黑色棉质（破损）", "dst": "角色扮演长筒袜-黑色棉质（破损）\\n"}
+{"src": "角色扮演超长筒袜-黑色棉质（破损）", "dst": "角色扮演超长筒袜-黑色棉质（破损）\\n"}
+{"src": "角色扮演长筒袜-白色棉质（破损）", "dst": "角色扮演长筒袜-白色棉质（破损）\\n"}
+{"src": "角色扮演超长筒袜-白色棉质（破损）", "dst": "角色扮演超长筒袜-白色棉质（破损）\\n"}
+{"src": "角色扮演长筒袜-条纹（破损）", "dst": "角色扮演长筒袜-条纹（破损）\\n"}
+{"src": "角色扮演超长筒袜-条纹（破损）", "dst": "角色扮演超长筒袜-条纹（破损）\\n"}
+{"src": "角色扮演吊带袜-透明（破损）", "dst": "角色扮演吊带袜-透明（破损）\\n"}
+{"src": "角色扮演吊带袜-蕾丝（破损）", "dst": "角色扮演吊带袜-蕾丝（破损）\\n"}
+{"src": "角色扮演吊带袜-丝滑（破损）", "dst": "角色扮演吊带袜-丝滑（破损）\\n"}
+{"src": "角色扮演吊带袜-网眼（破损）", "dst": "角色扮演吊带袜-网眼（破损）\\n"}
+{"src": "角色扮演吊带袜-白色蕾丝（破损）", "dst": "角色扮演吊带袜-白色蕾丝（破损）\\n"}
+{"src": "角色扮演吊带袜-条纹（破损）", "dst": "角色扮演吊带袜-条纹（破损）\\n"}
+{"src": "角色扮演纹身-灰烬", "dst": "角色扮演纹身-灰烬\\n"}
+{"src": "迷魂棉质仙女裙·狱", "dst": "迷魂棉质仙女裙·狱\\n1. 条纹韵律紧身毛衣·狱\\n2. 石墨心机紧身毛衣·狱\\n3. 黑色心机口罩\\n4. 羊毛慵懒开衫\\n5. 樱桃开胸辣妹毛衣\\n6. 雪域开胸辣妹毛衣\\n7. 朱砂染韵长裙\\n8. 绣花蝶舞长裙\\n9. 丝绒宝宝短裙\\n10. 樱桃开胸辣妹毛衣·狱\\n11. 雪域开胸辣妹毛衣·狱\\n12. 朱砂染韵长裤\\n13. 绣花蝶舞长裤\\n14. 丝绒宝宝短裙·狱\\n15. 石墨心机少女毛衣\\n16. 石墨心机超绝毛衣\\n17. 雪域深情露肩毛衣\\n18. 羊毛温柔露肩毛衣\\n19. 雪域深情斩男毛衣\\n20. 深红秘语斩男毛衣\\n21. 石墨心机少女毛衣·狱\\n22. 雪域深情露肩毛衣·狱\\n23. 羊毛温柔露肩毛衣·狱\\n24. 雪域深情斩男毛衣·狱"}
+{"src": "石墨心机紧身毛衣·狱", "dst": "石墨心机紧身毛衣·狱\\n1. 黑色心机口罩\\n2. 羊毛慵懒开衫\\n3. 樱桃开胸辣妹毛衣\\n4. 雪域开胸辣妹毛衣\\n5. 朱砂染韵长裙\\n6. 绣花蝶舞长裙\\n7. 丝绒宝宝短裙\\n8. 樱桃开胸辣妹毛衣·狱\\n9. 雪域开胸辣妹毛衣·狱\\n10. 朱砂染韵长裤\\n11. 绣花蝶舞长裤\\n12. 丝绒宝宝短裙·狱\\n13. 石墨心机少女毛衣\\n14. 石墨心机超绝毛衣\\n15. 雪域深情露肩毛衣\\n16. 羊毛温柔露肩毛衣\\n17. 雪域深情斩男毛衣\\n18. 深红秘语斩男毛衣\\n19. 石墨心机少女毛衣·狱\\n20. 雪域深情露肩毛衣·狱\\n21. 羊毛温柔露肩毛衣·狱\\n22. 雪域深情斩男毛衣·狱"}
+{"src": "变装盛典礼服 '荆棘公主' - 血色玫瑰", "dst": "变装盛典礼服 '荆棘公主' - 血色玫瑰\\n1. 变装盛典内裤 G弦带式 - 玄墨\\n2. 变装盛典内裤 T弦带式 - 玄墨\\n3. 变装盛典内裤 丁字裤 - 玄墨\\n4. 变装盛典内裤 珍珠系带式 - 玄墨\\n5. 变装盛典内裤 蕾丝坦加裤 - 玄墨\\n6. 变装盛典内裤 锁链系带式 - 天青石\\n7. 变装盛典内裤 G弦带式 - 玄墨（情趣版）\\n8. 变装盛典内裤 T弦带式 - 玄墨（情趣版）\\n9. 变装盛典内裤 丁字裤 - 玄墨（情趣版）\\n10. 变装盛典内裤 珍珠系带式 - 玄墨（情趣版）\\n11. 变装盛典内裤 蕾丝坦加裤 - 玄墨（情趣版）\\n12. 变装盛典内裤 锁链系带式 - 天青石（情趣版）\\n13. 变装盛典鞋履 细高跟绑带款 - 玄墨\\n14. 变装盛典鞋履 细高跟系带款 - 玄墨\\n15. 变装盛典鞋履 高跟绑带款 - 玄墨\\n16. 变装盛典鞋履 高跟系带款 - 玄墨\\n17. 变装盛典鞋履 凉鞋绑带款 - 玄墨\\n18. 变装盛典鞋履 凉鞋系带款 - 玄墨\\n19. 变装盛典鞋履 粗高跟绑带款 - 玄墨\\n20. 变装盛典鞋履 粗高跟系带款 - 玄墨\\n21. 变装盛典鞋履 厚底绑带款 - 玄墨\\n22. 变装盛典鞋履 厚底系带款 - 玄墨\\n23. 变装盛典项链 '珠贝之花'\\n24. 变装盛典项链 '共鸣'"}
+{"src": "变装盛典礼服 '曼达林' - 黑森林（情趣版）", "dst": "变装盛典礼服 '曼达林' - 黑森林（情趣版）\\n1. 变装盛典礼服 '海伦' - 雅典\\n2. 变装盛典礼服 '海伦' 臂环 - 雅典\\n3. 变装盛典荆棘公主假发\\n4. 变装盛典荆棘公主头冠\\n5. 变装盛典荆棘公主耳环\\n6. 变装盛典毛披肩 羽毛围巾 - 天鹅\\n7. 变装盛典毛披肩 羽毛围巾 - 渡鸦\\n8. 变装盛典毛披肩 羽毛围巾 - 火烈鸟\\n9. 变装盛典鞋履 细高跟绑带款 - 灰姑娘\\n10. 变装盛典鞋履 细高跟绑带款 - 银光\\n11. 变装盛典鞋履 细高跟绑带款 - 迪奥\\n12. 变装盛典鞋履 细高跟绑带款 - 草莓\\n13. 变装盛典鞋履 细高跟绑带款 - 波西米亚\\n14. 变装盛典鞋履 细高跟绑带款 - 蓝宝石\\n15. 变装盛典鞋履 细高跟绑带款 - 梦境核\\n16. 变装盛典鞋履 细高跟系带款 - 灰姑娘\\n17. 变装盛典鞋履 细高跟系带款 - 银光\\n18. 变装盛典鞋履 细高跟系带款 - 迪奥\\n19. 变装盛典鞋履 细高跟系带款 - 草莓\\n20. 变装盛典鞋履 细高跟系带款 - 波西米亚\\n21. 变装盛典鞋履 细高跟系带款 - 蓝宝石\\n22. 变装盛典鞋履 细高跟系带款 - 梦境核\\n23. 变装盛典鞋履 高跟绑带款 - 灰姑娘\\n24. 变装盛典鞋履 高跟绑带款 - 银光"}
+{"src": "变装盛典鞋履 高跟绑带款 - 波西米亚", "dst": "变装盛典鞋履 高跟绑带款 - 波西米亚\\n1. 变装盛典鞋履 高跟绑带款 - 蓝宝石\\n2. 变装盛典鞋履 高跟绑带款 - 梦境核\\n3. 变装盛典鞋履 高跟系带款 - 灰姑娘\\n4. 变装盛典鞋履 高跟系带款 - 银光\\n5. 变装盛典鞋履 高跟系带款 - 迪奥\\n6. 变装盛典鞋履 高跟系带款 - 草莓\\n7. 变装盛典鞋履 高跟系带款 - 波西米亚\\n8. 变装盛典鞋履 高跟系带款 - 蓝宝石\\n9. 变装盛典鞋履 高跟系带款 - 梦境核\\n10. 变装盛典鞋履 凉鞋绑带款 - 灰姑娘\\n11. 变装盛典鞋履 凉鞋绑带款 - 银光\\n12. 变装盛典鞋履 凉鞋绑带款 - 迪奥\\n13. 变装盛典鞋履 凉鞋绑带款 - 草莓\\n14. 变装盛典鞋履 凉鞋绑带款 - 波西米亚\\n15. 变装盛典鞋履 凉鞋绑带款 - 蓝宝石\\n16. 变装盛典鞋履 凉鞋绑带款 - 梦境核\\n17. 变装盛典鞋履 凉鞋系带款 - 灰姑娘\\n18. 变装盛典鞋履 凉鞋系带款 - 银光\\n19. 变装盛典鞋履 凉鞋系带款 - 迪奥\\n20. 变装盛典鞋履 凉鞋系带款 - 草莓\\n21. 变装盛典鞋履 凉鞋系带款 - 波西米亚\\n22. 变装盛典鞋履 凉鞋系带款 - 蓝宝石\\n23. 变装盛典鞋履 凉鞋系带款 - 梦境核\\n24. 变装盛典鞋履 粗高跟绑带款 - 灰姑娘"}
+{"src": "变装盛典内裤 G弦带式- 草莓（情趣版）", "dst": "变装盛典内裤 G弦带式 - 草莓（情趣版）"}
+{"src": "变装盛典内裤 T弦带式- 草莓", "dst": "变装盛典内裤 T弦带式 - 草莓"}
+{"src": "变装盛典内裤 T弦带式- 草莓（情趣版）", "dst": "变装盛典内裤 T弦带式 - 草莓（情趣版）"}
+{"src": "变装盛典内裤 丁字裤- 纯白", "dst": "变装盛典内裤 丁字裤 - 纯白"}
+{"src": "变装盛典内裤 丁字裤- 纯白（情趣版）", "dst": "变装盛典内裤 丁字裤 - 纯白（情趣版）"}
+{"src": "变装盛典内裤 珍珠系带式- 纯白", "dst": "变装盛典内裤 珍珠系带式 - 纯白"}
+{"src": "变装盛典内裤 珍珠系带式- 纯白（情趣版）", "dst": "变装盛典内裤 珍珠系带式 - 纯白（情趣版）"}
+{"src": "变装盛典内裤 蕾丝坦加裤- 纯白", "dst": "变装盛典内裤 蕾丝坦加裤 - 纯白"}
+{"src": "变装盛典内裤 蕾丝坦加裤- 纯白（情趣版）", "dst": "变装盛典内裤 蕾丝坦加裤 - 纯白（情趣版）"}
+{"src": "礼帽 - 红丝绒", "dst": "礼帽 - 红丝绒\\n1. 系踝奥赛鞋 - 天蓝色\\n2. 系踝奥赛鞋 - 闪亮\\n3. 粗跟高跟鞋 - 深红色\\n4. 粗跟高跟鞋 - 纯色\\n5. 吊带袜 - 渔网\\n6. 吊带袜 - 条纹\\n7. 燕尾服 - 红丝绒\\n8. 裤袜 - 渔网\\n9. 裤袜 - 条纹\\n10. 冬季水手服 - 关东\\n11. 项圈 - 简约深色\\n12. 高跟乐福鞋 - 锃亮\\n13. 小腿袜 - 羊绒\\n14. 冬季水手服 - 关东（露乳）\\n15. 夏季水手服 - 关东（露乳）\\n16. 冬季水手服 - 关西\\n17. 百褶裙 - 关西\\n18. 侧系带内裤 - 蕾丝\\n19. 裤袜 - 高旦\\n20. 长筒袜 - 运动型\\n21. 乐福鞋 - 真皮\\n22. 夏季水手服 - 关西\\n23. 齐屄小短裙 - 关西\\n24. 吊带袜 - 丝质"}
+{"src": "制服帽 - 海军", "dst": "制服帽 - 海军\\n1. 水手帽 - 关西\\n2. 项圈 - 简约白色\\n3. 高跟乐福鞋 - 真皮\\n4. 小腿袜 - 运动型\\n5. 冬季水手服 - 关西（露乳）\\n6. 夏季水手服 - 关西（露乳）\\n7. 冬季水手服 - 名古屋\\n8. 百褶裙 - 名古屋\\n9. 侧系带内裤 - 蓝紫色\\n10. 夏季水手服 - 名古屋\\n11. 齐屄小短裙 - 名古屋\\n12. 冬季水手服 - 名古屋（露乳）\\n13. 夏季水手服 - 名古屋（露乳）\\n14. 裤袜 - 丝质\\n15. 长筒袜 - 丝质\\n16. 乐福鞋 - 白色\\n17. 高跟乐福鞋 - 白色\\n18. 小腿袜 - 丝质\\n19. 冬季水手服 - 关东配蓝围巾\\n20. 夏季水手服 - 关东配蓝围巾\\n21. 冬季水手服 - 关东配蓝围巾（露乳）\\n22. 夏季水手服 - 关东配蓝围巾（露乳）\\n23. 裤袜 - 薄纱（破损）\\n24. 裤袜 - 高旦（破损）"}
+{"src": "裤袜 - 丝质（破损）", "dst": "裤袜 - 丝质（破损）\\n1. 冬季水手服 - 名古屋配红围巾\\n2. 夏季水手服 - 名古屋配红围巾\\n3. 冬季水手服 - 名古屋配红围巾（露乳）\\n4. 夏季水手服 - 名古屋配红围巾（露乳）\\n5. 衬衫\\n6. 开襟毛衣 - 羊绒\\n7. 藏青色西装外套配衬衫\\n8. 藏青色西装外套配开襟毛衣 - 羊绒\\n9. 平角领结 - 皇家\\n10. 长领带 - 皇家\\n11. 文胸 - 蓝紫色\\n12. 百褶裙 - 棋盘格\\n13. 齐屄小短裙 - 棋盘格\\n14. 铅笔裙 - 丝质\\n15. 项链 - 银\\n16. 大肠发圈手链 - 黑白条纹\\n17. 藏青色西装外套配衬衫（解扣）\\n18. 藏青色西装外套配衬衫 - 条纹（解扣）\\n19. V领T恤 - 深色\\n20. 布鲁玛 - 红色\\n21. 布鲁玛 - 红色（露屄）\\n22. 布鲁玛 - 黑色\\n23. V领T恤 - 深色（露乳）\\n24. 圆领T恤 - 经典（露乳）"}
+{"src": "手链 - 霓虹", "dst": "手链 - 霓虹\\n1. 拉拉队员文胸 - 海蓝色\\n2. 拉拉队员超短裙 - 海蓝色\\n3. 假领 - 红色标签\\n4. 袖口 - 简约\\n5. 拉拉队员贴纸 - 星星\\n6. 竞赛泳衣 - 亚瑟士\\n7. 死库水 - 老式\\n8. 死库水 - 新式\\n9. 人字拖 - 海军蓝\\n10. 头带 - 白色\\n11. 运动夹克 - 经典\\n12. 挂绳项链 - 链接\\n13. 腿套 - 棉制\\n14. 布鲁玛 - 经典\\n15. 热裤 - 经典\\n16. 运动内裤 - 经典\\n17. 海豚短裤 - 黑色\\n18. 拉拉队彩球 - 金色\\n19. 运动鞋 - 鬼冢虎\\n20. 排球服 - 关东\\n21. 排球护肘 - 尼龙\\n22. 排球护膝 - 尼龙\\n23. 排球服 - 关东（露乳）\\n24. 项链口哨 - 钢制"}
+{"src": "系踝奥赛鞋 - 天蓝色", "dst": "系踝奥赛鞋 - 天蓝色\\n1. 系踝奥赛鞋 - 闪亮\\n2. 粗跟高跟鞋 - 深红色\\n3. 粗跟高跟鞋 - 纯色\\n4. 吊带袜 - 渔网\\n5. 吊带袜 - 条纹\\n6. 燕尾服 - 红丝绒\\n7. 裤袜 - 渔网\\n8. 裤袜 - 条纹\\n9. 冬季水手服 - 关东\\n10. 项圈 - 简约深色\\n11. 高跟乐福鞋 - 锃亮\\n12. 小腿袜 - 羊绒\\n13. 冬季水手服 - 关东（露乳）\\n14. 夏季水手服 - 关东（露乳）\\n15. 冬季水手服 - 关西\\n16. 百褶裙 - 关西\\n17. 侧系带内裤 - 蕾丝\\n18. 裤袜 - 高旦\\n19. 长筒袜 - 运动型\\n20. 乐福鞋 - 真皮\\n21. 夏季水手服 - 关西\\n22. 齐屄小短裙 - 关西\\n23. 吊带袜 - 丝质\\n24. 水手帽 - 关西"}
+{"src": "项圈 - 简约白色", "dst": "项圈 - 简约白色\\n1. 高跟乐福鞋 - 真皮\\n2. 小腿袜 - 运动型\\n3. 冬季水手服 - 关西（露乳）\\n4. 夏季水手服 - 关西（露乳）\\n5. 冬季水手服 - 名古屋\\n6. 百褶裙 - 名古屋\\n7. 侧系带内裤 - 蓝紫色\\n8. 夏季水手服 - 名古屋\\n9. 齐屄小短裙 - 名古屋\\n10. 冬季水手服 - 名古屋（露乳）\\n11. 夏季水手服 - 名古屋（露乳）\\n12. 裤袜 - 丝质\\n13. 长筒袜 - 丝质\\n14. 乐福鞋 - 白色\\n15. 高跟乐福鞋 - 白色\\n16. 小腿袜 - 丝质\\n17. 冬季水手服 - 关东配蓝围巾\\n18. 夏季水手服 - 关东配蓝围巾\\n19. 冬季水手服 - 关东配蓝围巾（露乳）\\n20. 夏季水手服 - 关东配蓝围巾（露乳）\\n21. 裤袜 - 薄纱（破损）\\n22. 裤袜 - 高旦（破损）\\n23. 冬季水手服 - 名古屋配红围巾\\n24. 夏季水手服 - 名古屋配红围巾"}
+{"src": "袖口 - 简约", "dst": "袖口 - 简约\\n1. 拉拉队员贴纸 - 星星\\n2. 竞赛泳衣 - 亚瑟士\\n3. 死库水 - 老式\\n4. 死库水 - 新式\\n5. 人字拖 - 海军蓝\\n6. 头带 - 白色\\n7. 运动夹克 - 经典\\n8. 挂绳项链 - 链接\\n9. 腿套 - 棉制\\n10. 布鲁玛 - 经典\\n11. 热裤 - 经典\\n12. 运动内裤 - 经典\\n13. 海豚短裤 - 黑色\\n14. 拉拉队彩球 - 金色\\n15. 运动鞋 - 鬼冢虎\\n16. 排球服 - 关东\\n17. 排球护肘 - 尼龙\\n18. 排球护膝 - 尼龙\\n19. 排球服 - 关东（露乳）\\n20. 项链口哨 - 钢制\\n21. 拉拉队员文胸 - 海蓝色（露乳）\\n22. 布鲁玛 - 经典（露屄）\\n23. 运动内裤 - 经典（露屄）\\n24. V领T恤 - 深色（露乳）（46槽）"}
+{"src": "系踝奥赛鞋 - 闪亮", "dst": "踝部束缚鞋 - 闪亮"}
+{"src": "小腿袜 - 运动型", "dst": "小腿袜 - 运动型\\n1. 冬季水手服 - 关西（露乳）\\n2. 夏季水手服 - 关西（露乳）\\n3. 冬季水手服 - 名古屋\\n4. 百褶裙 - 名古屋\\n5. 侧系带内裤 - 蓝紫色\\n6. 夏季水手服 - 名古屋\\n7. 齐屄小短裙 - 名古屋\\n8. 冬季水手服 - 名古屋（露乳）\\n9. 夏季水手服 - 名古屋（露乳）\\n10. 裤袜 - 丝质\\n11. 长筒袜 - 丝质\\n12. 乐福鞋 - 白色\\n13. 高跟乐福鞋 - 白色\\n14. 小腿袜 - 丝质\\n15. 冬季水手服 - 关东配蓝围巾\\n16. 夏季水手服 - 关东配蓝围巾\\n17. 冬季水手服 - 关东配蓝围巾（露乳）\\n18. 夏季水手服 - 关东配蓝围巾（露乳）\\n19. 裤袜 - 薄纱（破损）\\n20. 裤袜 - 高旦（破损）\\n21. 冬季水手服 - 名古屋配红围巾\\n22. 夏季水手服 - 名古屋配红围巾\\n23. 拉拉队员贴纸 - 星星\\n24. 竞赛泳衣 - 亚瑟士"}
+{"src": "长筒袜 - 乳胶", "dst": "长筒袜 - 乳胶\\n1. 肚脐钉 - 金色\\n2. 比基尼 - 鬼魅\\n3. 项圈 - 鬼魅\\n4. 紧手套 - 薄纱\\n5. 肚脐钉 - 深色\\n6. 乳钉 - 深色\\n7. 长筒袜 - 薄纱\\n8. 比基尼 - 乳胶（露三点）\\n9. 比基尼 - 鬼魅（露三点）\\n10. 乳钉 - 金色\\n11. 长筒袜 - 铬合金\\n12. 比基尼 - 金色\\n13. 比基尼 - 金色（露三点）\\n14. 裤袜 - 网格（破损）\\n15. 裤袜 - 渔网（破损）\\n16. 裤袜 - 条纹（破损）\\n17. 裤袜 - 花卉\\n18. 吊带袜 - 新娘\\n19. 兔耳朵 - 海蓝色\\n20. 兔女郎紧身衣 - 海蓝色\\n21. 兔女郎紧身衣 - 海蓝色（露乳）\\n22. 礼帽 - 雪白色\\n23. 燕尾服 - 雪白色\\n24. 百褶裙 - 关东"}
+{"src": "侧系带内裤 - 蓝白条纹", "dst": "侧系带内裤 - 蓝白条纹\\n1. 裤袜 - 薄纱\\n2. 长筒袜 - 羊绒\\n3. 乐福鞋 - 锃亮\\n4. 臂环 - 皮带\\n5. 连体袜 - 薄纱\\n6. 长筒靴 - 经典\\n7. 项圈 - 兔女郎\\n8. 领结 - 黑桃\\n9. 领巾 - 菱形条纹\\n10. 小领带 - 兔子\\n11. 项链 - 心形项圈\\n12. 袖口 - 纽扣式\\n13. 兔耳朵 - 经典\\n14. 吊袜带 - 蕾丝\\n15. 长手套 - 白色\\n16. 短手套 - 白色\\n17. 手套外罩 - 经典\\n18. 背带\\n19. 礼帽 - 经典\\n20. 系踝奥赛鞋 - 锃亮\\n21. 粗跟高跟鞋 - 锃亮\\n22. 系踝高跟鞋 - 锃亮\\n23. 兔女郎俱乐部奖章\\n24. 吊带袜 - 蕾丝"}
+{"src": "法老的通用手臂皮带", "dst": "法老的通用臂带"}
+{"src": "法老的奴隶腹部刺穿", "dst": "法老的奴隶腹刺"}
+{"src": "法老的奴隶爪子", "dst": "法老的奴隶利爪"}
+{"src": "法老的奴隶裙子A", "dst": "法老的奴隶裙A"}
+{"src": "法老的奴隶裙子B", "dst": "法老的奴隶裙B"}
+{"src": "法老将军 文胸", "dst": "法老将军文胸"}
+{"src": "法老将军 脚链", "dst": "法老将军脚链"}
+{"src": "法老将军 臂环", "dst": "法老将军臂环"}
+{"src": "法老将军 腹饰", "dst": "法老将军腹饰"}
+{"src": "法老将军 手镯", "dst": "法老将军手镯"}
+{"src": "法老将军 利爪", "dst": "法老将军利爪"}
+{"src": "法老将军 项圈", "dst": "法老将军项圈"}
+{"src": "法老将军 挽具", "dst": "法老将军挽具"}
+{"src": "法老将军 乳贴", "dst": "法老将军乳贴"}
+{"src": "月清疏裙子", "dst": "月清疏裙子\\n"}
+{"src": "月清疏鞋子", "dst": "月清疏鞋子\\n"}
+{"src": "月清疏袖子", "dst": "月清疏袖子\\n"}
+{"src": "月清疏假发", "dst": "月清疏假发\\n"}
+{"src": "月清疏假发（可着色）", "dst": "月清疏假发（可着色）\\n"}
+{"src": "月清疏裙子（帝国）", "dst": "月清疏裙子（帝国）\\n"}
+{"src": "月清疏鞋子（帝国）", "dst": "月清疏鞋子（帝国）\\n"}
+{"src": "月清疏袖子（帝国）", "dst": "月清疏袖子（帝国）\\n"}
+{"src": "月清疏假发（帝国）", "dst": "月清疏假发（帝国）\\n"}
+{"src": "月清疏假发（帝国）（可着色）", "dst": "月清疏假发（帝国）（可着色）\\n"}
+{"src": "月清疏裙子（燕脂）", "dst": "月清疏裙子（燕脂）\\n"}
+{"src": "月清疏鞋子（燕脂）", "dst": "月清疏鞋子（燕脂）\\n"}
+{"src": "月清疏袖子（燕脂）", "dst": "月清疏袖子（燕脂）\\n"}
+{"src": "月清疏假发（燕脂）", "dst": "月清疏假发（燕脂）\\n"}
+{"src": "月清疏假发（燕脂）（可着色）", "dst": "月清疏假发（燕脂）（可着色）\\n"}
+{"src": "月清疏裙子（樱花）", "dst": "月清疏裙子（樱花）\\n"}
+{"src": "月清疏鞋子（樱花）", "dst": "月清疏鞋子（樱花）\\n"}
+{"src": "月清疏袖子（樱花）", "dst": "月清疏袖子（樱花）\\n"}
+{"src": "月清疏假发（樱花）", "dst": "月清疏假发（樱花）\\n"}
+{"src": "月清疏假发（樱花）（可着色）", "dst": "月清疏假发（樱花）（可着色）\\n"}
+{"src": "月清疏裙子（九天）", "dst": "月清疏裙子（九天）\\n"}
+{"src": "月清疏鞋子（九天）", "dst": "月清疏鞋子（九天）\\n"}
+{"src": "月清疏袖子（九天）", "dst": "月清疏袖子（九天）\\n"}
+{"src": "月清疏假发（九天）", "dst": "月清疏假发（九天）\\n"}
+{"src": "月清疏假发（九天）（可着色）", "dst": "月清疏假发（九天）（可着色）\\n"}
+{"src": "性感旗袍 - 文胸（露乳）III", "dst": "性感旗袍 - 文胸（露乳）III\\n"}
+{"src": "性感旗袍 - 皮草 III", "dst": "性感旗袍 - 皮草 III\\n"}
+{"src": "性感旗袍 - 蕾丝长筒袜 III", "dst": "性感旗袍 - 蕾丝长筒袜 III\\n"}
+{"src": "性感旗袍 - 短裙 III", "dst": "性感旗袍 - 短裙 III\\n"}
+{"src": "性感旗袍 - 长裙 III", "dst": "性感旗袍 - 长裙 III\\n"}
+{"src": "性感旗袍 - 外套 I 替代款（物理网格）", "dst": "性感旗袍 - 外套 I 替代款（物理网格）\\n"}
+{"src": "性感旗袍 - 长手套 II", "dst": "性感旗袍 - 长手套 II\\n"}
+{"src": "性感旗袍 - 丁字裤 II", "dst": "性感旗袍 - 丁字裤 II\\n"}
+{"src": "性感旗袍 - 高跟鞋 II", "dst": "性感旗袍 - 高跟鞋 II\\n"}
+{"src": "性感旗袍 - 文胸 II", "dst": "性感旗袍 - 文胸 II\\n"}
+{"src": "性感旗袍 - 外套 II（物理网格）", "dst": "性感旗袍 - 外套 II（物理网格）\\n"}
+{"src": "性感旗袍 - 文胸（露乳）II", "dst": "性感旗袍 - 文胸（露乳）II\\n"}
+{"src": "性感旗袍 - 皮草 II", "dst": "性感旗袍 - 皮草 II\\n"}
+{"src": "性感旗袍 - 蕾丝长筒袜 II", "dst": "性感旗袍 - 蕾丝长筒袜 II\\n"}
+{"src": "性感旗袍 - 短裙 II", "dst": "性感旗袍 - 短裙 II\\n"}
+{"src": "性感旗袍 - 长裙 II", "dst": "性感旗袍 - 长裙 II\\n"}
+{"src": "性感旗袍 - 长裙 II 替代款", "dst": "性感旗袍 - 长裙 II 替代款\\n"}
+{"src": "性感旗袍 - 长手套 I", "dst": "性感旗袍 - 长手套 I\\n"}
+{"src": "性感旗袍 - 丁字裤 I", "dst": "性感旗袍 - 丁字裤 I\\n"}
+{"src": "性感旗袍 - 高跟鞋 I", "dst": "性感旗袍 - 高跟鞋 I\\n"}
+{"src": "性感旗袍 - 文胸 I", "dst": "性感旗袍 - 文胸 I\\n"}
+{"src": "性感旗袍 - 外套 I（物理网格）", "dst": "性感旗袍 - 外套 I（物理网格）\\n"}
+{"src": "性感旗袍 - 文胸（露乳）I", "dst": "性感旗袍 - 文胸（露乳）I\\n"}
+{"src": "性感旗袍 - 皮草 I", "dst": "性感旗袍 - 皮草 I\\n"}
+{"src": "黑沙发型 00型 115", "dst": "黑沙发型 00型 115\\n"}
+{"src": "黑沙发型 00型 116", "dst": "黑沙发型 00型 116\\n"}
+{"src": "黑沙发型 00型 117", "dst": "黑沙发型 00型 117\\n"}
+{"src": "黑沙发型 00型 118", "dst": "黑沙发型 00型 118\\n"}
+{"src": "黑沙发型 00型 119", "dst": "黑沙发型 00型 119\\n"}
+{"src": "黑沙发型 00型 120", "dst": "黑沙发型 00型 120\\n"}
+{"src": "黑沙发型 00型 121", "dst": "黑沙发型 00型 121\\n"}
+{"src": "黑沙发型 00型 122", "dst": "黑沙发型 00型 122\\n"}
+{"src": "黑沙发型 00型 123", "dst": "黑沙发型 00型 123\\n"}
+{"src": "黑沙发型 00型 124", "dst": "黑沙发型 00型 124\\n"}
+{"src": "黑沙发型 00型 125", "dst": "黑沙发型 00型 125\\n"}
+{"src": "黑沙发型 00型 126", "dst": "黑沙发型 00型 126\\n"}
+{"src": "黑沙发型 00型 127", "dst": "黑沙发型 00型 127\\n"}
+{"src": "黑沙发型 00型 128", "dst": "黑沙发型 00型 128\\n"}
+{"src": "黑沙发型 00型 129", "dst": "黑沙发型 00型 129\\n"}
+{"src": "黑沙发型 00型 130", "dst": "黑沙发型 00型 130\\n"}
+{"src": "黑沙发型 00型 131", "dst": "黑沙发型 00型 131\\n"}
+{"src": "黑沙发型 00型 132", "dst": "黑沙发型 00型 132\\n"}
+{"src": "黑沙发型 00型 133", "dst": "黑沙发型 00型 133\\n"}
+{"src": "黑沙发型 00型 134", "dst": "黑沙发型 00型 134\\n"}
+{"src": "黑沙发型 00型 135", "dst": "黑沙发型 00型 135\\n"}
+{"src": "黑沙发型 00型 136", "dst": "黑沙发型 00型 136\\n"}
+{"src": "黑沙发型 00型 137", "dst": "黑沙发型 00型 137\\n"}
+{"src": "黑沙发型 00型 138", "dst": "黑沙发型 00型 138\\n"}
+{"src": "黑沙发型 00型 139", "dst": "黑沙发型 00型 139\\n"}
+{"src": "黑沙发型 00型 140", "dst": "黑沙发型 00型 140\\n"}
+{"src": "黑沙发型 00型 141", "dst": "黑沙发型 00型 141\\n"}
+{"src": "黑沙发型 00型 142", "dst": "黑沙发型 00型 142\\n"}
+{"src": "黑沙发型 00型 143", "dst": "黑沙发型 00型 143\\n"}
+{"src": "黑沙发型 00型 144", "dst": "黑沙发型 00型 144\\n"}
+{"src": "黑沙发型 00型 145", "dst": "黑沙发型 00型 145\\n"}
+{"src": "黑沙发型 00型 146", "dst": "黑沙发型 00型 146\\n"}
+{"src": "黑沙发型 00型 147", "dst": "黑沙发型 00型 147\\n"}
+{"src": "黑沙发型 00型 148", "dst": "黑沙发型 00型 148\\n"}
+{"src": "黑沙发型 00型 149", "dst": "黑沙发型 00型 149\\n"}
+{"src": "黑沙发型 00型 150", "dst": "黑沙发型 00型 150\\n"}
+{"src": "黑沙发型 00型 151", "dst": "黑沙发型 00型 151\\n"}
+{"src": "黑沙发型 00型 152", "dst": "黑沙发型 00型 152\\n"}
+{"src": "黑沙发型 00型 153", "dst": "黑沙发型 00型 153\\n"}
+{"src": "黑沙发型 00型 154", "dst": "黑沙发型 00型 154\\n"}
+{"src": "黑沙发型 00型 155", "dst": "黑沙发型 00型 155\\n"}
+{"src": "黑沙发型 00型 156", "dst": "黑沙发型 00型 156\\n"}
+{"src": "黑沙发型 00型 157", "dst": "黑沙发型 00型 157\\n"}
+{"src": "黑沙发型 00型 158", "dst": "黑沙发型 00型 158\\n"}
+{"src": "黑沙发型 00型 159", "dst": "黑沙发型 00型 159\\n"}
+{"src": "黑沙发型 00型 160", "dst": "黑沙发型 00型 160\\n"}
+{"src": "黑沙发型 00型 161", "dst": "黑沙发型 00型 161\\n"}
+{"src": "黑沙发型 00型 162", "dst": "黑沙发型 00型 162\\n"}
+{"src": "黑沙发型 00型 163", "dst": "黑沙发型 00型 163\\n"}
+{"src": "黑沙发型 00型 164", "dst": "黑沙发型 00型 164\\n"}
+{"src": "[DD] PonyGirl Boots Leather BlackRed", "dst": "[DD] 小马女孩靴子 革料 黑红"}
+{"src": "[DD] PonyGirl Mittens Hoofs Leather BlackRed", "dst": "[DD] 小马女孩手套 马蹄 革料 黑红"}
+{"src": "[DD] PonyGirl Hood Latex BlackRed", "dst": "[DD] 小马女孩头罩 橡胶 黑红"}
+{"src": "A PonyGirl Latex Hood with Horse themed Ears", "dst": "一款带有马主题耳朵的小马女孩橡胶头罩。"}
+{"src": "[DD] PonyGirl Harness Leather BlackRed", "dst": "[DD] 小马女孩束腰 革料 黑红"}
+{"src": "A PonyGirl Leather Harness, with easy accessible intimate parts.", "dst": "一款小马女孩皮革束腰，便于接触敏感部位。"}
+{"src": "[DD] PonyGirl Bridle Gag Leather BlackRed", "dst": "[DD] 小马女孩缰绳/口塞 革料 黑红"}
+{"src": "A PonyGirl Bridle/Gag that force the mouth open, which also can be used to humiliate a subject in public.", "dst": "一款小马女孩缰绳/口塞，可强迫张开嘴巴，也可在公众场合羞辱受缚者。"}
+{"src": "[DD] PonyGirl Boots Leather BrownCopper", "dst": "[DD] 小马女孩靴子 革料 棕铜"}
+{"src": "[DD] PonyGirl Bridle Gag Leather BrownCopper", "dst": "[DD] 小马女孩缰绳/口塞 革料 棕铜"}
+{"src": "[DD] PonyGirl Harness Leather BrownCopper", "dst": "[DD] 小马女孩束腰 革料 棕铜"}
+{"src": "[DD] PonyGirl Hood Latex BrownCopper", "dst": "[DD] 小马女孩头罩 橡胶 棕铜"}
+{"src": "[DD] PonyGirl Mittens Hoofs Leather BrownCopper", "dst": "[DD] 小马女孩手套 马蹄 革料 棕铜"}
+{"src": "[DD] PonyGirl Boots Leather PurplePink", "dst": "[DD] 小马女孩靴子 革料 紫粉"}
+{"src": "[DD] PonyGirl Bridle Gag Leather PurplePink", "dst": "[DD] 小马女孩缰绳/口塞 革料 紫粉"}
+{"src": "[DD] PonyGirl Harness Leather PurplePink", "dst": "[DD] 小马女孩束腰 革料 紫粉"}
+{"src": "[DD] PonyGirl Hood Latex PurplePink", "dst": "[DD] 小马女孩头罩 橡胶 紫粉"}
+{"src": "[DD] PonyGirl Mittens Hoofs Leather PurplePink", "dst": "[DD] 小马女孩手套 马蹄 革料 紫粉"}
+{"src": "[DD] PonyGirl Boots Leather RedBlack", "dst": "[DD] 小马女孩靴子 革料 红黑"}
+{"src": "[DD] PonyGirl Bridle Gag Leather RedBlack", "dst": "[DD] 小马女孩缰绳/口塞 革料 红黑"}
+{"src": "[DD] PonyGirl Harness Leather RedBlack", "dst": "[DD] 小马女孩束腰 革料 红黑"}
+{"src": "[DD] PonyGirl Hood Latex RedBlack", "dst": "[DD] 小马女孩头罩 橡胶 红黑"}
+{"src": "[DD] PonyGirl Boots Leather WhiteBlack", "dst": "[DD] 小马靴 革白黑"}
+{"src": "[DD] PonyGirl Bridle Gag Leather WhiteBlack", "dst": "[DD] 小马嚼环口塞 革白黑"}
+{"src": "[DD] PonyGirl Harness Leather WhiteBlack", "dst": "[DD] 小马束腰 革白黑"}
+{"src": "[DD] PonyGirl Hood Latex WhiteBlack", "dst": "[DD] 小马头罩 橡胶白黑"}
+{"src": "[DD] Slave Harness Chastity Dibella (Silver)", "dst": "[DD] 奴隶束腰贞操迪贝拉（银色）"}
+{"src": "[DD] Slave Harness Chastity Chromed (Golden)", "dst": "[DD] 奴隶束腰贞操铬制（金色）"}
+{"src": "Seems to be a Harness made of solid and heavy metal plates for slaves and blocks acess to private parts, it does some armor protection, seems to use three padlocks to prevent the user from removing it.", "dst": "看起来是为奴隶设计的由坚固厚重金属板制成的束腰，会阻止对私密部位的接触，提供一些盔甲般的保护，似乎使用三把挂锁来防止使用者移除。"}
+{"src": "[DD] Slave Harness Chastity Chromed (Silver)", "dst": "[DD] 奴隶束腰贞操铬制（银色）"}
+{"src": "[DD] Slave Harness Chastity Chromed (Gold Plated)", "dst": "[DD] 奴隶束腰贞操铬制（镀金）"}
+{"src": "[DD] Slave Harness Chastity Chromed (Copper Plated)", "dst": "[DD] 奴隶束腰贞操铬制（镀铜）"}
+{"src": "[DD] Slave Harness Chastity Dibella (Gold)", "dst": "[DD] 奴隶束腰贞操迪贝拉（金色）"}
+{"src": "[DD] Slave Harness Chastity Dibella (Copper)", "dst": "[DD] 奴隶束腰贞操迪贝拉（铜色）"}
+{"src": "[DD] Slave Harness Chastity Dibella (Sacrificial Vessel)", "dst": "[DD] 奴隶束腰贞操迪贝拉（祭品容器）"}
+{"src": "魅魔内衣 上衣", "dst": "魅魔内衣 上衣\\n1. 魅魔内衣 尾巴\\n2. 魅魔内衣 长袜\\n3. 魅魔内衣 袖子\\n4. 魅魔内衣 裙子\\n5. 魅魔内衣 鞋子\\n6. 魅魔内衣 内裤\\n7. 魅魔内衣 头带\\n8. 魅魔内衣 粉色上衣\\n9. 魅魔内衣 粉色尾巴\\n10. 魅魔内衣 粉色长袜\\n11. 魅魔内衣 粉色袖子\\n12. 魅魔内衣 粉色裙子\\n13. 魅魔内衣 粉色鞋子\\n14. 魅魔内衣 粉色内裤\\n15. 魅魔内衣 粉色头带\\n16. 魅魔内衣 白色上衣\\n17. 魅魔内衣 白色尾巴\\n18. 魅魔内衣 白色长袜\\n19. 魅魔内衣 白色袖子\\n20. 魅魔内衣 白色裙子\\n21. 魅魔内衣 白色鞋子\\n22. 魅魔内衣 白色内裤\\n23. 魅魔内衣 白色头带\\n24. 魅魔内衣 红色上衣"}
+{"src": "魅魔内衣 红色尾巴", "dst": "魅魔内衣 红色尾巴\\n"}
+{"src": "魅魔内衣 红色长袜", "dst": "魅魔内衣 红色长袜\\n"}
+{"src": "魅魔内衣 红色袖子", "dst": "魅魔内衣 红色袖子\\n"}
+{"src": "魅魔内衣 红色裙子", "dst": "魅魔内衣 红色裙子\\n"}
+{"src": "魅魔内衣 红色鞋子", "dst": "魅魔内衣 红色鞋子\\n"}
+{"src": "魅魔内衣 红色内裤", "dst": "魅魔内衣 红色内裤\\n"}

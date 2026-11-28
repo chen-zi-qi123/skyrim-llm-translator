@@ -1,0 +1,8 @@
+{
+  "name": "skyrim-llm-translator",
+  "version-string": "0.1.0",
+  "dependencies": [
+    "spdlog",
+    "rapidcsv"
+  ]
+}

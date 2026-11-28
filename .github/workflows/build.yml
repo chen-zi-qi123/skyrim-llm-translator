@@ -1,0 +1,64 @@
+name: build
+
+on:
+  push:
+    branches: [ main, dev ]
+    tags: [ 'v*' ]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    # windows-latest 自带 MSVC 2022 + Windows SDK，贡献者本地不用装任何编译器
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Setup MSVC
+        uses: ilammy/msvc-dev-cmd@v1
+        with:
+          arch: x64
+
+      - name: Cache vcpkg
+        uses: actions/cache@v4
+        with:
+          path: ${{ github.workspace }}/vcpkg
+          key: vcpkg-${{ runner.os }}-${{ hashFiles('vcpkg.json') }}
+          restore-keys: vcpkg-${{ runner.os }}-
+
+      - name: Bootstrap vcpkg
+        shell: pwsh
+        run: |
+          if (!(Test-Path vcpkg)) { git clone --depth 1 https://github.com/microsoft/vcpkg }
+          .\vcpkg\bootstrap-vcpkg.bat -disableMetrics
+          echo "VCPKG_ROOT=$PWD\vcpkg" >> $env:GITHUB_ENV
+
+      - name: Configure
+        shell: pwsh
+        run: cmake -B build -S . -DCMAKE_TOOLCHAIN_FILE="$env:VCPKG_ROOT/scripts/buildsystems/vcpkg.cmake" -DCMAKE_BUILD_TYPE=Release
+
+      - name: Build
+        shell: pwsh
+        run: cmake --build build --config Release --parallel
+
+      - name: Package
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path dist/SKSE/Plugins | Out-Null
+          Copy-Item build/Release/LLMTranslator.dll dist/SKSE/Plugins/
+          Copy-Item config/LLMTranslator.ini dist/SKSE/Plugins/
+          Copy-Item data/seed.sktr dist/SKSE/Plugins/ -ErrorAction SilentlyContinue
+          Compress-Archive -Path dist/* -DestinationPath LLMTranslator.zip -Force
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: LLMTranslator-${{ github.sha }}
+          path: LLMTranslator.zip
+
+      - name: Attach to release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: LLMTranslator.zip

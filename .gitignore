@@ -1,0 +1,10 @@
+build/
+out/
+extern/CommonLibSSE-NG/
+*.user
+*.sln
+*.vcxproj*
+.vs/
+**/vcpkg_installed/
+__pycache__/
+*.pyc
