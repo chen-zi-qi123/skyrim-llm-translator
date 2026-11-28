@@ -18,6 +18,7 @@
 #include <RE/T/TESWorldSpace.h>
 #include <SKSE/SKSE.h>
 
+#include "Diagnostics.h"
 #include "FormNames.h"
 #include "Guard.h"
 
@@ -61,6 +62,9 @@ namespace {
                 const std::string dst{ hit };
                 fullName->SetFullName(dst.c_str());
                 ++a_count;
+                Diagnostics::Hit();
+            } else {
+                Diagnostics::Miss(src, "form");
             }
         }
     }

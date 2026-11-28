@@ -5,6 +5,7 @@
 #include <RE/B/BSScaleformTranslator.h>
 #include <SKSE/SKSE.h>
 
+#include "Diagnostics.h"
 #include "Hook.h"
 #include "Util.h"
 
@@ -41,11 +42,13 @@ namespace {
         }
         if (auto cache = g_store->Snapshot(); cache) {
             if (auto hit = cache->Lookup(u8); !hit.empty()) {
+                Diagnostics::Hit();
                 const auto w = Utf8ToWide(hit);
                 a_info->SetResult(w.c_str());
                 return;
             }
         }
+        Diagnostics::Miss(u8, "ui");
         g_client->Submit(u8);   // 未命中：异步补译，本次显示原文
     }
 

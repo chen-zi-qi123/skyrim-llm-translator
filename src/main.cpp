@@ -3,6 +3,7 @@
 #include "Cache.h"
 #include "Client.h"
 #include "Guard.h"
+#include "Diagnostics.h"
 #include "FormNames.h"
 #include "Hook.h"
 #include "Settings.h"
@@ -53,6 +54,10 @@ SKSEPluginLoad(const SKSE::LoadInterface* a_intfc)
 		               std::string{ cfg.databasePath.begin(), cfg.databasePath.end() });
 	}
 
+	if (cfg.diagnostics) {
+		llmt::Diagnostics::Init(cfg.diagnosticsPath, cfg.diagnosticsMax);
+	}
+
 	llmt::Hook::Install(store, client, guard);
 
 	// 物品名不挂钩子：在数据就绪 / 读档 / 新游戏后直接改写表单名称
@@ -63,6 +68,10 @@ SKSEPluginLoad(const SKSE::LoadInterface* a_intfc)
 			case SKSE::MessagingInterface::kPostLoadGame:
 			case SKSE::MessagingInterface::kNewGame:
 				llmt::FormNames::TranslateAll(store, guard);
+				llmt::Diagnostics::Flush();
+				break;
+			case SKSE::MessagingInterface::kSaveGame:
+				llmt::Diagnostics::Flush();
 				break;
 			default:
 				break;

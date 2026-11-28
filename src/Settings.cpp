@@ -51,6 +51,9 @@ Settings Settings::Load()
     s.blacklistPath    = ReadStr(ini, L"General", L"BlacklistFile",
                                  "Data\\SKSE\\Plugins\\LLMTranslator\\blacklist.txt");
     s.databasePath     = L"Data\\SKSE\\Plugins\\LLMTranslator\\translations.sktr";
+    s.diagnostics      = ReadBool(ini, L"Diagnostics", L"Enabled", true);
+    s.diagnosticsMax   = static_cast<size_t>(ReadInt(ini, L"Diagnostics", L"MaxEntries", 5000));
+    s.diagnosticsPath  = L"Data\\SKSE\\Plugins\\LLMTranslator\\untranslated.tsv";
 
     s.client.targetLang  = ReadStr(ini, L"Target", L"Language", "zh-CN");
     s.client.endpoint    = ReadStr(ini, L"LLM", L"Endpoint", s.client.endpoint);

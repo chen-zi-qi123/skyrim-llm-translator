@@ -115,7 +115,18 @@ python tools/make_db.py my.jsonl data/translations.sktr --src en --dst zh-CN
 
 JSONL 可以从 `.esp/.esm/.pex` 里提取，也可以由本地 LLM 批量翻译产出（提示词与校验逻辑参考 `tools/`）。
 
-**② 用别人分享的库**
+**② 用诊断结果补齐**
+
+运行一段时间后，插件会把「遇到过但库里没有」的字符串写到：
+
+```
+Data\SKSE\Plugins\LLMTranslator\untranslated.tsv
+```
+
+格式 `来源<TAB>原文`，去重、上限 5000 条（`[Diagnostics]` 可调）。
+把它翻成 JSONL 再跑 `make_db.py`，就能补齐缺口——**这是本项目推荐的迭代方式**。
+
+**③ 用别人分享的库**
 
 社区里若有人分发 `.sktr`/`.jsonl`，直接拿来放同路径即可。
 来源可信度、授权与内容准确性由你自行判断，本项目不对第三方数据负责。
@@ -183,7 +194,7 @@ MaxInflight = 8
 - [x] **物品名：表单改名，不用钩子**（`TESFullName::SetFullName` 直接改写内存）
 - [x] GitHub Actions 自动构建
 - [ ] 书籍 / 说明：`TESDescription::GetDescription`
-- [ ] 诊断命令：导出未命中的字符串
+- [x] 诊断导出：`untranslated.tsv`（运行时未命中的串，可直接喂给自己的库）
 - [ ] 运行时学习写回磁盘（`PersistLearned`）
 - [ ] 热重载（监听 `.sktr` mtime）
 - [ ] 社区库同步（可选，opt-in）
@@ -194,7 +205,11 @@ MaxInflight = 8
 |---|---|---|
 | SkyUI / MCM / 菜单 / 提示 | 钩 `BSScaleformTranslator::Translate` | ✅ |
 | 背包 / 世界的物品名 | **不钩**：加载后遍历表单，`TESFullName::SetFullName` 直接改名 | ✅ |
-| 书籍正文 / 物品说明 | `TESDescription::GetDescription` | ⬜ |
+| 书籍正文 / 物品说明 | **不做运行时改写**（见下），由离线管线处理 | ⬜ |
+
+**为什么书籍正文不做运行时翻译**：`TESDescription` 内部存的是 `BGSLocalizedStringDL`，
+只有 **4 字节的文件内偏移**，不是字符串指针。要在运行期替换只能 hook `GetDescription`，
+风险高收益低——这类长文本用 `tools/` 的离线管线（改 esp）更稳。
 
 **为什么物品名不用钩子**：`TESForm` 的各个子类都继承 `TESFullName`，
 只要在 `kDataLoaded` / `kPostLoadGame` / `kNewGame` 时遍历 `TESDataHandler` 的表单数组，
