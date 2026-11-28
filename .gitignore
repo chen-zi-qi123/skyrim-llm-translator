@@ -14,3 +14,6 @@ __pycache__/
 
 # 翻译库由使用者自行生成，不随仓库分发
 data/
+build-static/
+build-test/
+b*.log

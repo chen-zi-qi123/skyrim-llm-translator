@@ -14,12 +14,12 @@
 #include <RE/A/AlchemyItem.h>
 #include <RE/I/IngredientItem.h>
 #include <RE/S/SpellItem.h>
-#include <RE/T/TESObjectCELL.h>
-#include <RE/T/TESWorldSpace.h>
 #include <SKSE/SKSE.h>
 
 #include "Diagnostics.h"
+#include "Learned.h"
 #include "FormNames.h"
+#include "core/TextUtil.h"
 #include "Guard.h"
 
 namespace llmt {
@@ -54,7 +54,12 @@ namespace {
             if (!name || !*name) {
                 continue;
             }
-            const std::string_view src{ name };
+            const std::string_view src{ core::TrimView(name) };
+            // 只处理纯 ASCII 的原文：本地化插件解析出来的名称是非 ASCII，
+            // 对其调用 SetFullName 会破坏内部的字符串 ID，必须跳过。
+            if (!core::IsAscii(src)) {
+                continue;
+            }
             if (g_guard && !g_guard->Translatable(src)) {
                 continue;
             }
@@ -63,7 +68,17 @@ namespace {
                 fullName->SetFullName(dst.c_str());
                 ++a_count;
                 Diagnostics::Hit();
+                if (a_count <= 50) {   // 只记录前 50 条，便于核对而不刷日志
+                    SKSE::log::info("[formnames] \"{}\" -> \"{}\"", src, dst);
+                }
             } else {
+                std::string learned;
+                if (Learned::Enabled() && Learned::Find(src, learned)) {
+                    fullName->SetFullName(learned.c_str());
+                    ++a_count;
+                    Diagnostics::Hit();
+                    continue;
+                }
                 Diagnostics::Miss(src, "form");
             }
         }
@@ -92,8 +107,6 @@ void FormNames::TranslateAll(CacheStore& a_store, const Guard& a_guard)
     TranslateArray<RE::AlchemyItem>(dh, a_store, count);
     TranslateArray<RE::IngredientItem>(dh, a_store, count);
     TranslateArray<RE::SpellItem>(dh, a_store, count);
-    TranslateArray<RE::TESObjectCELL>(dh, a_store, count);
-    TranslateArray<RE::TESWorldSpace>(dh, a_store, count);
 
     g_lastCount = count;
     SKSE::log::info("[formnames] renamed {} forms", count);

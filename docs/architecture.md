@@ -1,0 +1,226 @@
+# 架构与设计决策
+
+记录为什么这么设计，以及**哪些坑是踩过才知道的**。
+
+---
+
+## 1. 为什么记录级文本不该自己改内存
+
+最初的做法是：遍历 `TESDataHandler` 的表单数组，把英文名替换成中文。
+
+```cpp
+const char* name = fullName->GetFullName();   // "Black Leather Harness"
+fullName->SetFullName("黑色皮革束身带");
+```
+
+局部可行，但有三个硬伤：
+
+### ① 本地化插件存的是字符串 ID，不是指针
+
+`TESFullName` 的成员是 `BSFixedString fullName`。对**非本地化**插件，它是指向插件文件内
+字符串的指针；对**本地化**插件（`Skyrim.esm`、`Dawnguard.esm`、多数官方 CC），
+它存的是一个 4 字节的**字符串 ID**，`GetFullName()` 由引擎查字符串表解析。
+
+在这种情况下调用 `SetFullName`，等于把指针写进 ID 字段——存档序列化时会读到垃圾。
+
+> 实测表现：原版物品（开锁器、铁剑）在中文整合包里本来就是中文，说明它们走的正是
+> 本地化路径。要绕过就得加一堆「是不是 ASCII」「是不是主文件」的判断，越补越脆。
+
+### ② 按字符串匹配会串味
+
+`"Iron Clamps (Nipples)"` 和别的记录里同名串会被当成同一条；
+反过来，同一记录里 `FULL` 和 `DESC` 的同名文本也无法区分。
+
+### ③ 社区已有标准实现
+
+中文模组圈用 **Dynamic String Distributor (DSD)** 做记录级文本替换，按
+
+```
+form_id  = "05000802|ccafdsse001-dwesanctuary.esm"
+type     = "ARMO FULL" / "NPC_ FULL" / "RACE DESC" / "MESG ITXT" / "GMST DATA"
+```
+
+精确定位到「哪个插件的哪条记录的哪个子记录」。一个整合包里就有 78 个配置文件、8171 条，
+覆盖 `NPC_ FULL`(3241)、`CELL FULL`(1094)、`LCTN FULL`(852)、`BPTD BPTN`(53) 等。
+
+**结论：记录级交给 DSD，我们只负责生成它的 JSON。**
+
+---
+
+## 2. 子记录签名有歧义（导致过一次真崩溃）
+
+```
+RNAM  INFO  → 对话文本
+      NPC_  → 种族 FormID（4 字节二进制）
+NNAM  MESG  → 按钮文本
+      其它  → 多为二进制
+```
+
+早期提取器只判断子记录签名，不看所属记录类型，于是：
+
+```
+NPC 0x0A4BA5（SD+ 的强盗掠夺者）
+  RNAM 原值 47 37 01 00  →  0x00013747 OrcRace ✓
+  被翻成   25 73 00      →  无效种族，指针解析为 0
+```
+
+游戏生成该 NPC 时在 `SkyrimSE.exe+03BB50A` 解引用空指针崩溃。
+
+修复：提取与写回都按 `(记录类型, 子记录)` 白名单。
+
+```python
+TEXT_SUBS = {
+    b"FULL": None,                    # 绝大多数记录的 FULL 都是名字
+    b"DESC": {b"BOOK", b"MESG", b"RACE", ...},
+    b"ITXT": {b"MESG"},
+    b"NNAM": {b"MESG"},
+    b"RNAM": {b"INFO"},               # 只翻对话，绝不碰种族
+}
+```
+
+修复后全库审计 122 个已汉化插件：二进制字段与原始零差异。
+
+---
+
+## 3. 界面文本为什么要钩子
+
+`BSScaleformTranslator::Translate` 是 SkyUI / MCM / 菜单文本的统一入口：
+
+```cpp
+void HookedTranslate(RE::GFxTranslator* a_this, TranslateInfo* a_info)
+{
+    original(a_this, a_info);        // ① 先让原版处理 $KEY 翻译文件
+    if (已翻译) return;               // ② 原版翻过了就不动
+    if (!guard.Translatable(key)) return;
+    if (命中 .sktr) a_info->SetResult(译文);
+    else client.Submit(key);          // ③ 未命中 → 异步补译
+}
+```
+
+**先调原版**是关键：这样和任何现有的 `Interface\Translations` 汉化都不冲突，
+我们只补原版没翻的部分。
+
+---
+
+## 4. 异步补译的时机
+
+```
+渲染线程：查表 → 未命中 → 入队 + 返回原文（绝不阻塞，HTTP 是 100~600 ms）
+工作线程：出队 → POST → 结果写 learned.tsv + 内存表
+下次打开菜单：命中内存表，直接显示中文
+```
+
+`Translate` 在菜单打开期间每帧都被调用，所以内存表更新后**同一帧或下一帧**就能显示，
+不需要重启。真正需要重启的只有磁盘部分（`learned.tsv` 在启动时加载）。
+
+---
+
+## 5. 配置解析的两个坑
+
+### `GetPrivateProfileIntW` 不认 `true`
+
+```c
+GetPrivateProfileIntW(L"General", L"Enabled", ...)   // "true" → 0
+```
+
+配置文件写着 `Enabled = true`，读出来是 0，插件静默不工作。
+现在布尔值一律按字符串读，再自己判断 `true/1/yes/on`。
+
+### 相对路径的基准不是游戏根目录
+
+ini 里写 `SKSE\Plugins\LLMTranslator\translations.sktr`，直接传给 `CreateFileW`
+会相对**游戏根目录**解析，而文件在 `Data\` 下。现在所有 ini 路径统一走
+`ResolveDataPath()`：相对路径补 `Data\` 前缀，绝对路径原样。
+
+这两条都有单元测试（`tests/selftest.cpp` 第 1、2 组）。
+
+---
+
+## 6. 为什么静态链接
+
+第一版动态链接 `spdlog.dll` / `fmt.dll`，结果：
+
+```
+plugin LLMTranslator.dll (00000000 00000000) no version data 0 (handle 0)
+```
+
+`handle 0` = `LoadLibrary` 失败。而且即使依赖齐全，多个 mod 带不同版本的
+`spdlog.dll` 也会互相覆盖。
+
+现在用 `x64-windows-static` + 静态 CRT，依赖只剩系统 DLL
+（`WINHTTP` `KERNEL32` `ole32` `VERSION` `USER32` `SHELL32`）。
+
+---
+
+## 7. SKSE 插件必须有版本信息
+
+```
+plugin LLMTranslator.dll (00000000 00000000) no version data 0 (handle 0)
+```
+
+同一个 `handle 0`，另一个原因：**没有导出 `SKSEPlugin_Version`**。
+SKSE 2.2+ 在 `SKSEPlugin_Load` 之前会读取插件声明的兼容版本，读不到就直接拒绝加载，
+连日志文件都不会创建。
+
+CommonLibSSE-NG 用宏解决：
+
+```cpp
+SKSEPluginInfo(
+    .Version = { 1, 0, 0, 0 },
+    .Name = "LLMTranslator",
+    .Author = "...",
+    .RuntimeCompatibility = SKSE::VersionIndependence::AddressLibrary);
+```
+
+---
+
+## 8. 头文件顺序：CLSSE 必须先于 Windows.h
+
+`<Windows.h>` 定义了 `MAX_PATH`（260）、`MEM_RELEASE`（0x8000）等宏，
+会把 CLSSE 的 `REX::W32::MAX_PATH` 展开成 `REX::W32::260`，报
+`C2589: "常数": "::" 右边的非法标记`。
+
+约定：
+
+```cpp
+#include "SKSE/Impl/PCH.h"
+#include <RE/B/BSScaleformTranslator.h>   // CLSSE 先
+#include <SKSE/SKSE.h>
+#include "Util.h"                          // 内含 <Windows.h>，放最后
+```
+
+另外要全局定义 `NOMINMAX` / `WIN32_LEAN_AND_MEAN`，否则 `min`/`max` 宏会撞 `std::min`。
+
+---
+
+## 9. 线程与 UI
+
+`RE::DebugNotification` 只能在主线程调用。工作线程的失败通知、插件加载阶段的配置错误
+都不能直接弹——所以 `Notify` 只做入队，由主线程的 `Pump()`（消息回调 + 每帧钩子）统一播。
+
+同时有去重与配额（同一条一次、每局最多 10 条），避免刷屏。
+
+---
+
+## 10. 数据质量比代码更容易出问题
+
+实测中发现的坏数据：
+
+```
+"Iron Clamps (Nipples)"    → "铁制口塞（梨形）"        误译（clamps=夹具）
+"Rusty Iron Chain Harness" → "锈铁锁身带\n1. 羞耻面具..." 长描述错配到短名字
+"White Leather Armbinder"  → "白色皮革臂缚\n"            \n 转义未还原
+```
+
+原因：批量翻译时按编号回填，模型一旦多行输出，编号就会错位。
+
+现在的校验规则：
+
+```
+原文 ≤ 40 字节时：译文长度不得超过原文 2.5 倍 + 8
+译文含 1. 2. 列表特征 → 丢弃
+译文残留 \n 转义 → 还原或丢弃
+译文无中文 / 半翻译（含小写英文单词）→ 丢弃
+```
+
+这些规则本身也该有测试——列在路线图里。

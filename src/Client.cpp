@@ -1,5 +1,6 @@
 #include "SKSE/Impl/PCH.h"
 #include "Client.h"
+#include "Notify.h"
 
 #include <SKSE/SKSE.h>
 #include <Windows.h>
@@ -129,11 +130,20 @@ void Client::WorkerLoop()
         }
 
         std::string out;
+        bool ok = false;
         for (int attempt = 0; attempt <= cfg_.maxRetries; ++attempt) {
             if (Post(job, out)) {
+                ok = true;
                 break;
             }
             ::Sleep(200 * (attempt + 1));
+        }
+        if (!ok) {
+            // 只播报一次，避免每个未命中串都弹一条
+            static std::atomic<bool> notified{ false };
+            if (!notified.exchange(true)) {
+                Notify::Error("无法连接 LLM 服务（" + cfg_.endpoint + "），本次仅显示原文");
+            }
         }
         if (!out.empty()) {
             cb_(job, out);

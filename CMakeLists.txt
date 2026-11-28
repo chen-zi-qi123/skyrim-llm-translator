@@ -10,6 +10,10 @@ endif()
 
 project(LLMTranslator LANGUAGES CXX)
 
+# SKSE 插件必须自包含：静态链接 CRT 与依赖库，
+# 否则别的 mod 带的 spdlog.dll / fmt.dll 会造成版本冲突或直接加载失败
+set(CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreaded$<$<CONFIG:Debug>:Debug>" CACHE STRING "" FORCE)
+
 # CLSSE-NG 自己会拒绝构建测试；插件项目不需要 Catch2
 set(BUILD_TESTS OFF CACHE BOOL "" FORCE)
 set(ENABLE_SKYRIM_VR OFF CACHE BOOL "" FORCE)   # 只做 SE/AE 时关掉，省一半编译
@@ -32,6 +36,8 @@ add_library(LLMTranslator SHARED
     src/Hook.cpp
     src/FormNames.cpp
     src/Diagnostics.cpp
+    src/Learned.cpp
+    src/Notify.cpp
     src/Cache.cpp
     src/Client.cpp
     src/Guard.cpp

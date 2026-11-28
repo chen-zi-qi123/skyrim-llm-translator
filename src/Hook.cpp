@@ -6,8 +6,13 @@
 #include <SKSE/SKSE.h>
 
 #include "Diagnostics.h"
+#include "Notify.h"
+#include "Learned.h"
 #include "Hook.h"
 #include "Util.h"
+
+#include <psapi.h>
+#pragma comment(lib, "psapi.lib")
 
 namespace llmt {
 
@@ -22,6 +27,7 @@ namespace {
     // 前置声明：原版 Translate 是成员函数，实际签名在 vtable 里就是 (this, info)
     void HookedTranslate(RE::GFxTranslator* a_this, RE::GFxTranslator::TranslateInfo* a_info)
     {
+        Notify::Pump();      // 主线程：把工作线程排队的提示播出来
         // 1) 先让原版跑：$KEY 翻译文件、术语表等照常生效
         g_original(a_this, a_info);
         if (!a_info || !g_store || !g_client || !g_guard) {
@@ -48,6 +54,14 @@ namespace {
                 return;
             }
         }
+        // 上一次运行学到的
+        std::string learned;
+        if (Learned::Enabled() && Learned::Find(u8, learned)) {
+            Diagnostics::Hit();
+            const auto w = Utf8ToWide(learned);
+            a_info->SetResult(w.c_str());
+            return;
+        }
         Diagnostics::Miss(u8, "ui");
         g_client->Submit(u8);   // 未命中：异步补译，本次显示原文
     }
@@ -59,6 +73,20 @@ namespace {
         void*  target  = entries[2];          // GFxTranslator::Translate 的槽位
         if (!target) {
             return false;
+        }
+        // 合理性校验：目标必须在主模块（SkyrimSE.exe）的地址范围内，
+        // 否则说明 vtable 槽位假设错了，宁可不挂钩子也不要乱改内存。
+        {
+            ::MODULEINFO mi{};
+            if (::GetModuleInformation(::GetCurrentProcess(), ::GetModuleHandleW(nullptr), &mi, sizeof(mi))) {
+                const auto addr = reinterpret_cast<std::uintptr_t>(target);
+                const auto lo   = reinterpret_cast<std::uintptr_t>(mi.lpBaseOfDll);
+                const auto hi   = lo + mi.SizeOfImage;
+                if (addr < lo || addr >= hi) {
+                    SKSE::log::error("[hook] vtable[2] (0x{:X}) is outside main module, aborting", addr);
+                    return false;
+                }
+            }
         }
         g_original = reinterpret_cast<TranslateFn>(target);
 
