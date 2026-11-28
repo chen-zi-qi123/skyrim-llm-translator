@@ -15,7 +15,7 @@ token 来源（按优先级，都不会被提交）:
 预检项:
     1. 待提交/未跟踪文件概览
     2. 密钥扫描（PAT / AWS / 私钥 / passwd 赋值）
-    3. 大文件检查（> 5 MB，允许 data/ 下的翻译库）
+    3. 大文件检查（> 5 MB）
     4. .gitignore 是否覆盖产物目录
     5. 是否误把 build/ vcpkg_installed/ extern/ 加进来
     6. （--build）本地 CMake 构建
@@ -40,7 +40,7 @@ SECRET_PATTERNS = {
 }
 
 MAX_SIZE = 5 * 1024 * 1024
-SIZE_EXEMPT = ("data/",)          # 翻译库允许较大
+SIZE_EXEMPT = ()              # 仓库不含翻译数据，无需豁免
 MUST_IGNORE = ("build/", "vcpkg_installed/", "extern/CommonLibSSE-NG/", "__pycache__/")
 FORBIDDEN_TRACKED = ("build/", "vcpkg_installed/", "extern/CommonLibSSE-NG/")
 
