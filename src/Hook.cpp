@@ -23,11 +23,11 @@ namespace {
     CacheStore*       g_store    = nullptr;
     Client*           g_client   = nullptr;
     const Guard*      g_guard    = nullptr;
+    int               g_logged   = 0;      // 只记录前 40 次，避免刷屏
 
     // 前置声明：原版 Translate 是成员函数，实际签名在 vtable 里就是 (this, info)
     void HookedTranslate(RE::GFxTranslator* a_this, RE::GFxTranslator::TranslateInfo* a_info)
     {
-        Notify::Pump();      // 主线程：把工作线程排队的提示播出来
         // 1) 先让原版跑：$KEY 翻译文件、术语表等照常生效
         g_original(a_this, a_info);
         if (!a_info || !g_store || !g_client || !g_guard) {
@@ -50,6 +50,10 @@ namespace {
             if (auto hit = cache->Lookup(u8); !hit.empty()) {
                 Diagnostics::Hit();
                 const auto w = Utf8ToWide(hit);
+                if (g_logged < 40) {
+                    ++g_logged;
+                    SKSE::log::info("[tr] hit \"{}\" -> \"{}\" ({} wchar)", u8, hit, w.size());
+                }
                 a_info->SetResult(w.c_str());
                 return;
             }
@@ -61,6 +65,10 @@ namespace {
             const auto w = Utf8ToWide(learned);
             a_info->SetResult(w.c_str());
             return;
+        }
+        if (g_logged < 40) {
+            ++g_logged;
+            SKSE::log::info("[tr] miss \"{}\"", u8);
         }
         Diagnostics::Miss(u8, "ui");
         g_client->Submit(u8);   // 未命中：异步补译，本次显示原文

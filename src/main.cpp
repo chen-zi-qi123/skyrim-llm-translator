@@ -52,6 +52,13 @@ namespace
 		case SKSE::MessagingInterface::kPostLoadGame:
 		case SKSE::MessagingInterface::kNewGame:
 			llmt::Notify::Pump();
+			if (g_rt.client) {
+				static bool probed = false;
+				if (!probed) {
+					probed = true;
+					g_rt.client->Probe();
+				}
+			}
 			if (g_rt.cfg.enableFormRename && g_rt.store && g_rt.guard) {
 				llmt::FormNames::TranslateAll(*g_rt.store, *g_rt.guard);
 			}

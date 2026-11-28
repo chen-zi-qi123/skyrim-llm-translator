@@ -81,8 +81,30 @@ namespace {
     }
 }
 
+namespace {
+    // 接受三种写法，统一补成完整的 chat/completions 地址：
+    //   https://host:port/v1                      → .../v1/chat/completions
+    //   https://host:port                         → .../v1/chat/completions
+    //   https://host:port/v1/chat/completions     → 原样
+    std::string NormalizeEndpoint(std::string a_url)
+    {
+        while (!a_url.empty() && a_url.back() == '/') {
+            a_url.pop_back();
+        }
+        if (a_url.ends_with("/chat/completions")) {
+            return a_url;
+        }
+        if (a_url.ends_with("/v1")) {
+            return a_url + "/chat/completions";
+        }
+        return a_url + "/v1/chat/completions";
+    }
+}
+
 Client::Client(ClientConfig a_cfg, Callback a_cb) : cfg_(std::move(a_cfg)), cb_(std::move(a_cb))
 {
+    cfg_.endpoint = NormalizeEndpoint(cfg_.endpoint);
+    SKSE::log::info("[client] endpoint -> {}", cfg_.endpoint);
     workers_.reserve(cfg_.workers);
     for (int i = 0; i < cfg_.workers; ++i) {
         workers_.emplace_back([this] { WorkerLoop(); });
@@ -98,6 +120,20 @@ Client::~Client()
             t.join();
         }
     }
+}
+
+void Client::Probe()
+{
+    std::thread([this] {
+        std::string out;
+        if (Post("ping", out)) {
+            Notify::Show("LLMTranslator: LLM 服务连通（" + cfg_.model + "）");
+            SKSE::log::info("[client] probe ok, reply: {}", out.substr(0, 40));
+        } else {
+            Notify::Error("无法连接 LLM 服务（" + cfg_.endpoint + "）");
+            SKSE::log::error("[client] probe failed");
+        }
+    }).detach();
 }
 
 void Client::Submit(const std::string& a_source)

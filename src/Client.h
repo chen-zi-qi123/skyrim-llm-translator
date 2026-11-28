@@ -35,6 +35,11 @@ public:
     void Submit(const std::string& source);
 
     void SetEnabled(bool on) { enabled_.store(on); }
+
+    // 启动时探一次连通性（异步）：让用户立刻知道 LLM 配没配对
+    void Probe();
+
+    [[nodiscard]] std::string Endpoint() const { return cfg_.endpoint; }
     bool Enabled() const { return enabled_.load(); }
 
 private:

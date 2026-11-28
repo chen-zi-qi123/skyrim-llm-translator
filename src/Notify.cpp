@@ -3,6 +3,7 @@
 
 #include <RE/M/Misc.h>
 #include <SKSE/SKSE.h>
+#include <SKSE/Interfaces.h>
 #include <deque>
 #include <mutex>
 #include <set>
@@ -39,12 +40,23 @@ size_t Notify::Pending()
     return g_pending.size();
 }
 
+namespace {
+    // 通过 SKSE 的任务队列，在「主线程两次帧之间」执行，避免在 Translate 里重入
+    void SchedulePump()
+    {
+        if (auto* tasks = SKSE::GetTaskInterface()) {
+            tasks->AddTask([] { Notify::Pump(); });
+        }
+    }
+}
+
 void Notify::Show(std::string_view a_text)
 {
     if (a_text.empty()) {
         return;
     }
-    std::scoped_lock l{ g_mtx };
+    {
+        std::scoped_lock l{ g_mtx };
     if (g_count + g_pending.size() >= g_max) {
         return;
     }
@@ -52,6 +64,8 @@ void Notify::Show(std::string_view a_text)
         return;                              // 同一条只入队一次
     }
     g_pending.emplace_back(a_text);
+    }                                        // 释放锁后再排队
+    SchedulePump();
 }
 
 void Notify::Error(std::string_view a_text)
