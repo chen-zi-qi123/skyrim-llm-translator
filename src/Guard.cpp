@@ -43,6 +43,10 @@ bool Guard::Translatable(std::string_view s) const
     if (blacklist_.contains(std::string(s))) {
         return false;
     }
+    // 含真实换行的多是列表预览/长提示，机器翻译意义不大且容易出错
+    if (s.find('\n') != std::string_view::npos || s.find('\r') != std::string_view::npos) {
+        return false;
+    }
     // 必须含空格：排除 AddHeaderOption / SetText / DDS 路径这类标识符
     if (s.find(' ') == std::string_view::npos) {
         return false;

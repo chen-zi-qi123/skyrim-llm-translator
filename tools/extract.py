@@ -33,12 +33,39 @@ TEXT_SUBS = {
     b"BPTN": {b"BPTD"},
 }
 
+# 这些子记录在任何记录里都是纯文本，可按内容判定（覆盖 STAT/MSTT/TREE 等）
+CONTENT_SUBS = {b"FULL", b"DESC", b"ITXT", b"CNAM", b"NAM1"}
+
 NAME_RECORDS = {
     b"ARMO", b"WEAP", b"BOOK", b"MISC", b"CONT", b"ACTI", b"FLOR", b"FURN",
     b"LIGH", b"AMMO", b"ALCH", b"INGR", b"SLGM", b"SPEL", b"NPC_", b"RACE",
     b"CELL", b"WRLD", b"KYWD", b"MGEF", b"FACT", b"QUST", b"DOOR", b"CLAS",
     b"LCTN", b"FLST", b"SCRL", b"ENCH", b"PROJ", b"EXPL", b"INFO",
 }
+
+
+def looks_text(raw: bytes) -> bool:
+    """按内容判断：是不是可读文本。
+
+    比按记录类型白名单更通用 —— MODEX 的实现也是先取 FULL/DESC 再按内容展示。
+    要求：去掉结尾 \0 后非空，且所有字节是可打印 ASCII 或合法 UTF-8 多字节序列。
+    """
+    if not raw:
+        return False
+    try:
+        s = raw.decode("utf-8")
+    except UnicodeDecodeError:
+        return False
+    s = s.split("\x00")[0].strip()      # 去掉结尾 NUL 再判断
+    if len(s) < 2:
+        return False
+    for ch in s:
+        o = ord(ch)
+        if o < 0x20 and ch not in "\t\n":
+            return False
+        if 0x7F <= o <= 0x9F:
+            return False
+    return True
 
 
 def is_text_sub(rec_sig: bytes, sub_sig: bytes) -> bool:
@@ -90,7 +117,17 @@ def extract(plugin_path):
             j += 6
             if j + ln > len(body):
                 break
-            if is_text_sub(sig, ss):
+            # 有二进制歧义的子记录（RNAM/NNAM）仍按类型白名单；
+            # 其余（FULL/DESC/ITXT/CNAM/NAM1/DATA/BPTN）按内容判定，
+            # 这样 STAT/MSTT/TREE 等未列入白名单的记录类型也能覆盖。
+            # 只有「一定是纯文本」的子记录才按内容判定；DATA/BPTN/RNAM/NNAM
+            # 在部分记录里是二进制/FormID，必须继续走类型白名单（历史上把
+            # NPC 的 RNAM 种族 FormID 当文本翻成 %s，直接崩游戏）
+            if ss in CONTENT_SUBS:
+                accept = looks_text(body[j:j+ln])
+            else:
+                accept = is_text_sub(sig, ss)
+            if accept:
                 raw = body[j:j+ln].split(b"\x00")[0]
                 try:
                     text = raw.decode("utf-8")
