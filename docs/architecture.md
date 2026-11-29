@@ -105,7 +105,11 @@ void HookedTranslate(RE::GFxTranslator* a_this, TranslateInfo* a_info)
 ## 4. 异步补译的时机
 
 ```
-渲染线程：查表 → 未命中 → 入队 + 返回原文（绝不阻塞，HTTP 是 100~600 ms）
+渲染线程：查表 → 未命中 → 入队 + 返回原文（只做查表和入队，不等网络）
+
+实测单次请求耗时（同一台机器、同一条 UI 文本）：
+  本地 llama.cpp Qwen3-8B   约 0.1 ~ 0.6 s
+  云端 deepseek 类模型      约 2 ~ 4 s
 工作线程：出队 → POST → 结果写 learned.tsv + 内存表
 下次打开菜单：命中内存表，直接显示中文
 ```
