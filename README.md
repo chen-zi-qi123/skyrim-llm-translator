@@ -43,11 +43,23 @@ Skyrim 的文本分成两种，处理方式完全不同：
 
 | 工具 | 作用 |
 |---|---|
-| `tools/make_dsd.py` | 从插件 + 翻译表 → **DSD 配置**（记录级） |
+| `tools/extract.py` | 从插件提取待翻译文本（纯文本子记录按内容判定，二进制歧义子记录按类型白名单） |
+| `tools/translate_worklist.py` | 批量翻译清单：按原文去重、严格对齐、可续跑、可多进程分片 |
+| `tools/progress_to_dsd.py` | 翻译进度 + 清单 → **DSD 配置**（记录级），含 FormID 自校验 |
 | `tools/make_db.py` | 从 JSONL → **`.sktr` 二进制库**（界面级） |
-| `tools/extract.py` | 从插件提取待翻译字符串（按记录类型白名单过滤） |
+| `tools/make_dsd.py` | 早期版本：从「插件 + 翻译表」直接生成 DSD（保留兼容，新流程用 `progress_to_dsd.py`） |
 | `scripts/push.py` | 带预检的安全推送（密钥扫描 / 体积 / 忽略规则 / 编译门槛） |
 | `tests/selftest` | 脱离游戏的单元测试（ini 解析、路径解析、`.sktr` 查表） |
+
+### 离线管线（记录级文本）
+
+```
+插件 ──extract.py──▶ worklist.jsonl ──translate_worklist.py──▶ progress.jsonl
+                                              └──progress_to_dsd.py──▶ DSD JSON
+```
+
+完整说明见 [`docs/pipeline.md`](docs/pipeline.md)，其中三条硬约束（FormID 格式、
+加载索引按真实运行时顺序、ESL 单独计数）都各有一次事故背景。
 
 ### 记录类型白名单（这是一个坑）
 
@@ -62,6 +74,12 @@ NNAM  MESG 里是按钮文本
 
 所以提取时必须 `(记录类型, 子记录)` 成对判断。早期版本漏了这一步，
 把 SD+ 某个 NPC 的种族 ID 翻成了 `%s`，导致游戏在生成该 NPC 时崩溃。
+
+**现在分两类处理**：
+
+- `FULL` / `DESC` / `ITXT` / `CNAM` / `NAM1` —— 在任何记录里都是纯文本，
+  按**内容**判定即可，这样 `STAT` / `MSTT` / `TREE` 等未列入白名单的类型也能覆盖
+- `RNAM` / `NNAM` / `DATA` / `BPTN` —— 有二进制或 FormID 歧义，继续走类型白名单
 
 ---
 
@@ -158,14 +176,15 @@ ASCII 判定（本地化名称必须跳过）。
 - [x] 脱离游戏的单元测试
 - [x] GitHub Actions 自动构建
 - [ ] 学习结果自动并入 DSD 配置
-- [ ] 翻译质量校验（长度异常 / 列表错位 / 半翻译自动剔除）
+- [x] 翻译质量校验（长度异常 / 列表错位 / 半翻译自动剔除）
 
 ---
 
 ## 已知限制
 
-- **ESL 插件**（`.esl` / ESL 标记的 `.esp`）的 FormID 是 `0xFE` 前缀，索引规则不同，
-  `make_dsd.py` 目前直接跳过，避免写出错误的 ID。
+- **ESL 插件**（`.esl` / 带 ESL 标记的 `.esp`）的 FormID 是 `0xFE | 轻量索引 | 对象ID`，
+  且不占普通 0~254 槽位。`progress_to_dsd.py` 已按此规则生成并单独计数；
+  早期 `make_dsd.py` 会跳过它们。
 - **图书正文**不做运行时替换，走离线改写。
 - 机器译文会有误译（例如把 `Clamps` 译成「口塞」）。发现请提 Issue 或直接改 JSON。
 
