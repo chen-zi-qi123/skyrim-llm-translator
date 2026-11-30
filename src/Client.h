@@ -2,6 +2,7 @@
 // 异步翻译客户端：渲染线程只入队，绝不阻塞
 #include <string>
 #include <deque>
+#include <unordered_set>
 #include <mutex>
 #include <thread>
 #include <vector>
@@ -53,7 +54,14 @@ private:
     std::mutex               mtx_;
     std::condition_variable  cv_;
     std::deque<std::string>  queue_;
-    std::vector<std::string> inFlight_;
+    // 用 set 做去重：之前是锁内 std::find 线性扫描，串一多就在渲染线程里卡住
+    std::unordered_set<std::string> pendingSet_;
+    std::unordered_set<std::string> inFlightSet_;
+
+    // 主动退让：每秒最多提交这么多次，超出直接放弃（下次命中还会再来）
+    static constexpr int kSubmitPerSecond = 4;
+    std::atomic<int>          budget_{ kSubmitPerSecond };
+    std::atomic<std::int64_t> budgetEpoch_{ 0 };
     std::vector<std::thread> workers_;
     std::atomic<bool>        stop_{false};
     std::atomic<bool>        enabled_{true};

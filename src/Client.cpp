@@ -138,15 +138,29 @@ void Client::Probe()
 
 void Client::Submit(const std::string& a_source)
 {
-    std::scoped_lock l{ mtx_ };
-    if (static_cast<int>(inFlight_.size()) >= cfg_.maxInflight) {
+    // 主动退让①：令牌桶限速。渲染线程每帧都会对同一个未翻译串调用 Submit，
+    // 不设上限就会把工作线程一直占满，还一直抢 mtx_。超出的直接放弃。
+    const auto now = std::chrono::duration_cast<std::chrono::milliseconds>(
+                         std::chrono::steady_clock::now().time_since_epoch())
+                         .count();
+    if (now - budgetEpoch_.load(std::memory_order_relaxed) >= 1000) {
+        budgetEpoch_.store(now, std::memory_order_relaxed);
+        budget_.store(kSubmitPerSecond, std::memory_order_relaxed);
+    }
+    if (budget_.fetch_sub(1, std::memory_order_relaxed) <= 0) {
         return;
     }
-    if (std::find(queue_.begin(), queue_.end(), a_source) != queue_.end() ||
-        std::find(inFlight_.begin(), inFlight_.end(), a_source) != inFlight_.end()) {
+
+    // 主动退让②：锁内只用哈希集合做 O(1) 判重，不再线性扫描队列
+    std::scoped_lock l{ mtx_ };
+    if (static_cast<int>(inFlightSet_.size()) >= cfg_.maxInflight) {
+        return;
+    }
+    if (pendingSet_.contains(a_source) || inFlightSet_.contains(a_source)) {
         return;
     }
     queue_.push_back(a_source);
+    pendingSet_.insert(a_source);
     cv_.notify_one();
 }
 
@@ -162,7 +176,8 @@ void Client::WorkerLoop()
             }
             job = std::move(queue_.front());
             queue_.pop_front();
-            inFlight_.push_back(job);
+            pendingSet_.erase(job);
+            inFlightSet_.insert(job);
         }
 
         std::string out;
@@ -187,7 +202,7 @@ void Client::WorkerLoop()
 
         {
             std::scoped_lock l{ mtx_ };
-            std::erase(inFlight_, job);
+            inFlightSet_.erase(job);
         }
     }
 }
